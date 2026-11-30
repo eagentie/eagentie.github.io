@@ -4,13 +4,19 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-11-30T03:25:09Z",
+  "updated_at": "2026-11-30T15:21:44Z",
   "site_posts": [
     {
       "title": "Cutremur Vrancea 21-11-2026 ora 05:26",
       "link": "https://cutremurul.ro/cutremur-vrancea-21-11-2026-ora-0526",
       "date": "Sat, 21 Nov 2026 03:26:26 GMT",
       "summary": ""
+    },
+    {
+      "title": "Mobilier înalt second-hand: stabilitate și fixare",
+      "link": "https://cutremurul.ro/mobilier-inalt-second-stabilitate",
+      "date": "Fri, 20 Nov 2026 10:13:24 GMT",
+      "summary": "Mobilier înalt second-hand: verifică stabilitatea, îmbinările, transportul și ancorarea sigură a bibliotecilor și dulapurilor."
     },
     {
       "title": "Animalele de companie la cutremur: ce pregătești și ce faci",
@@ -71,12 +77,6 @@
       "link": "https://cutremurul.ro/se-poate-prezice-un-cutremur",
       "date": "Thu, 19 Nov 2026 22:58:29 GMT",
       "summary": "Nu. Nimeni nu poate spune când, unde și cât de mare va fi următorul cutremur. Ce spun INFP, USGS și ETH Zürich și ce se poate totuși calcula sau anunța."
-    },
-    {
-      "title": "Ce înseamnă un cutremur de adâncime intermediară",
-      "link": "https://cutremurul.ro/cutremure-de-adancime-intermediara",
-      "date": "Thu, 19 Nov 2026 22:33:30 GMT",
-      "summary": "Ce este un cutremur de adâncime intermediară, la ce adâncimi se produc cutremurele din Vrancea și de ce se simt pe suprafețe mari, după INFP și USGS."
     }
   ],
   "mastodon_posts": [

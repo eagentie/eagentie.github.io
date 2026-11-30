@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-11-30T03:26:25Z",
+  "updated_at": "2026-11-30T15:23:09Z",
   "site_posts": [
+    {
+      "title": "Cum alegi un cărucior european potrivit pentru bebe",
+      "link": "https://9z.ro/alegi-carucior-european-bebe",
+      "date": "Mon, 30 Nov 2026 14:29:38 GMT",
+      "summary": "Ghid practic pentru părinții din România despre alegerea cărucioarelor europene 2-în-1 și 3-în-1 Mima Kids, Junama și Espiro."
+    },
     {
       "title": "Podcast cultural LitterAM – un nou proiect la Focșani",
       "link": "https://9z.ro/podcast-cultural-litteram",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/incepe-cu-informatiile-potrivite-nu-cu-promisiuni",
       "date": "Fri, 23 Oct 2026 05:05:37 GMT",
       "summary": ""
-    },
-    {
-      "title": "De ce firmele cu creștere rapidă aleg asigurarea de credit comercial prin Otto Broker",
-      "link": "https://9z.ro/asigurarea-de-credit-otto-broker",
-      "date": "Mon, 19 Oct 2026 14:21:46 GMT",
-      "summary": "Protejeaza creantele si sustine accesul la finantare. Otto Broker te ajuta sa structurezi o politica de risc clara pentru a creste in siguranta."
     }
   ],
   "mastodon_posts": [

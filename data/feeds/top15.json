@@ -4,8 +4,14 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-11-30T03:26:28Z",
+  "updated_at": "2026-11-30T15:23:13Z",
   "site_posts": [
+    {
+      "title": "Recomandări de găzduire VPS în România pentru gaming și aplicații în timp real: 6 criterii de verificat în 2026",
+      "link": "https://top15.ro/recomandari-de-gazduire-vps-in-romania-pentru-gaming-si-aplicatii-in-timp-real-6-criterii-de-verificat-in-2026",
+      "date": "Mon, 30 Nov 2026 09:42:50 GMT",
+      "summary": ""
+    },
     {
       "title": "Calendar onomastic: ziua numelui, lună cu lună",
       "link": "https://top15.ro/calendar-onomastic",
@@ -70,12 +76,6 @@
       "title": "Cum a ajuns fabrica ClarSanit din Constanța să dezvolte linii complete pentru curățenia casei și îngrijire personală?",
       "link": "https://top15.ro/cum-a-ajuns-fabrica-clarsanit-din-constanta-sa-dezvolte-linii-complete-pentru-curatenia-casei-si-ingrijire-personala",
       "date": "Tue, 27 Oct 2026 06:46:05 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Etichete personalizate în rolă din polipropilenă: soluția practică pentru ambalare și promovarea produselor",
-      "link": "https://top15.ro/etichete-personalizate-in-rola-din-polipropilena-solutia-practica-pentru-ambalare-si-promovarea-produselor",
-      "date": "Thu, 22 Oct 2026 13:38:26 GMT",
       "summary": ""
     }
   ],
