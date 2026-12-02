@@ -4,8 +4,14 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2026-12-01T06:51:10Z",
+  "updated_at": "2026-12-02T04:26:18Z",
   "site_posts": [
+    {
+      "title": "O casă nouă începe să prindă contur odată cu alegerea electrocasnicelor potrivite",
+      "link": "https://arta-constructiilor.ro/electrocasnice-pentru-casa-noua/",
+      "date": "Tue, 01 Dec 2026 07:20:47 +0000",
+      "summary": "Utilarea locuintei nu trebuie sa fie o cursa. Alege aparatele esentiale in functie de nevoile reale ale familiei si completeaza dotarea pe masura ce apar cerintele. Articolul O casă nouă începe să prindă contur odată cu alegerea electrocasnicelor potrivite apare prima dată în Arta Constructiilor ."
+    },
     {
       "title": "Ghid practic despre pompele de recirculare: principii de funcționare și criterii de selecție",
       "link": "https://arta-constructiilor.ro/pompe-recirculare-functionare/",
@@ -53,15 +59,15 @@
       "link": "https://arta-constructiilor.ro/carotele-diamantate-gaurire-piatra/",
       "date": "Fri, 06 Nov 2026 11:38:50 +0000",
       "summary": "Inveleste sa folosesti carotele diamantate pentru a executa gauri precise in marmura, granit si travertin. Afla cum eviti fisurarea placilor prin presiune controlata. Articolul Cum folosești carotele diamantate pentru găurire în piatră fără să fisurezi placa? apare prima dată în Arta Constructiilor ."
-    },
-    {
-      "title": "SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și I",
-      "link": "https://arta-constructiilor.ro/sudrezidential-lanseaza-black-november-2026-una-dintre-cele-mai-ample-campanii-de-reduceri-promotii-si-beneficii-imobiliare-din-bucuresti-si-i/",
-      "date": "Tue, 03 Nov 2026 22:34:00 +0000",
-      "summary": "SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și Ilfov București, 2 noiembrie 2026 – SudRezidențial.ro, împreună cu Credit24h.ro, Avalon România și cu susținerea URBANIS, anunță lansarea Black November 2026, una dintre cele mai ample campanii de reduceri și beneficii dedicate achiziției de locuințe [&#8230;] Articolul SudRezidențial lansează Black November 2026: una dintre cele mai ample campanii de reduceri, promoții și beneficii imobiliare din București și I apare prima dată în Arta Constructiilor ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@ArtaConstructiilor/117709841902199678",
+      "date": "Tue, 01 Dec 2026 07:20:48 +0000",
+      "content": "Utilarea locuintei nu trebuie sa fie o cursa. Alege aparatele esentiale in functie de nevoile reale ale familiei si completeaza dotarea pe masura ce apar cerintele. .... 🌐 https:// arta-constructiilor.ro/electro casnice-pentru-casa-noua/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@ArtaConstructiilor/117694668470075934",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@ArtaConstructiilor/117551472490588087",
       "date": "Tue, 03 Nov 2026 08:05:22 +0000",
       "content": "Echipa Simplex, lucrează zilnic cu obiecte sanitare, sisteme de canalizare și accesorii de montaj, iar o întrebare revine mai des decât oricare alta când un client își reface baia: punem rigolă de duș sau rămânem la cădiță? Mai jos le luăm pe rând, cu avantajele și cu părțile mai puțin spuse ale fiecărei soluții.Ce este,… .... 🌐 https:// arta-constructiilor.ro/rigola- de-dus-sau-cadita-pentru-o-baie-moderna-sfaturile-specialistilor-simplex/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@ArtaConstructiilor/117466413227229128",
-      "date": "Mon, 19 Oct 2026 07:33:41 +0000",
-      "content": "O curățare profesională a tapițeriei începe cu identificarea materialului și a problemei, nu cu aplicarea automată a unei soluții. Procedura, estimarea și recomandările de uscare trebuie stabilite după evaluarea compatibilității, iar petele sau mirosurile nu pot fi promise ca eliminate în orice situație. Praful de șantier nu se comportă ca murdăria obișnuită După .... 🌐 https:// arta-constructiilor.ro/tapiter ia-dupa-renovarea-locuintei-ce-trebuie-verificat-inainte-de-curatarea-canapelei/"
     }
   ]
 }
