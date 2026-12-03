@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-02T04:26:33Z",
+  "updated_at": "2026-12-03T04:59:49Z",
   "site_posts": [
+    {
+      "title": "Resetare Crash Data Airbag: ce trebuie verificat după un accident auto",
+      "link": "https://9z.ro/resetare-crash-data-airbag-ce-trebuie-verificat-dupa-un-accident-auto",
+      "date": "Wed, 02 Dec 2026 11:25:27 GMT",
+      "summary": ""
+    },
     {
       "title": "Novastart tocmai a făcut desktopul infinit",
       "link": "https://9z.ro/novastart-desktop-infinit",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/ce-ramane-din-noi-in-absenta-corpului",
       "date": "Thu, 29 Oct 2026 20:26:18 GMT",
       "summary": "Descoperă DANS.ID, instalația interactivă care îmbină dansul, neuroștiința și arta digitală, pe 4–5 noiembrie 2026, la Linotip, în București."
-    },
-    {
-      "title": "Sa le dam aripi: educatie, autonomie si incredere pentru tinerii cu cerinte speciale",
-      "link": "https://9z.ro/sa-le-dam-aripi-educatie-autonomie-si-incredere-pentru-tinerii-cu-cerinte-speciale",
-      "date": "Thu, 29 Oct 2026 10:25:30 GMT",
-      "summary": "cantina CONIL"
     }
   ],
   "mastodon_posts": [
