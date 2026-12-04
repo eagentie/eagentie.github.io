@@ -4,8 +4,14 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-03T04:57:47Z",
+  "updated_at": "2026-12-04T05:55:16Z",
   "site_posts": [
+    {
+      "title": "Bingo Muzical - Te distrezi și faci bine",
+      "link": "https://iasi-azi.ro/muzica-distractie-implicare-in-educatie",
+      "date": "Thu, 03 Dec 2026 06:38:18 GMT",
+      "summary": "O alternativă relaxată de ieșire cu prietenii sau colegii. O experiență distractivă cu impact în comunitate"
+    },
     {
       "title": "Hârlău și Cotnari: Curtea Domnească, bisericile domnitorilor și Schola Latina",
       "link": "https://iasi-azi.ro/harlau-si-cotnari-curtea-domneasca-biserici-schola-latina",
@@ -71,12 +77,6 @@
       "link": "https://iasi-azi.ro/picnic-si-gratare-in-iasi-zone-potrivite-si-ce-verifici-inainte",
       "date": "Tue, 11 Aug 2026 06:44:00 GMT",
       "summary": "Picnic în Iași: Copou, Ciric, Repedea — diferența picnic/grătar, echipament și reguli de foc."
-    },
-    {
-      "title": "Mutare în Iași: checklist pentru relocare din alt oraș",
-      "link": "https://iasi-azi.ro/mutare-in-iasi-checklist-pentru-relocare-din-alt-oras",
-      "date": "Fri, 07 Aug 2026 10:52:00 GMT",
-      "summary": "Relocarea în Iași e mai lină cu o listă pe săptămâni, nu pe zile haotice. Mai jos e ordinea pe care o folosesc mulți nou-sosiți — adaptabilă familiei sau."
     }
   ],
   "mastodon_posts": [

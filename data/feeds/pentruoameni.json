@@ -4,8 +4,14 @@
   "site_feed": "https://pentruoameni.ro/feed/",
   "mastodon": "https://social.5th.ro/@pentruoameni",
   "mastodon_rss": "https://social.5th.ro/@pentruoameni.rss",
-  "updated_at": "2026-12-03T04:57:18Z",
+  "updated_at": "2026-12-04T05:54:58Z",
   "site_posts": [
+    {
+      "title": "BINGO MUZICAL – TRANSFORMĂ DISTRACȚIA ÎN ȘANSE LA EDUCAȚIE",
+      "link": "https://pentruoameni.ro/transforma-distractia-in-sanse-la-educatie/",
+      "date": "Thu, 03 Dec 2026 09:34:47 +0000",
+      "summary": "Bingo Muzical organizat de Fundația COTE înseamnă oameni care se bucură împreună, descoperă muzica prin joc și transformă o seară petrecută împreună în oportunități de educație pentru copii din mediul rural. Iar Ambasadorii sunt cei care ne ajută să creștem comunitatea celor care cred în puterea educației și a implicării. Articolul BINGO MUZICAL &#8211; TRANSFORMĂ DISTRACȚIA ÎN ȘANSE LA EDUCAȚIE apare prima dată în Pentru Oameni ."
+    },
     {
       "title": "„Pecetea celor Fara de Frica”",
       "link": "https://pentruoameni.ro/lansarea-pecetea-celor/",
@@ -71,15 +77,15 @@
       "link": "https://pentruoameni.ro/spy-shop-ce-trebuie-sa-stii-inainte-sa-alegi-un-sistem-de-securitate-diy/",
       "date": "Mon, 24 Aug 2026 17:57:12 +0000",
       "summary": "Dacă te gândești să îți pui un sistem de securitate DIY, probabil unul dintre primele lucruri care te atrage este faptul că nu mai trebuie să transformi casa într-un șantier. Nu ai nevoie neapărat de cabluri trase prin pereți sau de o instalare complicată. Pentru multe apartamente și case, un sistem wireless poate fi montat [&#8230;] Articolul Spy Shop: ce trebuie să știi înainte să alegi un sistem de securitate DIY apare prima dată în Pentru Oameni ."
-    },
-    {
-      "title": "Colagenul pentru articulații nu este o soluție instant: contează tipul, durata și mișcarea",
-      "link": "https://pentruoameni.ro/colagenul-pentru-articulatii-nu-este-o-solutie-instant-conteaza-tipul-durata-si-miscarea/",
-      "date": "Mon, 10 Aug 2026 14:17:21 +0000",
-      "summary": "Când urci scările, te ridici de pe scaun sau faci câțiva pași după o perioadă lungă de stat, genunchiul poate deveni primul lucru la care te gândești. De aici până la întrebarea „cum ajută colagenul articulațiile?” nu este decât un pas, mai ales când suplimentele promit mobilitate și mai puțină durere. Realitatea este mai puțin [&#8230;] Articolul Colagenul pentru articulații nu este o soluție instant: contează tipul, durata și mișcarea apare prima dată în Pentru Oameni ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@pentruoameni/117721693545001223",
+      "date": "Thu, 03 Dec 2026 09:34:49 +0000",
+      "content": "Bingo Muzical organizat de Fundația COTE înseamnă oameni care se bucură împreună, descoperă muzica prin joc și transformă o seară petrecută împreună în oportunități de educație pentru copii din mediul rural. Iar Ambasadorii sunt cei care ne ajută să creștem comunitatea celor care cred în puterea educației și a implicării. .... https:// pentruoameni.ro/transforma-dis tractia-in-sanse-la-educatie/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@pentruoameni/117687492131976952",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@pentruoameni/117151775835108308",
       "date": "Mon, 24 Aug 2026 17:57:15 +0000",
       "content": "Dacă te gândești să îți pui un sistem de securitate DIY, probabil unul dintre primele lucruri care te atrage este faptul că nu mai trebuie să transformi casa într-un șantier. Nu ai nevoie neapărat de cabluri trase prin pereți sau de o instalare complicată. Pentru multe apartamente și case, un sistem wireless poate fi montat… .... https:// pentruoameni.ro/spy-shop-ce-tr ebuie-sa-stii-inainte-sa-alegi-un-sistem-de-securitate-diy/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@pentruoameni/117071638934095290",
-      "date": "Mon, 10 Aug 2026 14:17:23 +0000",
-      "content": "Când urci scările, te ridici de pe scaun sau faci câțiva pași după o perioadă lungă de stat, genunchiul poate deveni primul lucru la care te gândești. De aici până la întrebarea „cum ajută colagenul articulațiile?” nu este decât un pas, mai ales când suplimentele promit mobilitate și mai puțină durere. Realitatea este mai puțin… .... https:// pentruoameni.ro/colagenul-pent ru-articulatii-nu-este-o-solutie-instant-conteaza-tipul-durata-si-miscarea/"
     }
   ]
 }

@@ -4,8 +4,14 @@
   "site_feed": "https://afaceriprofi.ro/feed/",
   "mastodon": "https://social.5th.ro/@AfaceriProfi",
   "mastodon_rss": "https://social.5th.ro/@AfaceriProfi.rss",
-  "updated_at": "2026-12-03T04:58:41Z",
+  "updated_at": "2026-12-04T05:55:51Z",
   "site_posts": [
+    {
+      "title": "Biodegradabil nu înseamnă automat compostabil",
+      "link": "https://afaceriprofi.ro/biodegradabil-vs-compostabil-horeca",
+      "date": "Thu, 03 Dec 2026 19:31:24 GMT",
+      "summary": "Descoperă de ce un ambalaj biodegradabil nu este neapărat compostabil și ce verifici înainte de a-l folosi în afacerea HoReCa din 2026."
+    },
     {
       "title": "Foraje puțuri apă – soluții eficiente pentru alimentarea cu apă a locuințelor și a obiectivelor industrial",
       "link": "https://afaceriprofi.ro/foraje-puturi-apa",
@@ -71,12 +77,6 @@
       "link": "https://afaceriprofi.ro/decizii-investitii-cand-economia-incetineste",
       "date": "Thu, 17 Sep 2026 06:52:25 GMT",
       "summary": "Află cum reacționează portofoliul tău când economia încetinește. Înțelegi psihologia pierderii și cum construiești un plan solid pentru perioadele slabe."
-    },
-    {
-      "title": "Ambalajele alimentare în 2026: ce se schimbă pentru afacerile HoReCa",
-      "link": "https://afaceriprofi.ro/ambalajele-alimentare-in-2026-ce-se-schimba-pentru-afacerile-horeca",
-      "date": "Mon, 14 Sep 2026 15:48:57 GMT",
-      "summary": "Regulamentele europene din 2026 fac distincție clară între materialele biodegradabile și cele compostabile. Iată ce trebuie să știi pentru a respecta noile norme."
     }
   ],
   "mastodon_posts": [
