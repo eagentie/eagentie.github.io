@@ -4,8 +4,20 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-04T05:56:52Z",
+  "updated_at": "2026-12-04T14:47:52Z",
   "site_posts": [
+    {
+      "title": "Para Ella Hair & Nails Ladies Salon prezintă servicii premium de înfrumusețare în Dubai",
+      "link": "https://9z.ro/para-ella-salon-dubai",
+      "date": "Fri, 04 Dec 2026 10:01:45 GMT",
+      "summary": "Para Ella din Dubai ofera servicii complete de par, unghii si fata intr-un salon exclusiv pentru femei. Afla programul si detaliile."
+    },
+    {
+      "title": "Site pentru pensiune: ce afișezi și cum primești rezervări",
+      "link": "https://9z.ro/site-pentru-pensiune",
+      "date": "Fri, 04 Dec 2026 06:06:33 GMT",
+      "summary": "Site pentru pensiune: ce date cer normele din 2026, ce caută turistul și cum organizezi cererile de rezervare ca să nu pierzi mesaje și disponibilitate."
+    },
     {
       "title": "Resetare Crash Data Airbag: ce trebuie verificat după un accident auto",
       "link": "https://9z.ro/resetare-crash-data-airbag-ce-trebuie-verificat-dupa-un-accident-auto",
@@ -65,18 +77,6 @@
       "link": "https://9z.ro/plan-financiar-pe-etape",
       "date": "Sun, 08 Nov 2026 18:38:50 GMT",
       "summary": "Afla cum sa ajustezi planul financiar in functie de varsta si obiective. Descopera etapele cheie pentru a gestiona veniturile si cheltuielile."
-    },
-    {
-      "title": "Drept de Autor SRL: sprijin pentru muzicieni și organizatori de evenimente",
-      "link": "https://9z.ro/drept-de-autor-srl-muzicieni",
-      "date": "Thu, 05 Nov 2026 10:09:11 GMT",
-      "summary": "Sprijin administrativ pentru muzicieni și organizatori de evenimente: contracte, facturi și plăți pentru colaborările artistice, prin Drept de Autor SRL."
-    },
-    {
-      "title": "Instalație interactivă la granița dintre dans, neuroștiință și artă digitală",
-      "link": "https://9z.ro/ce-ramane-din-noi-in-absenta-corpului",
-      "date": "Thu, 29 Oct 2026 20:26:18 GMT",
-      "summary": "Descoperă DANS.ID, instalația interactivă care îmbină dansul, neuroștiința și arta digitală, pe 4–5 noiembrie 2026, la Linotip, în București."
     }
   ],
   "mastodon_posts": [

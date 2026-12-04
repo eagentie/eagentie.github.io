@@ -4,8 +4,14 @@
   "site_feed": "https://UniversulTech.ro/feed/",
   "mastodon": "https://social.5th.ro/@UniversulTech",
   "mastodon_rss": "https://social.5th.ro/@UniversulTech.rss",
-  "updated_at": "2026-12-04T05:56:46Z",
+  "updated_at": "2026-12-04T14:47:45Z",
   "site_posts": [
+    {
+      "title": "Multisplit Daikin in Smart Home: 5 automatizari pentru controlul pe zone",
+      "link": "https://universultech.ro/multisplit-daikin-in-smart-home-5-automatizari-pentru-controlul-pe-zone/",
+      "date": "Fri, 04 Dec 2026 11:56:09 +0000",
+      "summary": "Cand camerele sunt folosite la ore diferite, controlul pe zone poate imbunatati confortul si poate limita functionarea inutila. Un sistem&#8230; Articolul Multisplit Daikin in Smart Home: 5 automatizari pentru controlul pe zone apare prima dată în Universul Tech ."
+    },
     {
       "title": "Typosquatting: 7 pași pentru protejarea mărcii online înainte de lansarea unui produs în 2026",
       "link": "https://universultech.ro/typosquatting-7-pasi-pentru-protejarea-marcii-online-inainte-de-lansarea-unui-produs-in-2026/",
@@ -71,15 +77,15 @@
       "link": "https://universultech.ro/de-la-bord-clasic-la-computer-pe-roti-cat-de-digitala-a-devenit-masina-moderna/",
       "date": "Wed, 19 Aug 2026 19:36:21 +0000",
       "summary": "Acum câțiva ani, tehnologia din mașină însemna în principal radio, navigație și câteva comenzi în plus pe volan. Astăzi, multe&#8230; Articolul De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă apare prima dată în Universul Tech ."
-    },
-    {
-      "title": "Fier și vitamina C: luate pe stomacul gol ajută, dar nu este singura regulă care contează",
-      "link": "https://universultech.ro/fier-si-vitamina-c-luate-pe-stomacul-gol-ajuta-dar-nu-este-singura-regula-care-conteaza/",
-      "date": "Mon, 10 Aug 2026 12:36:58 +0000",
-      "summary": "Iei suplimentul cu fier dimineața, bei cafeaua imediat după și apoi te întrebi de ce tratamentul îți provoacă greață sau&#8230; Articolul Fier și vitamina C: luate pe stomacul gol ajută, dar nu este singura regulă care contează apare prima dată în Universul Tech ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@UniversulTech/117727911877917403",
+      "date": "Fri, 04 Dec 2026 11:56:14 +0000",
+      "content": "💡Cand camerele sunt folosite la ore diferite, controlul pe zone poate imbunatati confortul si poate limita functionarea inutila. Un sistem multisplit conecteaza mai multe unitati interioare la o singura unitate exterioara, iar integrarea Smart Home adauga programe si automatizari bazate pe locatie sau prezenta.Rezultatul depinde de configuratia tehnica si de felul in care comenzile din… ✅ https:// universultech.ro/multisplit-da ikin-in-smart-home-5-automatizari-pentru-controlul-pe-zone/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@UniversulTech/117682217989725798",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@UniversulTech/117123854133252660",
       "date": "Wed, 19 Aug 2026 19:36:24 +0000",
       "content": "💡Acum câțiva ani, tehnologia din mașină însemna în principal radio, navigație și câteva comenzi în plus pe volan. Astăzi, multe modele noi seamănă tot mai mult cu niște dispozitive conectate pe patru roți. Ecranele au devenit mai mari, sistemele de operare mai complexe, iar mașina poate primi actualizări software, poate memora preferințele șoferului și poate… ✅ https:// universultech.ro/de-la-bord-cl asic-la-computer-pe-roti-cat-de-digitala-a-devenit-masina-moderna/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@UniversulTech/117071244242093191",
-      "date": "Mon, 10 Aug 2026 12:37:01 +0000",
-      "content": "💡Iei suplimentul cu fier dimineața, bei cafeaua imediat după și apoi te întrebi de ce tratamentul îți provoacă greață sau pare să nu funcționeze. Situația este frecventă. Administrarea corectă nu înseamnă doar să înghiți comprimatul la aceeași oră, ci și să ții cont de alimente, băuturi, alte medicamente și reacția propriului stomac.Sfaturile întâlnite cel mai… ✅ https:// universultech.ro/fier-si-vitam ina-c-luate-pe-stomacul-gol-ajuta-dar-nu-este-singura-regula-care-conteaza/"
     }
   ]
 }

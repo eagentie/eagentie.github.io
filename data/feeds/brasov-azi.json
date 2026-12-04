@@ -4,8 +4,14 @@
   "site_feed": "https://brasov-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@brasov",
   "mastodon_rss": "https://social.5th.ro/@brasov.rss",
-  "updated_at": "2026-12-04T05:55:36Z",
+  "updated_at": "2026-12-04T14:46:37Z",
   "site_posts": [
+    {
+      "title": "Cum isi pot reduce soferii cheltuielile cu reparatiile auto fara sa faca rabat de la calitate",
+      "link": "https://brasov-azi.ro/reducere-cheltuieli-reparatii-auto",
+      "date": "Fri, 04 Dec 2026 06:54:48 GMT",
+      "summary": "Afla cum sa gestionezi cheltuielile de intretinere auto verificand compatibilitatea pieselor second hand si evitand erorile frecvente la montaj."
+    },
     {
       "title": "Parcarea în Poiana Brașov: tarif, plata prin SMS și ce se schimbă",
       "link": "https://brasov-azi.ro/parcare-poiana-brasov-tarif-plata-sms",
@@ -71,12 +77,6 @@
       "link": "https://brasov-azi.ro/cum-eviti-problemele-cand-raspunzi-la-anunturi-online",
       "date": "Wed, 17 Jun 2026 11:55:16 GMT",
       "summary": "Află cum eviți problemele când răspunzi la anunțuri online, ce detalii verifici înainte de plată și cum comunici mai sigur cu vânzătorii."
-    },
-    {
-      "title": "Curele trapezoidale: tipuri, utilizări și cum alegi corect pentru utilaje și aplicații industriale",
-      "link": "https://brasov-azi.ro/curele-trapezoidale-tipuri-utilizari-si-cum-alegi-corect-pentru-utilaje-si-aplicatii-industriale",
-      "date": "Sat, 16 May 2026 05:43:06 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

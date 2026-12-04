@@ -4,8 +4,14 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-04T05:56:03Z",
+  "updated_at": "2026-12-04T14:47:03Z",
   "site_posts": [
+    {
+      "title": "DupăOre.com, platforma educațională care vine în sprijinul învățătorilor și educatorilor din România",
+      "link": "https://e-faq.ro/dupaore-platforma-educationala-invatatori-educatori/",
+      "date": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "summary": "Mii de cadre didactice folosesc lunar DupăOre.com pentru a găsi resurse educaționale, materiale didactice și instrumente care le simplifică activitatea profesională. Platforma românească oferă soluții pentru activitatea de la clasă, materiale pentru pregătirea examenelor didactice și simulări online care reproduc condițiile unei probe reale. Articolul DupăOre.com, platforma educațională care vine în sprijinul învățătorilor și educatorilor din România apare prima dată în FAQ - Intrebari Frecvente ."
+    },
     {
       "title": "Bugetul unui magazin online PrestaShop și costurile care merită clarificate înainte de dezvoltare",
       "link": "https://e-faq.ro/buget-magazin-online-prestashop/",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/cum-diferentiezi-deviatia-de-sept-de-rinita-alergica-si-cum-recunosti-cauza-nasului-infundat/",
       "date": "Fri, 31 Jul 2026 13:39:10 +0000",
       "summary": "Senzatia permanenta de nas infundat este un disconfort pe care multi oameni il accepta involuntar [&#8230;] Articolul Cum diferentiezi deviatia de sept de rinita alergica si cum recunosti cauza nasului infundat apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "Recuperarea după intervențiile oncologice digestive: ce trebuie să știi",
-      "link": "https://e-faq.ro/recuperarea-dupa-interventiile-oncologice-digestive-ce-trebuie-sa-stii/",
-      "date": "Fri, 31 Jul 2026 08:32:01 +0000",
-      "summary": "Aflați că aveți nevoie de o intervenție chirurgicală la nivelul aparatului digestiv poate fi un [&#8230;] Articolul Recuperarea după intervențiile oncologice digestive: ce trebuie să știi apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117727689495006033",
+      "date": "Fri, 04 Dec 2026 10:59:40 +0000",
+      "content": "🚀 &lt;p&gt;Mii de cadre didactice folosesc lunar DupăOre.com pentru a găsi resurse educaționale, materiale didactice și instrumente care le simplifică activitatea profesională. Platforma românească oferă soluții pentru activitatea de la clasă, materiale pentru pregătirea examenelor didactice și simulări online care reproduc condițiile unei probe reale.&lt;/p&gt; 🔗 Citeste tot: https:// e-faq.ro/dupaore-platforma-edu cationala-invatatori-educatori/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117670473283654584",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117013367443460124",
       "date": "Fri, 31 Jul 2026 07:18:11 +0000",
       "content": "🚀 &lt;p&gt;CSV.RO este o platformă de anunțuri online pentru cumpărare, schimb și vânzare. Ghidul răspunde la întrebări despre categorii, publicare, contact și siguranță.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/ce-este-csv-ro-intreb ari-raspunsuri-cumparare-schimb-vanzare/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/116905370379175035",
-      "date": "Sun, 12 Jul 2026 05:33:06 +0000",
-      "content": "🚀 Tehnologia a intrat în relația dintre pacient și clinică prin pași mici: site-uri mai clare, formulare de contact, programări online, mesaje automate și, mai nou, asistenți AI. Pentru pacient, miza nu este tehnologia în sine, ci simplitatea: să înțeleagă unde trebuie să ajungă, ce informații sunt relevante și cum poate face următorul pas fără timp… 🔗 Citeste tot: https:// e-faq.ro/intrebari-frecvente-d espre-asistentii-ai-in-clinici-ce-pot-face-si-unde-sunt-limitele/"
     }
   ]
 }

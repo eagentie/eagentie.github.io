@@ -4,8 +4,14 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-04T05:56:54Z",
+  "updated_at": "2026-12-04T14:47:54Z",
   "site_posts": [
+    {
+      "title": "Soluții de climatizare interioară în 2026: 5 spații din casă și unitatea potrivită pentru fiecare",
+      "link": "https://top15.ro/solutii-de-climatizare-interioara-in-2026-5-spatii-din-casa-si-unitatea-potrivita-pentru-fiecare",
+      "date": "Fri, 04 Dec 2026 11:56:43 GMT",
+      "summary": ""
+    },
     {
       "title": "Recomandări de găzduire VPS în România pentru gaming și aplicații în timp real: 6 criterii de verificat în 2026",
       "link": "https://top15.ro/recomandari-de-gazduire-vps-in-romania-pentru-gaming-si-aplicatii-in-timp-real-6-criterii-de-verificat-in-2026",
@@ -70,12 +76,6 @@
       "title": "Cum identifici momentul în care publicul începe să ignore reclamele?",
       "link": "https://top15.ro/cum-identifici-momentul-in-care-publicul-incepe-sa-ignore-reclamele",
       "date": "Sun, 01 Nov 2026 10:31:00 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cum a ajuns fabrica ClarSanit din Constanța să dezvolte linii complete pentru curățenia casei și îngrijire personală?",
-      "link": "https://top15.ro/cum-a-ajuns-fabrica-clarsanit-din-constanta-sa-dezvolte-linii-complete-pentru-curatenia-casei-si-ingrijire-personala",
-      "date": "Tue, 27 Oct 2026 06:46:05 GMT",
       "summary": ""
     }
   ],
