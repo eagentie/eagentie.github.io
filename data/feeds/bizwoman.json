@@ -4,7 +4,7 @@
   "site_feed": "https://bizwoman.ro/feed/",
   "mastodon": "https://social.5th.ro/@BIZWoman",
   "mastodon_rss": "https://social.5th.ro/@BIZWoman.rss",
-  "updated_at": "2026-12-05T04:20:47Z",
+  "updated_at": "2026-12-05T14:20:10Z",
   "site_posts": [
     {
       "title": "Carduri de colecție second-hand: ce verifici",
@@ -37,18 +37,6 @@
       "summary": "Pe 10 și 11 octombrie, la deGalben, în București, Her Space Festival România a adunat medici, cercetători și antreprenoare în jurul temei „Tinerețe fără bătrânețe?”."
     },
     {
-      "title": "Ce-ar fi dacă, pentru o zi, am privi eșecul altfel?",
-      "link": "https://bizwoman.ro/ce-ar-fi-daca-pentru-o-zi-am-privi-esecul-altfel",
-      "date": "Thu, 24 Sep 2026 11:38:57 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Mind your Business 2026: impactul BURNOUT-ului asupra economiei",
-      "link": "https://bizwoman.ro/mind-your-business-2026-impactul-burnout-ului-asupra-economiei",
-      "date": "Fri, 28 Aug 2026 11:49:38 GMT",
-      "summary": ""
-    },
-    {
       "title": "La 12 luni după Sculptra, întreținerea nu începe cu o nouă injecție",
       "link": "https://bizwoman.ro/la-12-luni-dupa-sculptra-intretinerea-nu-incepe-cu-o-noua-injectie",
       "date": "Thu, 27 Aug 2026 10:01:38 GMT",
@@ -76,6 +64,18 @@
       "title": "Tumorile digestive: când este indicată intervenția chirurgicală?",
       "link": "https://bizwoman.ro/tumorile-digestive-cand-este-indicata-interventia-chirurgicala",
       "date": "Fri, 31 Jul 2026 08:32:01 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Închirieri auto Cipru: 7 lucruri de verificat înainte să închiriezi o decapotabilă în Larnaca",
+      "link": "https://bizwoman.ro/inchirieri-auto-cipru-7-lucruri-de-verificat-inainte-sa-inchiriezi-o-decapotabila-in-larnaca",
+      "date": "Mon, 20 Jul 2026 20:28:57 GMT",
+      "summary": "Inchirieri auto Larnaca pentru decapotabile: 7 verificări esențiale înainte să rezervi. Compară masini de inchiriat Cipru și evită surprizele la ghișeu."
+    },
+    {
+      "title": "Ghidul tău pentru garderoba capsulă de vară - cum să combini eleganța, confortul și sustenabilitatea",
+      "link": "https://bizwoman.ro/ghidul-tau-pentru-garderoba-capsula-de-vara-cum-sa-combini-eleganta-confortul-si-sustenabilitatea",
+      "date": "Mon, 20 Jul 2026 18:27:00 GMT",
       "summary": ""
     }
   ],

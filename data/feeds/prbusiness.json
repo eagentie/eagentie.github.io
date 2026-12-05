@@ -4,7 +4,7 @@
   "site_feed": "https://prbusiness.ro/feed/",
   "mastodon": "https://social.5th.ro/@prbusiness",
   "mastodon_rss": "https://social.5th.ro/@prbusiness.rss",
-  "updated_at": "2026-12-05T04:20:04Z",
+  "updated_at": "2026-12-05T14:19:28Z",
   "site_posts": [
     {
       "title": "Cum aleg firmele un program de facturare potrivit?",
@@ -61,12 +61,6 @@
       "summary": "Prima comandă către un furnizor nou nu trebuie decisă doar după preț. Află ce verificări simple poți face înainte să cumperi produse, echipamente sau servicii pentru firmă."
     },
     {
-      "title": "Permisul este doar începutul. Ce deprinderi se formează după primele luni la volan",
-      "link": "https://prbusiness.ro/permisul-este-doar-inceputul-ce-deprinderi-se-formeaza-dupa-primele-luni-la-volan",
-      "date": "Wed, 26 Aug 2026 13:02:00 GMT",
-      "summary": ""
-    },
-    {
       "title": "Hernia strangulată: simptome de alarmă și riscuri dacă amâni operația",
       "link": "https://prbusiness.ro/hernia-strangulata-simptome-de-alarma-si-riscuri-daca-amani-operatia",
       "date": "Tue, 23 Jun 2026 08:05:55 GMT",
@@ -76,6 +70,12 @@
       "title": "Unde trebuie montat corect detectorul de GPL într-o bucătărie",
       "link": "https://prbusiness.ro/unde-trebuie-montat-corect-detectorul-de-gpl-intr-o-bucatarie",
       "date": "Mon, 22 Jun 2026 14:03:01 GMT",
+      "summary": ""
+    },
+    {
+      "title": "De ce a devenit tâmplăria din aluminiu o opțiune aleasă adesea în construcțiile premium",
+      "link": "https://prbusiness.ro/de-ce-a-devenit-tamplaria-din-aluminiu-o-optiune-aleasa-adesea-in-constructiile-premium",
+      "date": "Mon, 22 Jun 2026 12:42:28 GMT",
       "summary": ""
     }
   ],

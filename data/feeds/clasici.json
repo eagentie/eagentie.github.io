@@ -4,14 +4,8 @@
   "site_feed": "https://clasici.ro/feed/",
   "mastodon": "https://social.5th.ro/@clasici",
   "mastodon_rss": "https://social.5th.ro/@clasici.rss",
-  "updated_at": "2026-12-05T04:19:53Z",
+  "updated_at": "2026-12-05T14:19:17Z",
   "site_posts": [
-    {
-      "title": "Ce documente emite corect un PFA cu venituri din mai multe surse",
-      "link": "https://clasici.ro/ce-documente-emite-corect-un-pfa-cu-venituri-din-mai-multe-surse",
-      "date": "Fri, 20 Nov 2026 10:57:26 GMT",
-      "summary": ""
-    },
     {
       "title": "Cum alegi piesele de Crăciun potrivite pentru cursul de canto? 7 sfaturi utile",
       "link": "https://clasici.ro/cum-alegi-piesele-de-craciun-potrivite-pentru-cursul-de-canto-7-sfaturi-utile",
@@ -28,18 +22,6 @@
       "title": "Scaunele tapițate din zona de dining: de ce nu se curăță întotdeauna toate la fel",
       "link": "https://clasici.ro/scaunele-tapitate-din-zona-de-dining-de-ce-nu-se-curata-intotdeauna-toate-la-fel",
       "date": "Mon, 19 Oct 2026 04:46:15 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Anul acesta, re7consulting împlinește 11 ani.",
-      "link": "https://clasici.ro/anul-acesta-re7consulting-implineste-11-ani",
-      "date": "Wed, 14 Oct 2026 08:37:32 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Motoare trifazate cu talpă sau cu flanșă: cum alegi tipul de montaj",
-      "link": "https://clasici.ro/motoare-trifazate-cu-talpa-sau-cu-flansa-cum-alegi-tipul-de-montaj",
-      "date": "Fri, 02 Oct 2026 05:27:11 GMT",
       "summary": ""
     },
     {
@@ -76,6 +58,24 @@
       "title": "Laparoscopia: când este recomandată și ce avantaje oferă",
       "link": "https://clasici.ro/laparoscopia-cand-este-recomandata-si-ce-avantaje-ofera",
       "date": "Fri, 31 Jul 2026 08:32:01 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Ce deserturi tradiționale merită încercate în Roma",
+      "link": "https://clasici.ro/ce-deserturi-traditionale-merita-incercate-in-roma",
+      "date": "Fri, 12 Jun 2026 10:45:00 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Medic chirurg Medicover Pipera: când să programezi un consult",
+      "link": "https://clasici.ro/medic-chirurg-medicover-pipera-cand-sa-programezi-un-consult",
+      "date": "Sun, 10 May 2026 06:30:00 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cotele Dunării la Isaccea în 2026: nivelul apei azi, grafic și repere pentru zonă",
+      "link": "https://clasici.ro/cotele-dunarii-la-isaccea-in-2026-nivelul-apei-azi-grafic-si-repere-pentru-zona",
+      "date": "Fri, 13 Feb 2026 08:38:11 GMT",
       "summary": ""
     }
   ],

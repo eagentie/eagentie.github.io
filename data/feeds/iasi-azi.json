@@ -4,14 +4,8 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-05T04:19:15Z",
+  "updated_at": "2026-12-05T14:18:36Z",
   "site_posts": [
-    {
-      "title": "Bingo Muzical - Te distrezi și faci bine",
-      "link": "https://iasi-azi.ro/muzica-distractie-implicare-in-educatie",
-      "date": "Thu, 03 Dec 2026 06:38:18 GMT",
-      "summary": "O alternativă relaxată de ieșire cu prietenii sau colegii. O experiență distractivă cu impact în comunitate"
-    },
     {
       "title": "Hârlău și Cotnari: Curtea Domnească, bisericile domnitorilor și Schola Latina",
       "link": "https://iasi-azi.ro/harlau-si-cotnari-curtea-domneasca-biserici-schola-latina",
@@ -35,12 +29,6 @@
       "link": "https://iasi-azi.ro/manastirea-cetatuia-iasi-istorie-sala-gotica-cum-ajungi",
       "date": "Thu, 26 Nov 2026 15:44:56 GMT",
       "summary": "Mănăstirea Cetățuia din Iași, ridicată de Gheorghe Duca în 1669–1672: biserica, Sala Gotică, Casa Domnească, adresa și ce trebuie să știi înainte de vizită."
-    },
-    {
-      "title": "2.972 de oameni au învățat primul ajutor în Iași",
-      "link": "https://iasi-azi.ro/2-972-de-oameni-au-invatat-primul-ajutor-in-iasi",
-      "date": "Sat, 31 Oct 2026 12:15:43 GMT",
-      "summary": "2.972 de oameni au participat la programul „Prim Ajutor în Comunitate” în Iași. Inițiativa se extinde în alte județe ale țării"
     },
     {
       "title": "Tutoro pregătește șapte servicii pentru familiile din Iași",
@@ -77,6 +65,18 @@
       "link": "https://iasi-azi.ro/picnic-si-gratare-in-iasi-zone-potrivite-si-ce-verifici-inainte",
       "date": "Tue, 11 Aug 2026 06:44:00 GMT",
       "summary": "Picnic în Iași: Copou, Ciric, Repedea — diferența picnic/grătar, echipament și reguli de foc."
+    },
+    {
+      "title": "Mutare în Iași: checklist pentru relocare din alt oraș",
+      "link": "https://iasi-azi.ro/mutare-in-iasi-checklist-pentru-relocare-din-alt-oras",
+      "date": "Fri, 07 Aug 2026 10:52:00 GMT",
+      "summary": "Relocarea în Iași e mai lină cu o listă pe săptămâni, nu pe zile haotice. Mai jos e ordinea pe care o folosesc mulți nou-sosiți — adaptabilă familiei sau."
+    },
+    {
+      "title": "Unde îți pui laptopul azi? Mic ghid de lucru remote în Iași",
+      "link": "https://iasi-azi.ro/unde-iti-pui-laptopul-azi-mic-ghid-de-lucru-remote-in-iasi",
+      "date": "Tue, 04 Aug 2026 20:18:20 GMT",
+      "summary": "Dacă lucrezi remote de ceva vreme, probabil ai trecut prin toate fazele: entuziasmul biroului de acasă, apoi plictiseala lui, apoi ziua în care realizezi că."
     }
   ],
   "mastodon_posts": [

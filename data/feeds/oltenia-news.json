@@ -4,7 +4,7 @@
   "site_feed": "https://oltenia-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@oltenia",
   "mastodon_rss": "https://social.5th.ro/@oltenia.rss",
-  "updated_at": "2026-12-05T04:19:51Z",
+  "updated_at": "2026-12-05T14:19:15Z",
   "site_posts": [
     {
       "title": "Muzeul Regiunii Porților de Fier din Drobeta-Turnu Severin: ce vezi",
@@ -23,12 +23,6 @@
       "link": "https://oltenia-news.ro/targul-de-craciun-craiova-2026-program-zone-si-atractii",
       "date": "Thu, 26 Nov 2026 15:53:49 GMT",
       "summary": "Târgul de Crăciun din Craiova e deschis între 13 noiembrie 2026 și 3 ianuarie 2027. Programul căsuțelor, zonele din centru, sania lui Moș Crăciun și ce costă."
-    },
-    {
-      "title": "ATIC lansează Academia CyberSecurity Essentials 2026",
-      "link": "https://oltenia-news.ro/academia-cybersecurity-essentials-2026",
-      "date": "Mon, 02 Nov 2026 10:09:29 GMT",
-      "summary": "ATIC lansează Academia CyberSecurity Essentials 2026, un proiect educațional care reunește 26 de episoade și experți din instituții publice, mediul academic și industria tehnologică. Organizată în șase direcții tematice, Academia abordează amenințările cibernetice, protecția cetățenilor, inteligența"
     },
     {
       "title": "De la certificat la propria afacere: cum poți deveni propriul tău angajator în mediul rural",
@@ -76,6 +70,12 @@
       "title": "Sit & Go vs MTT: ce format de turneu de poker e potrivit pentru tine",
       "link": "https://oltenia-news.ro/sit-go-vs-mtt-ce-format-de-turneu-de-poker-e-potrivit-pentru-tine",
       "date": "Fri, 14 Nov 2025 09:07:58 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cum optimizezi pentru featured snippets și poziția zero în Google",
+      "link": "https://oltenia-news.ro/cum-optimizezi-pentru-featured-snippets-si-pozitia-zero-in-google",
+      "date": "Fri, 14 Nov 2025 07:32:14 GMT",
       "summary": ""
     }
   ],
