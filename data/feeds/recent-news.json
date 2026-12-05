@@ -4,7 +4,7 @@
   "site_feed": "https://recent-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@recent_news",
   "mastodon_rss": "https://social.5th.ro/@recent_news.rss",
-  "updated_at": "2026-12-05T14:18:22Z",
+  "updated_at": "2026-12-05T22:17:08Z",
   "site_posts": [
     {
       "title": "„Pecetea celor Fara de Frica”",
@@ -70,6 +70,12 @@
   "mastodon_posts": [
     {
       "title": "",
+      "link": "https://social.5th.ro/@recent_news/117734244894612058",
+      "date": "Sat, 05 Dec 2026 14:46:48 +0000",
+      "content": "Ce înseamnă când visezi că culegi porumb? În tâlcuirea populară, culesul e momentul în care munca își arată rodul, așa că visul vorbește despre efort răsplătit și despre o etapă care se încheie. Fiecare gest de la câmp, de la ruptul știuleților până la căratul sacilor în hambar, adaugă o nuanță proprie. Mai jos sunt… https:// recent-news.ro/semnificatia-vi seelor-cu-boabe-de-porumb-si-grau/"
+    },
+    {
+      "title": "",
       "link": "https://social.5th.ro/@recent_news/117687491307041673",
       "date": "Fri, 27 Nov 2026 08:36:45 +0000",
       "content": "Lansarea cartii „Pecetea celor Fara de Frica” are loc pe 5 decembrie la Gaudeamus. Autoarea Arina Avram dezvaluie povesti secrete ale marilor eroi romani. https:// recent-news.ro/lansarea-pecete a-celor/"
@@ -133,12 +139,6 @@
       "link": "https://social.5th.ro/@recent_news/116799281475117835",
       "date": "Tue, 23 Jun 2026 11:53:18 +0000",
       "content": "Articol informativ pentru pacienți din București despre diverticulita complicată și momentele în care este necesară consultarea unui specialist. https:// recent-news.ro/diverticulita-c omplicata-cand-poate-fi-nevoie-de-tratament-chirurgical/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@recent_news/116794525096393635",
-      "date": "Mon, 22 Jun 2026 15:43:42 +0000",
-      "content": "Livingul reprezintă inima oricărei locuințe moderne. Aici îți petreci cel mai mult timp liber, te relaxezi alături de familie și primești musafiri. Odată cu evoluția standardelor de construcție, conceptul de spațiu închis s-a modificat radical. Astăzi, tendința clară merge spre deschiderea completă a casei către grădină sau terasă. Pereții tradiționali sunt înlocuiți cu suprafețe vitrate… https:// recent-news.ro/de-ce-sunt-usil e-culisante-din-aluminiu-o-optiune-excelenta-pentru-living/"
     }
   ]
 }

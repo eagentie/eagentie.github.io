@@ -4,8 +4,14 @@
   "site_feed": "https://dobrogea-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@dobrogea",
   "mastodon_rss": "https://social.5th.ro/@dobrogea.rss",
-  "updated_at": "2026-12-05T14:18:52Z",
+  "updated_at": "2026-12-05T22:17:36Z",
   "site_posts": [
+    {
+      "title": "Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate",
+      "link": "https://dobrogea-news.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate",
+      "date": "Sat, 05 Dec 2026 15:52:53 GMT",
+      "summary": "Asociația Îngerașul Copiilor lansează un apel public pentru susținerea terapiilor de recuperare ale unui copil cu dizabilități. Costurile pentru terapii, cazare, transport și hrană ajung la aproximativ 15.000 de lei lunar. Orice donație contribuie la continuitatea recuperării și la oferirea unei șan"
+    },
     {
       "title": "Epava de la Costinești: povestea navei Evanghelia și ce vezi azi",
       "link": "https://dobrogea-news.ro/epava-de-la-costinesti-povestea-navei-evanghelia",
@@ -70,12 +76,6 @@
       "title": "Forumvideochat.ro și VivaDiva: ce spun modelele despre realitatea din studiourile de videochat din Iași",
       "link": "https://dobrogea-news.ro/forumvideochat-ro-si-vivadiva-ce-spun-modelele-despre-realitatea-din-studiourile-de-videochat-din-iasi",
       "date": "Mon, 30 Mar 2026 17:18:37 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Diferența dintre Mastodon și X/Twitter: ce câștigi, ce pierzi",
-      "link": "https://dobrogea-news.ro/diferenta-dintre-mastodon-si-x-twitter-ce-castigi-ce-pierzi",
-      "date": "Wed, 17 Dec 2025 16:58:54 GMT",
       "summary": ""
     }
   ],
