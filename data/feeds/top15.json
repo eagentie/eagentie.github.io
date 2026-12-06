@@ -4,8 +4,14 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-06T03:18:14Z",
+  "updated_at": "2026-12-06T12:01:42Z",
   "site_posts": [
+    {
+      "title": "Iubirea de lângă tine: de ce tot mai mulți români își caută perechea în orașul lor",
+      "link": "https://top15.ro/iubirea-de-langa-tine-de-ce-tot-mai-multi-romani-isi-cauta-perechea-in-orasul-lor",
+      "date": "Sun, 06 Dec 2026 06:45:07 GMT",
+      "summary": ""
+    },
     {
       "title": "Soluții de climatizare interioară în 2026: 5 spații din casă și unitatea potrivită pentru fiecare",
       "link": "https://top15.ro/solutii-de-climatizare-interioara-in-2026-5-spatii-din-casa-si-unitatea-potrivita-pentru-fiecare",
@@ -71,12 +77,6 @@
       "link": "https://top15.ro/produs-second-hand-stare-pret",
       "date": "Thu, 19 Nov 2026 06:55:12 GMT",
       "summary": "Un anunț pentru produse folosite devine mai util când descrii exact ce vinzi, ce funcționează, ce lipsește și cum se face predarea."
-    },
-    {
-      "title": "Cum identifici momentul în care publicul începe să ignore reclamele?",
-      "link": "https://top15.ro/cum-identifici-momentul-in-care-publicul-incepe-sa-ignore-reclamele",
-      "date": "Sun, 01 Nov 2026 10:31:00 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
