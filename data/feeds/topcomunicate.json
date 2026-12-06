@@ -4,8 +4,14 @@
   "site_feed": "https://topcomunicate.ro/feed/",
   "mastodon": "https://social.5th.ro/@topcomunicate_ro",
   "mastodon_rss": "https://social.5th.ro/@topcomunicate_ro.rss",
-  "updated_at": "2026-12-06T11:59:54Z",
+  "updated_at": "2026-12-06T20:27:04Z",
   "site_posts": [
+    {
+      "title": "Cum redactăm mesaje informative fără promisiuni care induc în eroare",
+      "link": "https://topcomunicate.ro/mesaje-informative-fara-promisiuni",
+      "date": "Sun, 06 Dec 2026 17:45:07 GMT",
+      "summary": "Afla cum sa redactezi texte clare, fara promisiuni care induc in eroare. Verifica sursele si respecta regulile de etica in comunicarea comerciala."
+    },
     {
       "title": "„BUCUREȘTI, NOAPTEA NE CHEAMĂ” — noul videoclip muzical românesc al regizorului Patrick Harb (P. HARB)",
       "link": "https://topcomunicate.ro/patrick-harb-videoclip-bucuresti",
@@ -71,86 +77,7 @@
       "link": "https://topcomunicate.ro/nenos-software-servicii-cloud-aws",
       "date": "Thu, 29 Oct 2026 10:58:38 GMT",
       "summary": "Afla cum Nenos Software structureaza arhitectura cloud AWS, migreaza aplicatiile si gestioneaza costurile pentru a sustine eficient procesele de business."
-    },
-    {
-      "title": "Network One Distribution și SHARP Consumer Electronics anunță un parteneriat strategic pentru piața din România",
-      "link": "https://topcomunicate.ro/network-one-distribution-sharp-parteneriat",
-      "date": "Tue, 27 Oct 2026 09:01:00 GMT",
-      "summary": "Parteneriatul aduce pe piata locala gama completa de televizoare SHARP, cu tehnologii LED, QLED si MiniLED. Produsele ajung in magazine incepand cu noiembrie 2026."
     }
   ],
-  "mastodon_posts": [
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117644557900328864",
-      "date": "Thu, 19 Nov 2026 18:38:13 +0000",
-      "content": "⭐ Titlul postului și salariul din anunț sunt doar începutul. Un ghid pentru verificarea responsabilităților, programului, condițiilor și documentelor. 🔗 Detalii aici: https:// topcomunicate.ro/intrebari-ina inte-sa-accepti-oferta/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117642432652425385",
-      "date": "Thu, 19 Nov 2026 09:37:44 +0000",
-      "content": "⭐ Imagineaza-ti urmatoarea situatie: te urci dimineata la volan, introduci cheia in contact si astepti sa porneasca motorul. Numai ca, de data aceasta, masina refuza sa porneasca. Bateria pare in regula, electromotorul functioneaza, dar ceva nu este cum trebuie. Dupa cateva verificari, mecanicul iti spune ca problema ar putea veni de la calculatorul 🔗 Detalii aici: https:// topcomunicate.ro/masina-nu-mai -porneste-dar-bateria-este-buna-defectiunea-ascunsa-care-iti-poate-da-peste-cap-tot-bugetul/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117638068832492640",
-      "date": "Wed, 18 Nov 2026 15:07:58 +0000",
-      "content": "⭐ Descopera de ce marca si modelul nu sunt suficiente si cum seria de caroserie te ajuta sa identifici piesa corecta pentru masina ta. 🔗 Detalii aici: https:// topcomunicate.ro/acelasi-model -piese-diferite/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117625104160929180",
-      "date": "Mon, 16 Nov 2026 08:10:52 +0000",
-      "content": "⭐ O boxă portabilă poate fi folosită în multe situații: la o ieșire cu prietenii, într-o excursie, în curte, la piscină sau pur și simplu acasă, atunci când nu vrei să pornești sistemul audio principal. Conectarea prin Bluetooth este rapidă, iar dimensiunile reduse permit transportul fără prea mult efort.Problema apare când începi să compari modelele disponibile.… 🔗 Mai mult: https:// topcomunicate.ro/boxele-portab ile-cum-alegi-un-model-care-ofera-volum-bass-si-autonomie-buna/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117603502863075530",
-      "date": "Thu, 12 Nov 2026 12:37:23 +0000",
-      "content": "⭐ COMUNICAT DE PRESĂMinimum 300 de pomi fructiferi tradiționali vor fi plantați în Mălâncrav și Alma Vii, iar două livezi educative vor fi amenajate în Mălâncrav și Viscri, în cadrul unui proiect susținut de Fundația OMV Petrom.Sighișoara, 12.11.2026– Fundația Mihai Eminescu Trust (MET) anunță lansarea proiectului „Peisaje vii în satele transilvănene”, o inițiativă dedicată conservării 🔗 Detalii aici: https:// topcomunicate.ro/fundatia-miha i-eminescu-trust-lanseaza-un-proiect-de-conservare-a/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117523842348853719",
-      "date": "Thu, 29 Oct 2026 10:58:40 +0000",
-      "content": "⭐ Echipa Nenos Software asista in migrarea si optimizarea mediilor AWS, conectand arhitectura cu dezvoltarea software si AI. 🔗 Detalii aici: https:// topcomunicate.ro/nenos-softwar e-servicii-cloud-aws/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117512055787899135",
-      "date": "Tue, 27 Oct 2026 09:01:11 +0000",
-      "content": "⭐ Parteneriatul aduce pe piata locala gama completa de televizoare SHARP, cu tehnologii LED, QLED si MiniLED. Produsele ajung in magazine incepand cu noiembrie 2026. # NODSHARP 🔗 Mai mult: https:// topcomunicate.ro/network-one-d istribution-sharp-parteneriat/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117511846086226560",
-      "date": "Tue, 27 Oct 2026 08:07:51 +0000",
-      "content": "⭐ Confederația Antreprenorilor și Investitorilor din România (CAIR) susține măsuri concrete pentru stimularea producției, investițiilor și creșterii valorii adăugate în economia națională. CAIR a participat astăzi la întâlnirea cu reprezentanții Guvernului României, în prima sa acțiune publică după recunoașterea reprezentativității patronale la nivel 🔗 Detalii aici: https:// topcomunicate.ro/cair-propune- guvernului-un-pact-pentru-productia-din-romania-producem-procesam-reinvestim-in-romania/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117508906048620107",
-      "date": "Mon, 26 Oct 2026 19:40:10 +0000",
-      "content": "⭐ Cum alegi soluția potrivită pentru grupurile sanitare Alegerea metodei de uscare a mâinilor influențează igiena, confortul utilizatorilor și costurile de întreținere ale unui grup sanitar. În clădirile de birouri, restaurante, hoteluri, clinici și centre comerciale, administratorii trebuie să găsească o soluție care să răspundă atât volumului de utilizare, cât și cerințelor de curățenie și eficiență… 🔗 Mai mult: https:// topcomunicate.ro/uscator-de-ma ini-sau-prosoape-de-hartie-3/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117507029684576379",
-      "date": "Mon, 26 Oct 2026 11:42:59 +0000",
-      "content": "⭐ OradeaCuAbur Două oferte pentru curățarea unui colțar pot avea valori diferite fără să poată fi comparate direct. Configurația extensibilă, pernele, spătarele și materialul schimbă atât suprafața de lucru, cât și riscurile. Acest ghid explică ce merită cerut înainte de a alege un serviciu în Oradea. Compară aceeași suprafață, nu două sume Un colțar simplu și… 🔗 Detalii aici: https:// topcomunicate.ro/cum-compari-d oua-oferte-de-curatare-a-coltarului-fara-sa-te-uiti-doar-la-pret/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117506182861826445",
-      "date": "Mon, 26 Oct 2026 08:07:37 +0000",
-      "content": "⭐ Am selectat 5 optiuni de cazare cu ciubar sau sauna la munte, potrivite pentru diverse tipuri de vacante, pe platforma Cazari Unice. 🔗 Detalii aici: https:// topcomunicate.ro/cazari-unice- spa-ciubar-munte/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@topcomunicate_ro/117484464513188614",
-      "date": "Thu, 22 Oct 2026 12:04:22 +0000",
-      "content": "⭐ Intrarea în iarnă este unul dintre momentele care decid, în bună măsură, cum va arăta o cultură în primăvară. Grâul și rapița sunt culturi de toamnă, semănate cu câteva luni înainte de venirea gerului, iar felul în care ajung la prima perioadă rece influențează direct rezistența la iernare și potențialul de producție. Pregătirea lor nu… 🔗 Mai mult: https:// topcomunicate.ro/agricultura-p regatirea-culturilor-de-grau-si-rapita-pentru-iarna/"
-    }
-  ]
+  "mastodon_posts": []
 }
