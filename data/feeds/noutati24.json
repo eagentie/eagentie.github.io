@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-08T02:59:36Z",
+  "updated_at": "2026-12-08T14:19:28Z",
   "site_posts": [
+    {
+      "title": "Cel mai cremos colt din centrul Bucurestiului",
+      "link": "https://noutati24.ro/cheesecake-basque-cremos-bucuresti",
+      "date": "Tue, 08 Dec 2026 11:47:43 GMT",
+      "summary": "Descopera cheesecake-uri basque cremoase, coapte zilnic la pas de Ateneul Roman. Arome variate si texturi fondante te asteapta in centrul Bucurestiului."
+    },
     {
       "title": "Cumpărături inteligente pentru mașină: ce merită să ai la îndemână înainte să pleci la drum",
       "link": "https://noutati24.ro/cumparaturi-inteligente-pentru-masina-ce-merita-sa-ai-la-indemana-inainte-sa-pleci-la-drum",
@@ -71,12 +77,6 @@
       "link": "https://noutati24.ro/cum-folosesti-eficient-platforma-anunturi-online",
       "date": "Tue, 25 Aug 2026 09:03:56 GMT",
       "summary": "Află cum cauți, filtrezi, compari și verifici oferte pe o platformă de anunțuri online, de la produse și servicii până la auto și imobiliare."
-    },
-    {
-      "title": "Lansarea proiectului „O nouă șansă independenței”",
-      "link": "https://noutati24.ro/lansarea-proiectului-o-noua-sansa-independentei",
-      "date": "Tue, 04 Aug 2026 13:44:40 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

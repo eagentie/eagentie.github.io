@@ -4,8 +4,14 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-08T02:59:12Z",
+  "updated_at": "2026-12-08T14:19:00Z",
   "site_posts": [
+    {
+      "title": "Ședința foto de nuntă în Iași: unde o faci și ce întrebi fotograful înainte de contract",
+      "link": "https://iasi-azi.ro/sedinta-foto-nunta-iasi",
+      "date": "Tue, 08 Dec 2026 11:19:36 GMT",
+      "summary": "Afla unde faci sedinta foto in Iasi, ce locuri necesita aprobare si ce intrebi fotograful inainte sa semnezi contractul."
+    },
     {
       "title": "Hârlău și Cotnari: Curtea Domnească, bisericile domnitorilor și Schola Latina",
       "link": "https://iasi-azi.ro/harlau-si-cotnari-curtea-domneasca-biserici-schola-latina",
@@ -71,12 +77,6 @@
       "link": "https://iasi-azi.ro/mutare-in-iasi-checklist-pentru-relocare-din-alt-oras",
       "date": "Fri, 07 Aug 2026 10:52:00 GMT",
       "summary": "Relocarea în Iași e mai lină cu o listă pe săptămâni, nu pe zile haotice. Mai jos e ordinea pe care o folosesc mulți nou-sosiți — adaptabilă familiei sau."
-    },
-    {
-      "title": "Unde îți pui laptopul azi? Mic ghid de lucru remote în Iași",
-      "link": "https://iasi-azi.ro/unde-iti-pui-laptopul-azi-mic-ghid-de-lucru-remote-in-iasi",
-      "date": "Tue, 04 Aug 2026 20:18:20 GMT",
-      "summary": "Dacă lucrezi remote de ceva vreme, probabil ai trecut prin toate fazele: entuziasmul biroului de acasă, apoi plictiseala lui, apoi ziua în care realizezi că."
     }
   ],
   "mastodon_posts": [

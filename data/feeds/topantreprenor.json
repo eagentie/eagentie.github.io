@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-08T03:00:02Z",
+  "updated_at": "2026-12-08T14:19:58Z",
   "site_posts": [
+    {
+      "title": "Ce scrii în descrierea firmei pe Google poate ajunge cuvânt cu cuvânt în răspunsul AI-ului",
+      "link": "https://topantreprenor.ro/descriere-firma-google",
+      "date": "Tue, 08 Dec 2026 11:18:45 GMT",
+      "summary": "Din 1.558 de surse citate de AI-ul Google la căutări locale, 73,7% sunt profiluri de companie pe Google. Cum scrii descrierea ca AI-ul să te citeze corect."
+    },
     {
       "title": "Cum câștigi încrederea clienților într-o nișă sensibilă",
       "link": "https://topantreprenor.ro/incredere-clienti-magazin-online-nisa-sensibila",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/organizare-interventia-frigorifica",
       "date": "Tue, 27 Oct 2026 04:42:04 GMT",
       "summary": "Pregatirea corecta a informatiilor si accesul la date scurteaza etapele de diagnostic si faciliteaza lucrul echipelor de service."
-    },
-    {
-      "title": "Un interior îngrijit nu înseamnă doar scaune curate",
-      "link": "https://topantreprenor.ro/un-interior-ingrijit-nu-inseamna-doar-scaune-curate",
-      "date": "Fri, 23 Oct 2026 05:00:04 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

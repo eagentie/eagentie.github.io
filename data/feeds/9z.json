@@ -4,8 +4,20 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-08T03:00:32Z",
+  "updated_at": "2026-12-08T14:20:34Z",
   "site_posts": [
+    {
+      "title": "IRDASYS dezvoltă site-uri, aplicații și magazine custom",
+      "link": "https://9z.ro/irdasys-dezvolta-site-uri-aplicatii-magazine",
+      "date": "Tue, 08 Dec 2026 12:24:47 GMT",
+      "summary": "IRDASYS dezvoltă site-uri fără WordPress, aplicații web adaptate proceselor interne și magazine online personalizate, cu integrări ERP, furnizori și curieri."
+    },
+    {
+      "title": "Viralio, studioul AI românesc ales de 31.000 de creatori",
+      "link": "https://9z.ro/viralio-studio-ai-romanesc-31000-creatori",
+      "date": "Tue, 08 Dec 2026 11:31:04 GMT",
+      "summary": "Viralio adună într-un singur cont peste 60 de modele AI pentru video, imagini și voce, în română, cu plată în lei. Ce poți face cu el și cât costă."
+    },
     {
       "title": "Cerere în căsătorie de sărbători: cât aloci și cum împarți bugetul între inel și eveniment",
       "link": "https://9z.ro/cerere-in-casatorie-de-sarbatori-cat-aloci-si-cum-imparti-bugetul-intre-inel-si-eveniment",
@@ -65,18 +77,6 @@
       "link": "https://9z.ro/anunturi-gratuite-comparatie",
       "date": "Thu, 19 Nov 2026 06:55:12 GMT",
       "summary": "Cum compari anunțuri gratuite în România: categorie, localitate, preț, fotografii, detalii verificabile și întrebări utile înainte de contact."
-    },
-    {
-      "title": "De ce telefonul tău Motorola are nevoie de o folie din silicon tăiată la comandă",
-      "link": "https://9z.ro/de-ce-telefonul-tau-motorola-are-nevoie-de-o-folie-din-silicon-taiata-la-comanda",
-      "date": "Mon, 16 Nov 2026 15:04:36 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cardinalia Timeless Velocity- eleganța nu are vârstă",
-      "link": "https://9z.ro/eleganta-nu-are-varsta-nici-pe-drum-nici-pe-podium",
-      "date": "Thu, 12 Nov 2026 12:37:15 GMT",
-      "summary": "București, 26 octombrie 2026 – Cea de-a opta ediție Cardinalia Show, „Timeless Velocity”, a avut loc vineri seară, la Centrul Porsche București, reunind peste"
     }
   ],
   "mastodon_posts": [

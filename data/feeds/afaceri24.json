@@ -4,8 +4,14 @@
   "site_feed": "https://afaceri24.ro/feed/",
   "mastodon": "https://social.5th.ro/@afaceri24",
   "mastodon_rss": "https://social.5th.ro/@afaceri24.rss",
-  "updated_at": "2026-12-08T02:59:48Z",
+  "updated_at": "2026-12-08T14:19:42Z",
   "site_posts": [
+    {
+      "title": "Ce face un asistent AI într-un CRM pentru o firmă mică",
+      "link": "https://afaceri24.ro/asistent-ai-in-crm",
+      "date": "Tue, 08 Dec 2026 14:07:28 GMT",
+      "summary": "Patru lucruri pe care le ceri asistentului AI din Taschi, CRM-ul pentru firme mici: facturi, sarcini, oferte și calendar. Tu aprobi ce pleacă."
+    },
     {
       "title": "Unde pleaca romanii la munca in 2027 si cum recunosti o oferta sigura",
       "link": "https://afaceri24.ro/unde-pleaca-romanii-la-munca-in-2027-si-cum-recunosti-o-oferta-sigura",
@@ -71,12 +77,6 @@
       "link": "https://afaceri24.ro/cuplaje-elastice-gheare-dintate",
       "date": "Fri, 02 Oct 2026 05:32:51 GMT",
       "summary": "Afla cum alegi intre cuplaje elastice cu gheare si dintate. Verifica cuplul, dezaxarea si turatia pentru a proteja utilajul tau."
-    },
-    {
-      "title": "Se poate trata helicobacter pylori naturist? Top recomandări de la specialiști",
-      "link": "https://afaceri24.ro/helicobacter-pylori-naturist-recomandari",
-      "date": "Thu, 24 Sep 2026 14:46:23 GMT",
-      "summary": "Descopera ce alimente si suplimente pot sprijini eradicarea bacteriei si cum protejezi mucoasa gastrica in timpul si dupa tratament."
     }
   ],
   "mastodon_posts": [
