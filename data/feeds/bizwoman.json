@@ -4,8 +4,14 @@
   "site_feed": "https://bizwoman.ro/feed/",
   "mastodon": "https://social.5th.ro/@BIZWoman",
   "mastodon_rss": "https://social.5th.ro/@BIZWoman.rss",
-  "updated_at": "2026-12-07T13:16:33Z",
+  "updated_at": "2026-12-08T03:00:30Z",
   "site_posts": [
+    {
+      "title": "Arina Avram, de la enciclopedia „Femei celebre” la eroii lui Mihai Viteazul",
+      "link": "https://bizwoman.ro/arina-avram-femei-celebre-pecetea-celor-fara-de-frica",
+      "date": "Mon, 07 Dec 2026 13:37:54 GMT",
+      "summary": "Jurnalistă și autoare a 19 volume, între care enciclopedia „Femei celebre”, Arina Avram a lansat la Gaudeamus o carte de istorie pentru elevi."
+    },
     {
       "title": "Carduri de colecție second-hand: ce verifici",
       "link": "https://bizwoman.ro/carduri-de-colectie-second-hand",
@@ -71,12 +77,6 @@
       "link": "https://bizwoman.ro/inchirieri-auto-cipru-7-lucruri-de-verificat-inainte-sa-inchiriezi-o-decapotabila-in-larnaca",
       "date": "Mon, 20 Jul 2026 20:28:57 GMT",
       "summary": "Inchirieri auto Larnaca pentru decapotabile: 7 verificări esențiale înainte să rezervi. Compară masini de inchiriat Cipru și evită surprizele la ghișeu."
-    },
-    {
-      "title": "Ghidul tău pentru garderoba capsulă de vară - cum să combini eleganța, confortul și sustenabilitatea",
-      "link": "https://bizwoman.ro/ghidul-tau-pentru-garderoba-capsula-de-vara-cum-sa-combini-eleganta-confortul-si-sustenabilitatea",
-      "date": "Mon, 20 Jul 2026 18:27:00 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

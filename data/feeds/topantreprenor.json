@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-07T13:16:00Z",
+  "updated_at": "2026-12-08T03:00:02Z",
   "site_posts": [
+    {
+      "title": "Cum câștigi încrederea clienților într-o nișă sensibilă",
+      "link": "https://topantreprenor.ro/incredere-clienti-magazin-online-nisa-sensibila",
+      "date": "Mon, 07 Dec 2026 18:44:40 GMT",
+      "summary": "Cum câștigă un magazin online încrederea clienților într-o nișă sensibilă: discreție verificabilă, stoc propriu, informație corectă și zero presiune."
+    },
     {
       "title": "Vinzi mai greu, deși oferta e mai bună? Când ajută un rebranding",
       "link": "https://topantreprenor.ro/rebranding-cand-ajuta-vanzarile",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/un-interior-ingrijit-nu-inseamna-doar-scaune-curate",
       "date": "Fri, 23 Oct 2026 05:00:04 GMT",
       "summary": ""
-    },
-    {
-      "title": "3 cărți românești contemporane care merită descoperite",
-      "link": "https://topantreprenor.ro/carti-romaneesti-contemporane",
-      "date": "Tue, 13 Oct 2026 19:42:40 GMT",
-      "summary": "Descopera trei carti romanesti contemporane: nonfictiune, pamflet si poezie. Afla cum fiecare autor abordeaza memoria, societatea si interioritatea."
     }
   ],
   "mastodon_posts": [

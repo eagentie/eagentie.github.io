@@ -4,8 +4,14 @@
   "site_feed": "https://clasici.ro/feed/",
   "mastodon": "https://social.5th.ro/@clasici",
   "mastodon_rss": "https://social.5th.ro/@clasici.rss",
-  "updated_at": "2026-12-07T13:15:38Z",
+  "updated_at": "2026-12-08T02:59:46Z",
   "site_posts": [
+    {
+      "title": "„Pecetea celor Fără de Frică”: Mihai Viteazul și frații Buzești, povestiți pentru elevi de Arina Avram",
+      "link": "https://clasici.ro/pecetea-celor-fara-de-frica-arina-avram-mihai-viteazul",
+      "date": "Mon, 07 Dec 2026 13:37:53 GMT",
+      "summary": "Arina Avram a lansat la Gaudeamus „Pecetea celor Fără de Frică”, o carte despre Mihai Viteazul, frații Buzești și Banul Mărăcine, scrisă pentru elevi."
+    },
     {
       "title": "Cum alegi piesele de Crăciun potrivite pentru cursul de canto? 7 sfaturi utile",
       "link": "https://clasici.ro/cum-alegi-piesele-de-craciun-potrivite-pentru-cursul-de-canto-7-sfaturi-utile",
@@ -70,12 +76,6 @@
       "title": "Medic chirurg Medicover Pipera: când să programezi un consult",
       "link": "https://clasici.ro/medic-chirurg-medicover-pipera-cand-sa-programezi-un-consult",
       "date": "Sun, 10 May 2026 06:30:00 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cotele Dunării la Isaccea în 2026: nivelul apei azi, grafic și repere pentru zonă",
-      "link": "https://clasici.ro/cotele-dunarii-la-isaccea-in-2026-nivelul-apei-azi-grafic-si-repere-pentru-zona",
-      "date": "Fri, 13 Feb 2026 08:38:11 GMT",
       "summary": ""
     }
   ],

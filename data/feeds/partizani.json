@@ -4,8 +4,14 @@
   "site_feed": "https://partizani.ro/feed/",
   "mastodon": "https://social.5th.ro/@Partizani",
   "mastodon_rss": "https://social.5th.ro/@Partizani.rss",
-  "updated_at": "2026-12-07T13:16:02Z",
+  "updated_at": "2026-12-08T03:00:04Z",
   "site_posts": [
+    {
+      "title": "Cum decurge, pas cu pas, colaborarea cu o firmă de consultanță fiscală: modelul EY",
+      "link": "https://partizani.ro/colaborare-consultanta-fiscala-ey/",
+      "date": "Mon, 07 Dec 2026 15:41:33 +0000",
+      "summary": "Stabileste obiectivele, defineste livrabilele si costurile pentru o colaborare eficienta cu un partener fiscal. Afla cum se structureaza procesul. Articolul Cum decurge, pas cu pas, colaborarea cu o firmă de consultanță fiscală: modelul EY apare prima dată în Partizani ."
+    },
     {
       "title": "Rețete cu pui pentru cina de toamnă în familie: 5 idei rapide din colecția de rețete Selgros",
       "link": "https://partizani.ro/retete-cu-pui-cina-toamna/",
@@ -59,12 +65,6 @@
       "link": "https://partizani.ro/schimb-produse-intre-persoane-cum-stabilesti-valoarea-si-faci-un-schimb/",
       "date": "Wed, 09 Sep 2026 10:02:23 +0000",
       "summary": "Un schimb bun nu înseamnă doar două produse cu prețuri apropiate. Află cum verifici starea, valoarea reală, compatibilitatea, accesoriile și condițiile de predare înainte să accepți. Articolul Schimb de produse între persoane: cum stabilești valoarea și faci un schimb corect apare prima dată în Partizani ."
-    },
-    {
-      "title": "Literele de pe sticla de coniac ascund o diferență de opt ani – VS, VSOP și XO fără confuzii",
-      "link": "https://partizani.ro/literele-de-pe-sticla-de-coniac-ascund-o-diferenta-de-opt-ani-vs-vsop-si-xo-fara-confuzii/",
-      "date": "Mon, 07 Sep 2026 08:12:55 +0000",
-      "summary": "Cumperi o sticlă de coniac și găsești pe etichetă trei litere care par să spună totul: VS, VSOP sau XO. Prețul urcă, culoarea devine mai închisă, iar explicațiile din jurul raftului rămân uneori neclare. Diferența dintre coniac VS și XO nu este doar o treaptă de preț. Ea pornește de [&#8230;] Articolul Literele de pe sticla de coniac ascund o diferență de opt ani &#8211; VS, VSOP și XO fără confuzii apare prima dată în Partizani ."
     }
   ],
   "mastodon_posts": []

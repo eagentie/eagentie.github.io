@@ -4,8 +4,14 @@
   "site_feed": "https://clinic-sanatos.ro/feed/",
   "mastodon": "https://social.5th.ro/@clinic_sanatos",
   "mastodon_rss": "https://social.5th.ro/@clinic_sanatos.rss",
-  "updated_at": "2026-12-07T13:16:05Z",
+  "updated_at": "2026-12-08T03:00:07Z",
   "site_posts": [
+    {
+      "title": "Vergeturile: de ce apar si cum ai grija de pielea corpului",
+      "link": "https://clinic-sanatos.ro/vergeturi-si-grija-de-pielea/",
+      "date": "Mon, 07 Dec 2026 15:41:37 +0000",
+      "summary": "Descopera cauzele formarii vergeturilor si metodele practice de ingrijire a pielii pentru a reduce disconfortul estetic. Articolul Vergeturile: de ce apar si cum ai grija de pielea corpului apare prima dată în Clinic Sanatos ."
+    },
     {
       "title": "Dincolo de kilograme: ce arată noile date despre Wegovy® și grăsimea acumulată în ficat",
       "link": "https://clinic-sanatos.ro/dincolo-de-kilograme-ce-arata-noile-date-despre-wegovy-si-grasimea-acumulata-in-ficat/",
@@ -71,15 +77,15 @@
       "link": "https://clinic-sanatos.ro/cum-arata-autismul-la-maturitate-dincolo-de-diagnostic/",
       "date": "Wed, 22 Apr 2026 15:52:09 +0000",
       "summary": "Imaginea despre autism a fost construită de-a lungul timpului aproape exclusiv în jurul copiilor. Copilul... Articolul Cum arată autismul la maturitate, dincolo de diagnostic apare prima dată în Clinic Sanatos ."
-    },
-    {
-      "title": "Aminoacizii în alimentație: de ce sunt importanți pentru organism",
-      "link": "https://clinic-sanatos.ro/aminoacizii-in-alimentatie-de-ce-sunt-importanti-pentru-organism/",
-      "date": "Mon, 16 Mar 2026 10:24:37 +0000",
-      "summary": "Aminoacizii sunt compuși organici esențiali care stau la baza proteinelor din organism. Practic, fiecare celulă,... Articolul Aminoacizii în alimentație: de ce sunt importanți pentru organism apare prima dată în Clinic Sanatos ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@clinic_sanatos/117745785342380325",
+      "date": "Mon, 07 Dec 2026 15:41:41 +0000",
+      "content": "Descopera cauzele formarii vergeturilor si metodele practice de ingrijire a pielii pentru a reduce disconfortul estetic. .... https:// clinic-sanatos.ro/vergeturi-si -grija-de-pielea/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@clinic_sanatos/117405208521757733",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@clinic_sanatos/116238364211396800",
       "date": "Mon, 16 Mar 2026 10:24:40 +0000",
       "content": "Aminoacizii sunt compuși organici esențiali care stau la baza proteinelor din organism. Practic, fiecare celulă, țesut sau organ depinde de prezența acestor molecule pentru a funcționa corect. Proteinele formate din aminoacizi participă la procese fundamentale precum regenerarea celulară, producerea enzimelor și hormonilor sau menținerea structurii musculare. De aceea, aportul adecvat de aminoacizi .... https:// clinic-sanatos.ro/aminoacizii- in-alimentatie-de-ce-sunt-importanti-pentru-organism/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@clinic_sanatos/116085972225143871",
-      "date": "Tue, 17 Feb 2026 12:29:23 +0000",
-      "content": "Odată cu scăderea temperaturilor și reîntoarcerea în colectivitate, sistemul defensiv al copilului tău intră într-o fază de testare intensă. Nu este doar o coincidență faptul că episoadele de strănut și febră devin mai frecvente în lunile de iarnă. Organismul celor mici trece printr-un proces complex de adaptare, în care barierele naturale de protecție trebuie să… .... https:// clinic-sanatos.ro/strategii-pe ntru-fortificarea-rezistentei-celor-mici-in-fata-virozelor/"
     }
   ]
 }
