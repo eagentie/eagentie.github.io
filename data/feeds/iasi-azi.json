@@ -4,8 +4,14 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-08T14:19:00Z",
+  "updated_at": "2026-12-09T01:17:58Z",
   "site_posts": [
+    {
+      "title": "Ce să verifici înainte să renovezi o baie - Frame Homes",
+      "link": "https://iasi-azi.ro/ce-sa-verifici-inainte-sa-renovezi-o-baie-in-iasi",
+      "date": "Tue, 08 Dec 2026 15:47:23 GMT",
+      "summary": "Ce să verifici înainte de renovarea băii: poziția instalațiilor, pregătirea pereților și a pardoselii și lucrările incluse în deviz."
+    },
     {
       "title": "Ședința foto de nuntă în Iași: unde o faci și ce întrebi fotograful înainte de contract",
       "link": "https://iasi-azi.ro/sedinta-foto-nunta-iasi",
@@ -71,12 +77,6 @@
       "link": "https://iasi-azi.ro/picnic-si-gratare-in-iasi-zone-potrivite-si-ce-verifici-inainte",
       "date": "Tue, 11 Aug 2026 06:44:00 GMT",
       "summary": "Picnic în Iași: Copou, Ciric, Repedea — diferența picnic/grătar, echipament și reguli de foc."
-    },
-    {
-      "title": "Mutare în Iași: checklist pentru relocare din alt oraș",
-      "link": "https://iasi-azi.ro/mutare-in-iasi-checklist-pentru-relocare-din-alt-oras",
-      "date": "Fri, 07 Aug 2026 10:52:00 GMT",
-      "summary": "Relocarea în Iași e mai lină cu o listă pe săptămâni, nu pe zile haotice. Mai jos e ordinea pe care o folosesc mulți nou-sosiți — adaptabilă familiei sau."
     }
   ],
   "mastodon_posts": [

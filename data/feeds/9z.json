@@ -4,8 +4,20 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-08T14:20:34Z",
+  "updated_at": "2026-12-09T01:19:32Z",
   "site_posts": [
+    {
+      "title": "Bani înainte de sărbători: ce faci cu lucrurile nefolosite din casă",
+      "link": "https://9z.ro/bani-inainte-de-sarbatori-lucruri-nefolosite-tarabix",
+      "date": "Tue, 08 Dec 2026 20:45:05 GMT",
+      "summary": "Înainte de sărbători, lucrurile nefolosite pot aduce bani pentru cadouri. Ce vinzi, cum pui prețul și cum publici un anunț gratuit pe Tarabix.ro, fără comision."
+    },
+    {
+      "title": "ARTEMISTAX – Mai mult decât contabilitate",
+      "link": "https://9z.ro/artemistax-expert-contabil-consultant-fiscal-bucuresti",
+      "date": "Tue, 08 Dec 2026 17:42:12 GMT",
+      "summary": "ARTEMISTAX București – Daniela Cristina Colan, expert contabil și consultant fiscal. Contabilitate, fiscalitate și supervizare financiar-contabilă."
+    },
     {
       "title": "IRDASYS dezvoltă site-uri, aplicații și magazine custom",
       "link": "https://9z.ro/irdasys-dezvolta-site-uri-aplicatii-magazine",
@@ -65,18 +77,6 @@
       "link": "https://9z.ro/podcast-cultural-litteram",
       "date": "Wed, 25 Nov 2026 12:30:00 GMT",
       "summary": "Un nou podcast cultural LitterAM debutează la Focșani. Scriitorul Adrian Matei îl are ca prim invitat pe actorul și regizorul Sorin Francu."
-    },
-    {
-      "title": "Integrări PrestaShop pentru stocuri plăți și livrare cu mai puțină muncă manuală",
-      "link": "https://9z.ro/integrari-prestashop-stocuri-plati-livrare",
-      "date": "Tue, 24 Nov 2026 08:28:33 GMT",
-      "summary": "Afla cum alegi integrari prestashop pentru stocuri, plati si livrari. Eviti erorile de sincronizare si reduci munca manuala din fluxul de comenzi."
-    },
-    {
-      "title": "Anunțuri gratuite: cum compari ofertele înainte de contact",
-      "link": "https://9z.ro/anunturi-gratuite-comparatie",
-      "date": "Thu, 19 Nov 2026 06:55:12 GMT",
-      "summary": "Cum compari anunțuri gratuite în România: categorie, localitate, preț, fotografii, detalii verificabile și întrebări utile înainte de contact."
     }
   ],
   "mastodon_posts": [

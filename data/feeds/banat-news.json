@@ -4,8 +4,26 @@
   "site_feed": "https://banat-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@banat",
   "mastodon_rss": "https://social.5th.ro/@banat.rss",
-  "updated_at": "2026-12-08T14:19:08Z",
+  "updated_at": "2026-12-09T01:18:06Z",
   "site_posts": [
+    {
+      "title": "Extra Security lansează noul extrasecurity.ro: software, echipamente pentru spații publice și sisteme CCTV, într-un singur loc",
+      "link": "https://banat-news.ro/extra-security-lanseaza-extrasecurity-ro",
+      "date": "Tue, 08 Dec 2026 20:53:01 GMT",
+      "summary": "Extra Security SRL din Timișoara lansează noul extrasecurity.ro: software legislativ și de risc, echipamente pentru spații publice și sisteme CCTV la cheie."
+    },
+    {
+      "title": "Noul www.legistm.ro s-a lansat: legislație actualizată cu iLegis și unelte juridice gratuite",
+      "link": "https://banat-news.ro/lansare-noul-site-legistm",
+      "date": "Tue, 08 Dec 2026 20:38:03 GMT",
+      "summary": "Noul www.legistm.ro reunește legislația actualizată din iLegis, peste 313.500 de acte, iLegis AI, JuristPro NEXT și unelte juridice gratuite."
+    },
+    {
+      "title": "Cum se joacă pe o podea LED la ANIMUS Arena, în Timișoara",
+      "link": "https://banat-news.ro/animus-arena-timisoara-jocuri-pe-podea-led",
+      "date": "Tue, 08 Dec 2026 14:55:54 GMT",
+      "summary": "Descoperă ANIMUS Arena din Timișoara. Află cum decurge o sesiune de 40 de minute pe podeaua LED, câți jucători pot participa și cum rezervi."
+    },
     {
       "title": "Excursii de o zi din Timișoara: lacuri, cascade, băi și munte",
       "link": "https://banat-news.ro/excursii-de-o-zi-din-timisoara-lacuri-cascade-si-munte",
@@ -58,24 +76,6 @@
       "title": "Călătoria ta în videochat în Iași începe cu o alegere informată. Află pe Forumvideochat.ro despre Viva Diva sau Heylux",
       "link": "https://banat-news.ro/calatoria-ta-in-videochat-in-iasi-incepe-cu-o-alegere-informata-afla-pe-forumvideochat-ro-despre-viva-diva-sau-heylux",
       "date": "Tue, 31 Mar 2026 15:49:29 GMT",
-      "summary": ""
-    },
-    {
-      "title": "SPC sau lemn natural? Află de aici cum să alegi parchetul ideal",
-      "link": "https://banat-news.ro/spc-sau-lemn-natural-afla-de-aici-cum-sa-alegi-parchetul-ideal",
-      "date": "Tue, 31 Mar 2026 15:35:40 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cum postezi pe Mastodon doar din anumite categorii WordPress",
-      "link": "https://banat-news.ro/cum-postezi-pe-mastodon-doar-din-anumite-categorii-wordpress",
-      "date": "Wed, 17 Dec 2025 16:58:54 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Confirmarea excelenței bănățene: O absolventă a Colegiului Național de Artă „Ion Vidu” domină scena la Vocea României",
-      "link": "https://banat-news.ro/confirmarea-excelentei-banatene-o-absolventa-a-colegiului-national-de-arta-ion-vidu-domina-scena-la-vocea-romaniei",
-      "date": "Thu, 11 Dec 2025 13:32:48 GMT",
       "summary": ""
     }
   ],
