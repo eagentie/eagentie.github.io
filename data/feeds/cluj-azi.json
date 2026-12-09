@@ -4,8 +4,14 @@
   "site_feed": "https://cluj-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@cluj",
   "mastodon_rss": "https://social.5th.ro/@cluj.rss",
-  "updated_at": "2026-12-09T01:18:24Z",
+  "updated_at": "2026-12-09T14:47:29Z",
   "site_posts": [
+    {
+      "title": "Tinerii din Cluj care își doresc o carieră în fotografia comercială și-au construit portofolii cu produse de la nouă branduri românești",
+      "link": "https://cluj-azi.ro/tinerii-din-cluj-care-isi-doresc-cariera-in-fotografia-comerciala",
+      "date": "Wed, 09 Dec 2026 08:38:28 GMT",
+      "summary": "Asociația Kutumia a încheiat, în data de 24 noiembrie, seria de cursuri gratuite organizate în cadrul proiectului „Formare practică în fotografia comercială de"
+    },
     {
       "title": "ACS Delta MMA CLUJ-NAPOCA este Vicecampioana Balcanica 2026 la Taekwon-do !",
       "link": "https://cluj-azi.ro/vicecampioana-balcanica-taekwon-do-cluj",
@@ -71,12 +77,6 @@
       "link": "https://cluj-azi.ro/greseli-articole-seo-de-evitat",
       "date": "Mon, 18 Aug 2025 09:06:21 GMT",
       "summary": "Greșelile SEO care te țin departe de prima pagină în Cluj: thin content, titluri slabe, interlinking incoerent, canibalizare și lipsa localizării."
-    },
-    {
-      "title": "Studiu de caz: top 3 în Cluj cu conținut local – plan, execuție, rezultate",
-      "link": "https://cluj-azi.ro/studiu-de-caz-articole-seo-locale-cluj-top-3",
-      "date": "Mon, 18 Aug 2025 09:04:53 GMT",
-      "summary": "Cum am ajuns în top 3 în Cluj cu conținut local: context, calendar editorial, optimizări on-page, distribuție, KPI și pașii exacți ca să repeți metoda în cartierele țintă."
     }
   ],
   "mastodon_posts": [

@@ -4,8 +4,14 @@
   "site_feed": "https://pentruoameni.ro/feed/",
   "mastodon": "https://social.5th.ro/@pentruoameni",
   "mastodon_rss": "https://social.5th.ro/@pentruoameni.rss",
-  "updated_at": "2026-12-09T01:17:40Z",
+  "updated_at": "2026-12-09T14:46:28Z",
   "site_posts": [
+    {
+      "title": "„Povești din autism”, realitatea familiilor copiilor cu autism",
+      "link": "https://pentruoameni.ro/povesti-din-autism-realitatea-familiilor-copiilor-cu-autism/",
+      "date": "Wed, 09 Dec 2026 12:28:31 +0000",
+      "summary": "„Povești din autism”, proiect editorial inițiat și coordonat de prof. Paul Constantin Cojocaru, fondatorul Terapiei 3C, a înregistrat 3.000 de descărcări în primele 24 de ore de la lansare. Disponibilă gratuit, cartea aduce în atenția societății realitatea familiilor copiilor cu autism, prin mărturii autentice, scrise de mână. Volumul are un caracter deschis, urmând să fie completat în continuare cu poveștile părinților. Articolul „Povești din autism”, realitatea familiilor copiilor cu autism apare prima dată în Pentru Oameni ."
+    },
     {
       "title": "BINGO MUZICAL – TRANSFORMĂ DISTRACȚIA ÎN ȘANSE LA EDUCAȚIE",
       "link": "https://pentruoameni.ro/transforma-distractia-in-sanse-la-educatie/",
@@ -71,15 +77,15 @@
       "link": "https://pentruoameni.ro/pina-colada-la-blender-textura-cremoasa-se-decide-inainte-de-gheata/",
       "date": "Mon, 07 Sep 2026 08:10:27 +0000",
       "summary": "Ai pus ananas, cocos, rom și gheață în blender, dar paharul a ieșit fie prea apos, fie atât de dulce încât nu mai simți fructul? Se întâmplă des. Piña colada pare o băutură simplă, însă diferența dintre un amestec rece și un cocktail catifelat stă în câteva alegeri făcute înainte să pornești aparatul. Un comentariu [&#8230;] Articolul Piña colada la blender, textura cremoasă se decide înainte de gheață apare prima dată în Pentru Oameni ."
-    },
-    {
-      "title": "Spy Shop: ce trebuie să știi înainte să alegi un sistem de securitate DIY",
-      "link": "https://pentruoameni.ro/spy-shop-ce-trebuie-sa-stii-inainte-sa-alegi-un-sistem-de-securitate-diy/",
-      "date": "Mon, 24 Aug 2026 17:57:12 +0000",
-      "summary": "Dacă te gândești să îți pui un sistem de securitate DIY, probabil unul dintre primele lucruri care te atrage este faptul că nu mai trebuie să transformi casa într-un șantier. Nu ai nevoie neapărat de cabluri trase prin pereți sau de o instalare complicată. Pentru multe apartamente și case, un sistem wireless poate fi montat [&#8230;] Articolul Spy Shop: ce trebuie să știi înainte să alegi un sistem de securitate DIY apare prima dată în Pentru Oameni ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@pentruoameni/117756350615191102",
+      "date": "Wed, 09 Dec 2026 12:28:34 +0000",
+      "content": "„Povești din autism”, proiect editorial inițiat și coordonat de prof. Paul Constantin Cojocaru, fondatorul Terapiei 3C, a înregistrat 3.000 de descărcări în primele 24 de ore de la lansare. Disponibilă gratuit, cartea aduce în atenția societății realitatea familiilor copiilor cu autism, prin mărturii autentice, scrise de mână. Volumul are un caracter deschis, urmând să fie completat în continuare cu .... https:// pentruoameni.ro/povesti-din-au tism-realitatea-familiilor-copiilor-cu-autism/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@pentruoameni/117721693545001223",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@pentruoameni/117228741180155674",
       "date": "Mon, 07 Sep 2026 08:10:33 +0000",
       "content": "Ai pus ananas, cocos, rom și gheață în blender, dar paharul a ieșit fie prea apos, fie atât de dulce încât nu mai simți fructul? Se întâmplă des. Piña colada pare o băutură simplă, însă diferența dintre un amestec rece și un cocktail catifelat stă în câteva alegeri făcute înainte să pornești aparatul. Un comentariu… .... https:// pentruoameni.ro/pina-colada-la -blender-textura-cremoasa-se-decide-inainte-de-gheata/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@pentruoameni/117151775835108308",
-      "date": "Mon, 24 Aug 2026 17:57:15 +0000",
-      "content": "Dacă te gândești să îți pui un sistem de securitate DIY, probabil unul dintre primele lucruri care te atrage este faptul că nu mai trebuie să transformi casa într-un șantier. Nu ai nevoie neapărat de cabluri trase prin pereți sau de o instalare complicată. Pentru multe apartamente și case, un sistem wireless poate fi montat… .... https:// pentruoameni.ro/spy-shop-ce-tr ebuie-sa-stii-inainte-sa-alegi-un-sistem-de-securitate-diy/"
     }
   ]
 }
