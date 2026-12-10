@@ -4,8 +4,14 @@
   "site_feed": "https://afaceriprofi.ro/feed/",
   "mastodon": "https://social.5th.ro/@AfaceriProfi",
   "mastodon_rss": "https://social.5th.ro/@AfaceriProfi.rss",
-  "updated_at": "2026-12-09T14:47:36Z",
+  "updated_at": "2026-12-10T05:41:30Z",
   "site_posts": [
+    {
+      "title": "Ce face contabilul unui SRL lună de lună și ce schimbă prețul abonamentului",
+      "link": "https://afaceriprofi.ro/ce-face-contabilul-srl-pret-abonament",
+      "date": "Thu, 10 Dec 2026 03:04:53 GMT",
+      "summary": "Ce intră în abonamentul lunar de contabilitate pentru un SRL, cei patru factori care schimbă prețul și ce întrebi înainte să compari două oferte."
+    },
     {
       "title": "Biodegradabil nu înseamnă automat compostabil",
       "link": "https://afaceriprofi.ro/biodegradabil-vs-compostabil-horeca",
@@ -71,12 +77,6 @@
       "link": "https://afaceriprofi.ro/citesti-certificat-energetic",
       "date": "Tue, 29 Sep 2026 17:32:51 GMT",
       "summary": "Aflati cum sa cititi corect un certificat energetic, de la clasa A+ pana la G, consumul de energie si recomandarile auditorului pentru eficientizarea."
-    },
-    {
-      "title": "De ce deciziile de investiții devin mai dificile când economia încetinește",
-      "link": "https://afaceriprofi.ro/decizii-investitii-cand-economia-incetineste",
-      "date": "Thu, 17 Sep 2026 06:52:25 GMT",
-      "summary": "Află cum reacționează portofoliul tău când economia încetinește. Înțelegi psihologia pierderii și cum construiești un plan solid pentru perioadele slabe."
     }
   ],
   "mastodon_posts": [

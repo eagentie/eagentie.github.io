@@ -4,8 +4,14 @@
   "site_feed": "https://ziar360.ro/feed/",
   "mastodon": "https://social.5th.ro/@ziar360",
   "mastodon_rss": "https://social.5th.ro/@ziar360.rss",
-  "updated_at": "2026-12-09T14:46:55Z",
+  "updated_at": "2026-12-10T05:41:07Z",
   "site_posts": [
+    {
+      "title": "Sharm el Sheikh și Istanbul îți aduc iarna fără frig",
+      "link": "https://ziar360.ro/sharm-el-sheikh-si-istanbul-iti-aduc-iarna-fara-frig",
+      "date": "Sat, 05 Dec 2026 16:18:15 GMT",
+      "summary": "Comparăm traseul aerian Chisinau Istanbul cu un Chisinau Sharm el Sheikh zbor direct: durată, buget, formalități și bilete de avion ieftine din Moldova iarna."
+    },
     {
       "title": "Ce se întâmplă în spatele unei livrări în 24 de ore și cum își pot organiza firmele comenzile",
       "link": "https://ziar360.ro/ce-se-intampla-in-spatele-unei-livrari-in-24-de-ore-si-cum-isi-pot-organiza-firmele-comenzile",
@@ -71,12 +77,6 @@
       "link": "https://ziar360.ro/explorat-platforma-fondata-in-suceava-care-ofera-peste-400000-de-experiente-turistice",
       "date": "Fri, 16 Oct 2026 11:11:52 GMT",
       "summary": "Explorat - O platformă de rezervări fondată în Suceava de antreprenori români aduce la un loc experiențe turistice din întreaga lume."
-    },
-    {
-      "title": "Canal endodontic greu de localizat - ce poate clarifica microscopul",
-      "link": "https://ziar360.ro/canal-endodontic-greu-de-localizat-ce-poate-clarifica-microscopul",
-      "date": "Fri, 16 Oct 2026 07:38:53 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

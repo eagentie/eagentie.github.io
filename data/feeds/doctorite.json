@@ -4,8 +4,14 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-09T14:48:08Z",
+  "updated_at": "2026-12-10T05:42:01Z",
   "site_posts": [
+    {
+      "title": "Chimioterapia: ce este, cum se face și cât durează tratamentul",
+      "link": "https://doctorite.ro/chimioterapie-ce-este-cum-se-face-cat-dureaza",
+      "date": "Wed, 09 Dec 2026 22:41:00 GMT",
+      "summary": "Ce este chimioterapia, cum acționează citostaticele, cum decurge o ședință, câte cicluri se fac și ce efecte secundare trebuie raportate imediat medicului."
+    },
     {
       "title": "Soluții moderne pentru recuperarea mobilității și îmbunătățirea calității vieții",
       "link": "https://doctorite.ro/solutii-mobilitatii-si-imbunatatirea-vietii",
@@ -71,12 +77,6 @@
       "link": "https://doctorite.ro/ridurile-de-expresie-versus-ridurile-statice-de-ce-tratamentul-difera",
       "date": "Thu, 27 Aug 2026 11:40:42 GMT",
       "summary": "Ridurile fac parte din procesul natural de îmbătrânire a pielii, însă nu toate apar din aceleași motive și, implicit, nu toate răspund la aceleași metode de."
-    },
-    {
-      "title": "Idei de cadouri personalizate pentru cei dragi, dincolo de clișee",
-      "link": "https://doctorite.ro/idei-de-cadouri-personalizate-pentru-cei-dragi-dincolo-de-clisee",
-      "date": "Fri, 21 Aug 2026 05:51:55 GMT",
-      "summary": "Aproape fiecare dintre noi a primit, la un moment dat, un cadou care, deși bine intenționat, nu a reușit să transmită nimic special — un obiect frumos, poate."
     }
   ],
   "mastodon_posts": [
