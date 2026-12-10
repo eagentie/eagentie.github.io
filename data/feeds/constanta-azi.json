@@ -4,8 +4,14 @@
   "site_feed": "https://constanta-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@constanta",
   "mastodon_rss": "https://social.5th.ro/@constanta.rss",
-  "updated_at": "2026-12-10T05:41:13Z",
+  "updated_at": "2026-12-10T22:33:48Z",
   "site_posts": [
+    {
+      "title": "Cu cât scade tariful pe zi când închiriezi o mașină în Constanța pentru 7 sau 30 de zile?",
+      "link": "https://constanta-azi.ro/inchiriere-auto-30-de-zile",
+      "date": "Thu, 10 Dec 2026 13:07:30 GMT",
+      "summary": "Compară tariful zilnic pentru închirieri auto în Constanța pe 3, 7 și 30 de zile. Vezi când o săptămână poate costa mai puțin decât două rezervări scurte."
+    },
     {
       "title": "Creație grafică și DTP pentru producție publicitară: de ce contează fișierele pregătite corect",
       "link": "https://constanta-azi.ro/creatie-grafica-si-dtp-pentru-productie-publicitara-de-ce-conteaza-fisierele-pregatite-corect",
@@ -71,12 +77,6 @@
       "link": "https://constanta-azi.ro/freshness-sezonalitate-articole-seo-constanta",
       "date": "Mon, 18 Aug 2025 20:05:28 GMT",
       "summary": "Actualizează corect articolele SEO din Constanța: semnale de freshness, sezonalitate, workflow în 10 pași, KPI, exemple locale și interlinking."
-    },
-    {
-      "title": "Interlinking SEO local în Constanța: arhitectură, ancore și hărți de legături (Ghid 2025)",
-      "link": "https://constanta-azi.ro/interlinking-seo-local-constanta",
-      "date": "Mon, 18 Aug 2025 20:01:46 GMT",
-      "summary": "Construiește interlinking SEO local pentru Constanța: hub–spoke, silo-uri, ancore sigure, breadcrumbs, audit și KPI. Ghid 2025 cu tabele, modele și FAQ."
     }
   ],
   "mastodon_posts": [

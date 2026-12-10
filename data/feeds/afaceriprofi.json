@@ -4,13 +4,19 @@
   "site_feed": "https://afaceriprofi.ro/feed/",
   "mastodon": "https://social.5th.ro/@AfaceriProfi",
   "mastodon_rss": "https://social.5th.ro/@AfaceriProfi.rss",
-  "updated_at": "2026-12-10T05:41:30Z",
+  "updated_at": "2026-12-10T22:34:02Z",
   "site_posts": [
     {
       "title": "Ce face contabilul unui SRL lună de lună și ce schimbă prețul abonamentului",
       "link": "https://afaceriprofi.ro/ce-face-contabilul-srl-pret-abonament",
       "date": "Thu, 10 Dec 2026 03:04:53 GMT",
       "summary": "Ce intră în abonamentul lunar de contabilitate pentru un SRL, cei patru factori care schimbă prețul și ce întrebi înainte să compari două oferte."
+    },
+    {
+      "title": "Alegeri inteligente pentru un stil de viață modern",
+      "link": "https://afaceriprofi.ro/alegeri-inteligente-stil-de-viata",
+      "date": "Wed, 09 Dec 2026 18:20:00 GMT",
+      "summary": "Afla cum alegi mobilierul potrivit, periuta electrica corecta si piese auto compatibile pentru un stil de viata echilibrat si sigur."
     },
     {
       "title": "Biodegradabil nu înseamnă automat compostabil",
@@ -71,12 +77,6 @@
       "link": "https://afaceriprofi.ro/cand-e-obligatoriu-certificat-energetic",
       "date": "Tue, 29 Sep 2026 17:36:06 GMT",
       "summary": "Afla cand este obligatoriu certificat energetic, ce cladiri sunt scutite de acest document si care sunt exceptiile legale pentru proprietari."
-    },
-    {
-      "title": "Ce conține certificatul energetic și cum îl citiți",
-      "link": "https://afaceriprofi.ro/citesti-certificat-energetic",
-      "date": "Tue, 29 Sep 2026 17:32:51 GMT",
-      "summary": "Aflati cum sa cititi corect un certificat energetic, de la clasa A+ pana la G, consumul de energie si recomandarile auditorului pentru eficientizarea."
     }
   ],
   "mastodon_posts": [
