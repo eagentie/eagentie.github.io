@@ -4,8 +4,20 @@
   "site_feed": "https://partizani.ro/feed/",
   "mastodon": "https://social.5th.ro/@Partizani",
   "mastodon_rss": "https://social.5th.ro/@Partizani.rss",
-  "updated_at": "2026-12-10T22:34:30Z",
+  "updated_at": "2026-12-11T12:01:29Z",
   "site_posts": [
+    {
+      "title": "Cum construiești o garderobă cu piese de investiție",
+      "link": "https://partizani.ro/garderoba-cu-piese-de-investitie/",
+      "date": "Fri, 11 Dec 2026 10:49:46 +0000",
+      "summary": "Descopera cum sa faci un audit al hainelor existente si cum sa calculezi costul per purtare pentru a investi in articole care iti servesc zilnic. Articolul Cum construiești o garderobă cu piese de investiție apare prima dată în Partizani ."
+    },
+    {
+      "title": "Bijuterii minimaliste pentru ținutele de birou",
+      "link": "https://partizani.ro/bijuterii-minimaliste-pentru-tinutele-de-birou/",
+      "date": "Fri, 11 Dec 2026 10:23:43 +0000",
+      "summary": "O ținută de birou nu are nevoie de multe accesorii ca să arate îngrijit. O cămașă albă, un sacou bleumarin sau o rochie simplă capătă mai multă personalitate dacă sunt purtate cu o pereche de cercei mici, un lănțișor fin sau un inel discret. Alegerea potrivită depinde de stilul tău, [&#8230;] Articolul Bijuterii minimaliste pentru ținutele de birou apare prima dată în Partizani ."
+    },
     {
       "title": "Cum decurge, pas cu pas, colaborarea cu o firmă de consultanță fiscală: modelul EY",
       "link": "https://partizani.ro/colaborare-consultanta-fiscala-ey/",
@@ -53,18 +65,6 @@
       "link": "https://partizani.ro/ghid-pentru-o-nunta-pe-plaja-fara-stres-tot-ce-merita-sa-stii-inainte-sa-spui-da-sub-cerul-liber/",
       "date": "Mon, 28 Sep 2026 07:52:48 +0000",
       "summary": "Visezi la o nuntă cu picioarele în nisip și marea drept fundal? E o alegere minunată &#8211; dar, ca orice eveniment special, vine cu propriile ei întrebări: cât costă, câți invitați poți avea, ce acte trebuie făcute, cum se organizează totul de la distanță. Vestea bună? Nimic din toate astea [&#8230;] Articolul Ghid pentru o nuntă pe plajă fără stres: Tot ce merită să știi înainte să spui „DA” sub cerul liber apare prima dată în Partizani ."
-    },
-    {
-      "title": "5 lucruri care pot da peste cap o mutare de apartament",
-      "link": "https://partizani.ro/5-lucruri-care-pot-da-peste-cap-o-mutare-de-apartament/",
-      "date": "Sun, 13 Sep 2026 18:35:33 +0000",
-      "summary": "Te muti intr-un apartament nou si ai deja data stabilita. Prietenii promit ca te ajuta, ai inchiriat o duba, ti-ai facut planul in cap. Peste doua saptamani descoperi ca nimic nu a mers cum credeai: mobila e zgariata, peretele e lovit, prietenii sunt epuizati dupa primele trei ore si tu [&#8230;] Articolul 5 lucruri care pot da peste cap o mutare de apartament apare prima dată în Partizani ."
-    },
-    {
-      "title": "Schimb de produse între persoane: cum stabilești valoarea și faci un schimb corect",
-      "link": "https://partizani.ro/schimb-produse-intre-persoane-cum-stabilesti-valoarea-si-faci-un-schimb/",
-      "date": "Wed, 09 Sep 2026 10:02:23 +0000",
-      "summary": "Un schimb bun nu înseamnă doar două produse cu prețuri apropiate. Află cum verifici starea, valoarea reală, compatibilitatea, accesoriile și condițiile de predare înainte să accepți. Articolul Schimb de produse între persoane: cum stabilești valoarea și faci un schimb corect apare prima dată în Partizani ."
     }
   ],
   "mastodon_posts": []

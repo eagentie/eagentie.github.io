@@ -4,8 +4,20 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-10T22:34:38Z",
+  "updated_at": "2026-12-11T12:01:38Z",
   "site_posts": [
+    {
+      "title": "Ce sunt peptidele de cercetare și de ce documentația contează mai mult decât eticheta",
+      "link": "https://doctorite.ro/peptidele-de-cercetare-documentatie",
+      "date": "Fri, 11 Dec 2026 09:47:55 GMT",
+      "summary": "Afla cum functioneaza peptidele de cercetare si de ce verificarea certificatului de analiza este esentiala pentru siguranta datelor din laborator."
+    },
+    {
+      "title": "După chimioterapie: ce urmează, cât durează durerile și cum se reface organismul",
+      "link": "https://doctorite.ro/dupa-chimioterapie-ce-urmeaza-refacerea-organismului",
+      "date": "Fri, 11 Dec 2026 07:20:00 GMT",
+      "summary": "Ce simți în zilele de după ședință, cât durează oboseala și durerile, ce arată analizele de control și care sunt semnele pentru care suni imediat medicul."
+    },
     {
       "title": "MedFlow devine Medio: start-up-ul românesc de medtech intră în grupul Medio și aduce clinicilor private un marketplace de soluții digitale cu activare dintr-un singur clic",
       "link": "https://doctorite.ro/medflow-intra-in-grupul-medio",
@@ -65,18 +77,6 @@
       "link": "https://doctorite.ro/neuropatia-diabetica-simptomele-care-trebuie-evaluate-si-rolul-electromiografiei",
       "date": "Sun, 20 Sep 2026 10:34:00 GMT",
       "summary": "Informații despre neurologie Craiova și programări sunt disponibile pe site-ul Centrului Medical de Neurologie Dr. Călugaru. Diabetul poate afecta nervii."
-    },
-    {
-      "title": "Stilurile de atașament în relații: de ce repetăm aceleași tipare toxice și cum ne putem vindeca emoțional",
-      "link": "https://doctorite.ro/stilurile-de-atasament-in-relatii",
-      "date": "Fri, 18 Sep 2026 09:42:33 GMT",
-      "summary": "Afla cum functioneaza stilurile de atasament in cuplu si de ce repeti tipare toxice. Descopera pasii concreti pentru a vindeca rani emotionale."
-    },
-    {
-      "title": "Ce trebuie să știe părinții despre dezvoltarea dinților la vârstă mică?",
-      "link": "https://doctorite.ro/ingrijire-primul-dinte-copil",
-      "date": "Fri, 11 Sep 2026 08:22:14 GMT",
-      "summary": "Ghid practic pentru părinți: cum periezi corect dinții de lapte, câtă pastă folosești și ce semne de dezvoltare merită discutate cu medicul."
     }
   ],
   "mastodon_posts": [

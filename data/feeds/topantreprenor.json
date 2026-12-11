@@ -4,8 +4,20 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-10T22:34:27Z",
+  "updated_at": "2026-12-11T12:01:26Z",
   "site_posts": [
+    {
+      "title": "De la pasiunea pentru tarot la o afacere in spiritualitate",
+      "link": "https://topantreprenor.ro/tarovista-de-la-instagram-la-afacere-in-spiritualitate",
+      "date": "Fri, 11 Dec 2026 10:00:00 GMT",
+      "summary": "Cum se poate transforma pasiunea pentru tarot, astrologie si numerologie intr-o afacere online, pornind de la o simpla pagina de Instagram."
+    },
+    {
+      "title": "Cum s-au schimbat preferințele olfactive ale românilor",
+      "link": "https://topantreprenor.ro/cum-s-au-schimbat-preferintele-olfactive-ale-romanilor",
+      "date": "Fri, 11 Dec 2026 08:20:20 GMT",
+      "summary": ""
+    },
     {
       "title": "Vată bazaltică de 10 cm: ajunge sau e doar începutul?",
       "link": "https://topantreprenor.ro/vata-bazaltica-10-cm",
@@ -65,18 +77,6 @@
       "link": "https://topantreprenor.ro/control-dentist-sase-luni",
       "date": "Mon, 09 Nov 2026 10:37:26 GMT",
       "summary": "Aflati cum un control la dentist la sase luni va scapa de durerea de dinte in saptamanile cu termene stricte si va protejeaza agenda firmei."
-    },
-    {
-      "title": "De ce durerea de spate a patronului durează mai mult decât a angajatului",
-      "link": "https://topantreprenor.ro/durerea-lombara-patroni",
-      "date": "Tue, 03 Nov 2026 08:04:23 GMT",
-      "summary": "Amanarea tratamentului alungeste durerea lombara si creste riscul recidivei. Aflati cum o evaluare corecta scurteaza recuperarea si va mentine activi."
-    },
-    {
-      "title": "Piese auto Ford pentru Kuga și întreținerea adaptată cu Altgrad",
-      "link": "https://topantreprenor.ro/piese-auto-ford-kuga-intretinere",
-      "date": "Wed, 28 Oct 2026 08:53:00 GMT",
-      "summary": "Afla cum alegi piese auto ford pentru Kuga in functie de motorizare si istoric. Verifica specificatiile si pregateste revizia corect."
     }
   ],
   "mastodon_posts": [

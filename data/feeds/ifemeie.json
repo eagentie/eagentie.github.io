@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-10T22:34:52Z",
+  "updated_at": "2026-12-11T12:01:53Z",
   "site_posts": [
+    {
+      "title": "Parfumul de seară: cum îl alegi și cum îl aplici",
+      "link": "https://ifemeie.ro/parfumul-de-seara-cum-il-alegi-si-cum-il-aplici/",
+      "date": "Fri, 11 Dec 2026 08:06:54 +0000",
+      "summary": "Un parfum de seară completează ținuta și contribuie la atmosfera pe care vrei să o... Articolul Parfumul de seară: cum îl alegi și cum îl aplici apare prima dată în iFemeie ."
+    },
     {
       "title": "Cum asortezi lenjeria de pat cu restul dormitorului: culori, modele și texturi",
       "link": "https://ifemeie.ro/asortare-lenjerie-de-pat-cu-dormitorul-culori-modele-texturi/",
@@ -65,15 +71,15 @@
       "link": "https://ifemeie.ro/cum-alegi-lichiorul-de-dupa-masa-in-functie-de-aroma-si-desert/",
       "date": "Sun, 06 Sep 2026 07:55:22 +0000",
       "summary": "Ai terminat masa, cafeaua încă este caldă, iar pe masă apare un pahar mic, parfumat.... Articolul Cum alegi lichiorul de după masă în funcție de aromă și desert apare prima dată în iFemeie ."
-    },
-    {
-      "title": "Merită un curs stewardesă? Ce contează cu adevărat la recrutare",
-      "link": "https://ifemeie.ro/merita-un-curs-stewardesa-ce-conteaza-cu-adevarat-la-recrutare/",
-      "date": "Fri, 04 Sep 2026 06:55:00 +0000",
-      "summary": "Orice companie aeriană serioasă &#238;și pregătește singură oamenii. După semnarea contractului, noua angajată intră &#238;ntr-un... Articolul Merită un curs stewardesă? Ce contează cu adevărat la recrutare apare prima dată în iFemeie ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@iFemeie/117766646321678899",
+      "date": "Fri, 11 Dec 2026 08:06:54 +0000",
+      "content": "Un parfum de seară completează ținuta și contribuie la atmosfera pe care vrei să o creezi, fie că mergi la o cină, la o petrecere sau la un eveniment special. Spre deosebire de aromele discrete, potrivite pentru birou sau activitățile de zi, parfumurile de seară pot avea note mai intense și o prezență mai pronunțată.… https:// ifemeie.ro/parfumul-de-seara-c um-il-alegi-si-cum-il-aplici/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@iFemeie/117761493407495362",
@@ -139,12 +145,6 @@
       "link": "https://social.5th.ro/@iFemeie/117217144344496869",
       "date": "Sat, 05 Sep 2026 07:01:20 +0000",
       "content": "Orice companie aeriană serioasă își pregătește singură oamenii. După semnarea contractului, noua angajată intră într-un program intern de training, cu proceduri de siguranță, echipamente, primul ajutor și serviciu la bord, încheiat cu examene. Atunci, întrebarea vine firesc: dacă pregătirea profesională este oricum asigurată de angajator, la ce ar mai folosi o pregătire înainte? Răspunsul stă… https:// ifemeie.ro/merita-un-curs-stew ardesa-ce-conteaza-cu-adevarat-la-recrutare/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@iFemeie/117109397694053316",
-      "date": "Mon, 17 Aug 2026 06:19:56 +0000",
-      "content": "Material informativ realizat în colaborare cu CleanSpot Oradea. Într-o casă vie, salteaua nu intră în contact doar cu lenjeria. Ea preia transpirație, praf, sebum, fire de păr, mici accidente și urme aduse de animalele care urcă uneori în pat. Când cauți curățare saltele Oradea, întrebarea utilă nu este doar „dispare pata?”, ci și „ce… https:// ifemeie.ro/curatare-saltele-or adea-pentru-case-cu-copii-si-animale/"
     }
   ]
 }

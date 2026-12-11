@@ -4,8 +4,14 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-10T22:34:17Z",
+  "updated_at": "2026-12-11T12:01:15Z",
   "site_posts": [
+    {
+      "title": "Licență Windows 11 Pro: ghid de alegere în 2026",
+      "link": "https://e-faq.ro/licenta-windows-11-pro-ghid/",
+      "date": "Fri, 11 Dec 2026 05:57:50 +0000",
+      "summary": "OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice. Articolul Licență Windows 11 Pro: ghid de alegere în 2026 apare prima dată în FAQ - Intrebari Frecvente ."
+    },
     {
       "title": "Telecomanda defectă? Nu trebuie să schimbi televizorul!",
       "link": "https://e-faq.ro/telecomenzi-compatibile-solutii-pentru-aparatele-electronice/",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/cum-eviti-amenda-si-retinerea-placutelor-daca-ai-uitat-ziua-exacta-la-care-expira-asigurarea-auto/",
       "date": "Wed, 26 Aug 2026 20:11:00 +0000",
       "summary": "Polița de asigurare obligatorie auto are un termen clar de valabilitate, iar depășirea acelei date [&#8230;] Articolul Cum eviți amenda și reținerea plăcuțelor dacă ai uitat ziua exactă la care expiră asigurarea auto? apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "Curățare tapițerie auto Oradea: răspunsuri înainte de programare",
-      "link": "https://e-faq.ro/curatare-tapiterie-auto-oradea-raspunsuri-inainte-de-programare/",
-      "date": "Mon, 17 Aug 2026 03:30:23 +0000",
-      "summary": "Advertorial &#238;n format FAQ, documentat cu procedurile CleanSpot Oradea. Răspuns rapid: o curățare corectă &#238;ncepe [&#8230;] Articolul Curățare tapițerie auto Oradea: răspunsuri înainte de programare apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117766139078024618",
+      "date": "Fri, 11 Dec 2026 05:57:54 +0000",
+      "content": "🚀 &lt;p&gt;OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/licenta-windows-11-pr o-ghid/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117763341987335213",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117734448312129321",
       "date": "Sat, 05 Dec 2026 15:38:32 +0000",
       "content": "🚀 Victoria este un nume latin care înseamnă chiar „victorie”, cuvânt format de la verbul vincere, „a învinge”. La romani, Victoria era și zeița care personifica biruința, iar ca prenume s-a răspândit în toată Europa mai ales după regina Victoria a Marii Britanii. Ce înseamnă numele Victoria? Sensul e transparent pentru orice vorbitor de română: „victorie,… # nume # semnificatianumelui 🔗 Citeste tot: https:// e-faq.ro/originea-si-semnifica tia-numele-victoria/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/117734448159603974",
-      "date": "Sat, 05 Dec 2026 15:38:29 +0000",
-      "content": "🚀 Beatrice vine din latinescul Beatrix, pe care vorbitorii l-au legat de beatus, „fericit”, de unde sensul răspândit „cea care aduce fericire”. Dicționarele de prenume arată însă că forma veche era alta: Viatrix, „călătoarea”. Ce înseamnă numele Beatrice? Sensul cu care a circulat numele timp de secole este „fericită” sau „cea care aduce fericire”, după adjectivul… # nume # semnificatianumelui 🔗 Citeste tot: https:// e-faq.ro/originea-si-semnifica tia-numele-beatrice/"
     }
   ]
 }

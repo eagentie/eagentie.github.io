@@ -4,8 +4,14 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-10T22:33:31Z",
+  "updated_at": "2026-12-11T12:00:29Z",
   "site_posts": [
+    {
+      "title": "Avocat în Iași: domeniile de practică ale Cabinetului Victor Axinte",
+      "link": "https://iasi-azi.ro/avocat-victor-axinte-iasi",
+      "date": "Fri, 11 Dec 2026 05:57:54 GMT",
+      "summary": "Cabinet de avocat în Iași: drept penal, dreptul familiei, civil și comercial, contencios administrativ. Consultanță și reprezentare în instanță."
+    },
     {
       "title": "Ce să verifici înainte să renovezi o baie - Frame Homes",
       "link": "https://iasi-azi.ro/ce-sa-verifici-inainte-sa-renovezi-o-baie-in-iasi",
@@ -71,12 +77,6 @@
       "link": "https://iasi-azi.ro/unu-imobiliare-iasi-agenti-imobiliari-pe-zone-contacte-si-servicii-complete",
       "date": "Thu, 13 Aug 2026 09:22:57 GMT",
       "summary": "Agenție imobiliară în Iași: cum ajută UNU Imobiliare cumpărătorii și proprietarii să ia decizii mai sigure"
-    },
-    {
-      "title": "Picnic și grătare în Iași: zone potrivite și ce verifici înainte",
-      "link": "https://iasi-azi.ro/picnic-si-gratare-in-iasi-zone-potrivite-si-ce-verifici-inainte",
-      "date": "Tue, 11 Aug 2026 06:44:00 GMT",
-      "summary": "Picnic în Iași: Copou, Ciric, Repedea — diferența picnic/grătar, echipament și reguli de foc."
     }
   ],
   "mastodon_posts": [

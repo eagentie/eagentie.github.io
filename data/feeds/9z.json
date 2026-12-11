@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-10T22:35:01Z",
+  "updated_at": "2026-12-11T12:02:03Z",
   "site_posts": [
+    {
+      "title": "Închirieri autoutilitare fără șofer în București: soluția flexibilă pentru transport de marfă și mutări",
+      "link": "https://9z.ro/inchirieri-autoutilitare-fara-sofer-bucuresti",
+      "date": "Fri, 11 Dec 2026 07:25:32 GMT",
+      "summary": "Ai nevoie de transport rapid ?Descoperă flota de autoutilitare de 3,5 tone de pe www.inchirieri-autoutilitare.ro, disponibile fără șofer, cu permis categoria B."
+    },
     {
       "title": "Stender din metal nuanta AURIU cu inaltime reglabila",
       "link": "https://9z.ro/stender-metalic-auriu-pliabil-cu-extensie-2-niveluri",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/site-pentru-pensiune",
       "date": "Fri, 04 Dec 2026 06:06:33 GMT",
       "summary": "Site pentru pensiune: ce date cer normele din 2026, ce caută turistul și cum organizezi cererile de rezervare ca să nu pierzi mesaje și disponibilitate."
-    },
-    {
-      "title": "Resetare Crash Data Airbag: ce trebuie verificat după un accident auto",
-      "link": "https://9z.ro/resetare-crash-data-airbag-ce-trebuie-verificat-dupa-un-accident-auto",
-      "date": "Wed, 02 Dec 2026 11:25:27 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

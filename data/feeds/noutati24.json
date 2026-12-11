@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-10T22:33:57Z",
+  "updated_at": "2026-12-11T12:00:56Z",
   "site_posts": [
+    {
+      "title": "Cadourile de final de an pentru clienți: ce apreciază cu adevărat partenerii de afaceri",
+      "link": "https://noutati24.ro/cadourile-de-final-de-an-pentru-clienti-ce-apreciaza-cu-adevarat-partenerii-de-afaceri",
+      "date": "Fri, 11 Dec 2026 07:28:14 GMT",
+      "summary": ""
+    },
     {
       "title": "Cel mai cremos colt din centrul Bucurestiului",
       "link": "https://noutati24.ro/cheesecake-basque-cremos-bucuresti",
@@ -71,12 +77,6 @@
       "link": "https://noutati24.ro/ce-ochelari-de-inot-alegi-pentru-antrenamente-zilnice-6-optiuni-pentru-2026",
       "date": "Thu, 27 Aug 2026 11:29:15 GMT",
       "summary": ""
-    },
-    {
-      "title": "De la căutare la contact: cum folosești eficient o platformă de anunțuri online",
-      "link": "https://noutati24.ro/cum-folosesti-eficient-platforma-anunturi-online",
-      "date": "Tue, 25 Aug 2026 09:03:56 GMT",
-      "summary": "Află cum cauți, filtrezi, compari și verifici oferte pe o platformă de anunțuri online, de la produse și servicii până la auto și imobiliare."
     }
   ],
   "mastodon_posts": [
