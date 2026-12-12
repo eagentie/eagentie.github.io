@@ -4,8 +4,14 @@
   "site_feed": "https://topcomunicate.ro/feed/",
   "mastodon": "https://social.5th.ro/@topcomunicate_ro",
   "mastodon_rss": "https://social.5th.ro/@topcomunicate_ro.rss",
-  "updated_at": "2026-12-11T12:00:18Z",
+  "updated_at": "2026-12-12T05:50:16Z",
   "site_posts": [
+    {
+      "title": "Cadouri de ziua de naștere pentru frați și prieteni",
+      "link": "https://topcomunicate.ro/cadouri-ziua-de-nastere-prieteni",
+      "date": "Fri, 11 Dec 2026 11:33:31 GMT",
+      "summary": "Alege cadouri potrivite pentru frati si prieteni. Descopera idei practice, de la accesorii la experiente, adaptate stilului si bugetului destinatarului."
+    },
     {
       "title": "Silviu Brînzoi, terapeut în terapii complementare: pregătirea declarată și limitele rolului său",
       "link": "https://topcomunicate.ro/silviu-brinzoi-pregatire-autorizatii-terapeut-complementar",
@@ -71,12 +77,6 @@
       "link": "https://topcomunicate.ro/acelasi-model-piese-diferite",
       "date": "Wed, 18 Nov 2026 15:07:56 GMT",
       "summary": "Afla de ce acelasi model de masina poate avea piese diferite si cum folosesti seria de caroserie pentru o comanda corecta, fara retururi."
-    },
-    {
-      "title": "Boxele portabile: cum alegi un model care oferă volum, bass și autonomie bună",
-      "link": "https://topcomunicate.ro/boxele-portabile-cum-alegi-un-model-care-ofera-volum-bass-si-autonomie-buna",
-      "date": "Mon, 16 Nov 2026 08:10:50 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

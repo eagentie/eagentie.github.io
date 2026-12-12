@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-11T12:02:03Z",
+  "updated_at": "2026-12-12T05:51:41Z",
   "site_posts": [
+    {
+      "title": "scharfer-romania.ro - Soluții profesionale de alimentare, fiabilitate și parteneriate pe termen lung",
+      "link": "https://9z.ro/bestpower-solution-srl-si-scharfer",
+      "date": "Fri, 11 Dec 2026 12:28:22 GMT",
+      "summary": "Descopera sursele SCHARFER cu garantie de 7 ani si grad IP67. BESTPOWER SOLUTION ofera parteneriate pe termen lung pentru instalatorii din Romania."
+    },
     {
       "title": "Închirieri autoutilitare fără șofer în București: soluția flexibilă pentru transport de marfă și mutări",
       "link": "https://9z.ro/inchirieri-autoutilitare-fara-sofer-bucuresti",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/para-ella-salon-dubai",
       "date": "Fri, 04 Dec 2026 10:01:45 GMT",
       "summary": "Para Ella din Dubai ofera servicii complete de par, unghii si fata intr-un salon exclusiv pentru femei. Afla programul si detaliile."
-    },
-    {
-      "title": "Site pentru pensiune: ce afișezi și cum primești rezervări",
-      "link": "https://9z.ro/site-pentru-pensiune",
-      "date": "Fri, 04 Dec 2026 06:06:33 GMT",
-      "summary": "Site pentru pensiune: ce date cer normele din 2026, ce caută turistul și cum organizezi cererile de rezervare ca să nu pierzi mesaje și disponibilitate."
     }
   ],
   "mastodon_posts": [

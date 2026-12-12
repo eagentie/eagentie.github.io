@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-11T12:00:56Z",
+  "updated_at": "2026-12-12T05:50:48Z",
   "site_posts": [
+    {
+      "title": "Perchezițiile din 26 noiembrie. PSP spune că au fost vizate firme autorizate și că articolele pirotehnice au fost ridicate ca probe",
+      "link": "https://noutati24.ro/perchezitii-firme-pirotehnice-26-noiembrie",
+      "date": "Fri, 11 Dec 2026 12:04:30 GMT",
+      "summary": "Patronatul Sectorului Pirotehnic (PSP) precizează că perchezițiile din 26 noiembrie au vizat firme autorizate și că articolele pirotehnice au fost ridicate ca probe."
+    },
     {
       "title": "Cadourile de final de an pentru clienți: ce apreciază cu adevărat partenerii de afaceri",
       "link": "https://noutati24.ro/cadourile-de-final-de-an-pentru-clienti-ce-apreciaza-cu-adevarat-partenerii-de-afaceri",
@@ -70,12 +76,6 @@
       "title": "O oră vie de limba română pentru copiii din diaspora: „Ora de Poveste” ajunge la ediția a IV-a",
       "link": "https://noutati24.ro/o-ora-vie-de-limba-romana-pentru-copiii-din-diaspora-ora-de-poveste-ajunge-la-editia-a-iv-a",
       "date": "Mon, 31 Aug 2026 06:00:15 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Ce ochelari de înot alegi pentru antrenamente zilnice? 6 opțiuni pentru 2026",
-      "link": "https://noutati24.ro/ce-ochelari-de-inot-alegi-pentru-antrenamente-zilnice-6-optiuni-pentru-2026",
-      "date": "Thu, 27 Aug 2026 11:29:15 GMT",
       "summary": ""
     }
   ],
