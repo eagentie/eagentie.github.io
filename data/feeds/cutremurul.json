@@ -4,8 +4,38 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-12-12T05:50:35Z",
+  "updated_at": "2026-12-12T22:03:58Z",
   "site_posts": [
+    {
+      "title": "Cutremur Buzău 11-12-2026 ora 15:24",
+      "link": "https://cutremurul.ro/cutremur-buzau-11-12-2026-ora-1524",
+      "date": "Fri, 11 Dec 2026 13:24:12 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Buzău 11-12-2026 ora 09:43",
+      "link": "https://cutremurul.ro/cutremur-buzau-11-12-2026-ora-0943",
+      "date": "Fri, 11 Dec 2026 07:43:28 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Buzău 10-12-2026 ora 22:58",
+      "link": "https://cutremurul.ro/cutremur-buzau-10-12-2026-ora-2258",
+      "date": "Thu, 10 Dec 2026 20:58:01 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Buzău 8-12-2026 ora 18:22",
+      "link": "https://cutremurul.ro/cutremur-buzau-8-12-2026-ora-1822",
+      "date": "Tue, 08 Dec 2026 16:22:59 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Bacău 7-12-2026 ora 02:51",
+      "link": "https://cutremurul.ro/cutremur-bacau-7-12-2026-ora-0251",
+      "date": "Mon, 07 Dec 2026 00:51:40 GMT",
+      "summary": ""
+    },
     {
       "title": "Cutremur Vrancea 21-11-2026 ora 05:26",
       "link": "https://cutremurul.ro/cutremur-vrancea-21-11-2026-ora-0526",
@@ -47,36 +77,6 @@
       "link": "https://cutremurul.ro/seismograf-ce-este-si-cum-functioneaza",
       "date": "Thu, 19 Nov 2026 23:17:33 GMT",
       "summary": "Ce este un seismograf, cum înregistrează mișcarea solului, ce arată o seismogramă și cum lucrează Rețeaua seismică națională a INFP, după USGS și INFP."
-    },
-    {
-      "title": "Cum citești fișa unui cutremur: epicentru, hipocentru și adâncime",
-      "link": "https://cutremurul.ro/cum-citesti-fisa-unui-cutremur",
-      "date": "Thu, 19 Nov 2026 23:17:33 GMT",
-      "summary": "Ce înseamnă epicentru, hipocentru, adâncime, magnitudine și ora UTC pe fișa unui cutremur, explicat rând cu rând pe cutremurul din 18 noiembrie 2026."
-    },
-    {
-      "title": "Asigurarea PAD: cât costă, ce acoperă la cutremur și ce nu",
-      "link": "https://cutremurul.ro/asigurarea-pad-impotriva-cutremurelor",
-      "date": "Thu, 19 Nov 2026 22:58:30 GMT",
-      "summary": "Polița PAD costă 130 de lei pe an pentru tipul A și 50 de lei pentru tipul B. Ce acoperă la cutremur, ce nu acoperă, cât primești și când nu se încheie."
-    },
-    {
-      "title": "Ce faci după un cutremur: primele minute, primele ore, primele zile",
-      "link": "https://cutremurul.ro/ce-faci-dupa-un-cutremur",
-      "date": "Thu, 19 Nov 2026 22:58:29 GMT",
-      "summary": "Ce faci după un cutremur, pe etape, după ghidul DSU: imediat ce se oprește mișcarea, în primele 6 ore, între 6 și 24 de ore și până la 72 de ore."
-    },
-    {
-      "title": "Cutremur la bloc: ce faci la etaj, pe scări sau în lift",
-      "link": "https://cutremurul.ro/ce-faci-la-cutremur-la-bloc-la-etaj-sau-in-lift",
-      "date": "Thu, 19 Nov 2026 22:58:29 GMT",
-      "summary": "Ce faci la cutremur când ești la bloc, la un etaj de sus, pe scări sau în lift, după DSU și IGSU: unde te adăpostești, când cobori și cum vă organizați."
-    },
-    {
-      "title": "Se poate prezice un cutremur? Ce spun INFP, USGS și ETH Zürich",
-      "link": "https://cutremurul.ro/se-poate-prezice-un-cutremur",
-      "date": "Thu, 19 Nov 2026 22:58:29 GMT",
-      "summary": "Nu. Nimeni nu poate spune când, unde și cât de mare va fi următorul cutremur. Ce spun INFP, USGS și ETH Zürich și ce se poate totuși calcula sau anunța."
     }
   ],
   "mastodon_posts": [

@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-12T05:51:41Z",
+  "updated_at": "2026-12-12T22:05:24Z",
   "site_posts": [
+    {
+      "title": "Închirieri dube București fără șofer: ghid practic pentru transport rapid de marfă",
+      "link": "https://9z.ro/inchirieri-dube-bucuresti-fara-sofer",
+      "date": "Sat, 12 Dec 2026 09:50:43 GMT",
+      "summary": "Cauți servicii de închirieri dube București fără șofer? Alege o dubă de 3,5 tone pe www.inchirieri-dube.ro, disponibilă cu permis categoria B și km nelimitați."
+    },
     {
       "title": "scharfer-romania.ro - Soluții profesionale de alimentare, fiabilitate și parteneriate pe termen lung",
       "link": "https://9z.ro/bestpower-solution-srl-si-scharfer",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/cerere-in-casatorie-de-sarbatori-cat-aloci-si-cum-imparti-bugetul-intre-inel-si-eveniment",
       "date": "Mon, 07 Dec 2026 14:00:40 GMT",
       "summary": ""
-    },
-    {
-      "title": "Para Ella Hair & Nails Ladies Salon prezintă servicii premium de înfrumusețare în Dubai",
-      "link": "https://9z.ro/para-ella-salon-dubai",
-      "date": "Fri, 04 Dec 2026 10:01:45 GMT",
-      "summary": "Para Ella din Dubai ofera servicii complete de par, unghii si fata intr-un salon exclusiv pentru femei. Afla programul si detaliile."
     }
   ],
   "mastodon_posts": [
