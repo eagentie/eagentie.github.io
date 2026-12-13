@@ -4,8 +4,14 @@
   "site_feed": "https://afaceri24.ro/feed/",
   "mastodon": "https://social.5th.ro/@afaceri24",
   "mastodon_rss": "https://social.5th.ro/@afaceri24.rss",
-  "updated_at": "2026-12-12T22:04:27Z",
+  "updated_at": "2026-12-13T09:39:30Z",
   "site_posts": [
+    {
+      "title": "Servicii SSM în Timișoara, PSI și resurse umane pentru firme",
+      "link": "https://afaceri24.ro/servicii-ssm-timisoara-psi-resurse-umane",
+      "date": "Sun, 13 Dec 2026 07:46:03 GMT",
+      "summary": "Servicii SSM în Timișoara, prevenirea incendiilor și administrarea personalului. Află ce să incluzi în cererea de ofertă pentru un punct de lucru nou."
+    },
     {
       "title": "Ce face un asistent AI într-un CRM pentru o firmă mică",
       "link": "https://afaceri24.ro/asistent-ai-in-crm",
@@ -71,12 +77,6 @@
       "link": "https://afaceri24.ro/ghid-marierea-penisului",
       "date": "Tue, 06 Oct 2026 10:49:11 GMT",
       "summary": "Afla ce ofera real marirea penisului prin produse topice si accesorii. Informatii clare despre efecte temporare, siguranta si cum alegi corect."
-    },
-    {
-      "title": "Cuplaje elastice cu gheare sau cuplaje dințate: care e potrivit pentru aplicația ta",
-      "link": "https://afaceri24.ro/cuplaje-elastice-gheare-dintate",
-      "date": "Fri, 02 Oct 2026 05:32:51 GMT",
-      "summary": "Afla cum alegi intre cuplaje elastice cu gheare si dintate. Verifica cuplul, dezaxarea si turatia pentru a proteja utilajul tau."
     }
   ],
   "mastodon_posts": [
