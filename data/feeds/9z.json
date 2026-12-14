@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-14T01:54:12Z",
+  "updated_at": "2026-12-14T17:21:26Z",
   "site_posts": [
+    {
+      "title": "Ce aduce noua generație de smartphone-uri premium: funcții care contează cu adevărat",
+      "link": "https://9z.ro/ce-aduce-noua-generatie-de-smartphone-uri-premium-functii-care-conteaza-cu-adevarat",
+      "date": "Mon, 14 Dec 2026 07:38:54 GMT",
+      "summary": ""
+    },
     {
       "title": "Închirieri dube București fără șofer: ghid practic pentru transport rapid de marfă",
       "link": "https://9z.ro/inchirieri-dube-bucuresti-fara-sofer",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/viralio-studio-ai-romanesc-31000-creatori",
       "date": "Tue, 08 Dec 2026 11:31:04 GMT",
       "summary": "Viralio adună într-un singur cont peste 60 de modele AI pentru video, imagini și voce, în română, cu plată în lei. Ce poți face cu el și cât costă."
-    },
-    {
-      "title": "Cerere în căsătorie de sărbători: cât aloci și cum împarți bugetul între inel și eveniment",
-      "link": "https://9z.ro/cerere-in-casatorie-de-sarbatori-cat-aloci-si-cum-imparti-bugetul-intre-inel-si-eveniment",
-      "date": "Mon, 07 Dec 2026 14:00:40 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

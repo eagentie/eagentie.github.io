@@ -4,8 +4,14 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-14T01:53:33Z",
+  "updated_at": "2026-12-14T17:20:40Z",
   "site_posts": [
+    {
+      "title": "Cât timp rezistă preparatele gătite în frigider?",
+      "link": "https://e-faq.ro/cat-timp-rezista-preparatele-gatite-in-frigider/",
+      "date": "Mon, 14 Dec 2026 07:48:44 +0000",
+      "summary": "Preparatele gătite acasă sunt adesea mai multe decât se pot mânca într-o singură zi, mai [&#8230;] Articolul Cât timp rezistă preparatele gătite în frigider? apare prima dată în FAQ - Intrebari Frecvente ."
+    },
     {
       "title": "Cât costă RCA la final de 2026: preț median de 2.021 lei",
       "link": "https://e-faq.ro/cat-costa-rca-2026/",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/android-functii-util-incepatori/",
       "date": "Mon, 19 Oct 2026 14:21:51 +0000",
       "summary": "Descopera setari ascunse pe telefonul tau android care te ajuta sa gestionezi notificari, sa partajezi Wi-Fi si sa te concentrezi mai bine. Articolul Android pentru începători: 7 funcții utile pe care puțini le folosesc apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "7 recomandări Spy Shop pentru alegerea unui sistem de supraveghere video",
-      "link": "https://e-faq.ro/7-recomandari-spy-shop-pentru-alegerea-unui-sistem-de-supraveghere-video/",
-      "date": "Fri, 28 Aug 2026 12:30:20 +0000",
-      "summary": "Sursa foto: spy-shop.ro Alegerea unui sistem de supraveghere video începe cu o întrebare mai importantă [&#8230;] Articolul 7 recomandări Spy Shop pentru alegerea unui sistem de supraveghere video apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117783562033097711",
+      "date": "Mon, 14 Dec 2026 07:48:48 +0000",
+      "content": "🚀 Preparatele gătite acasă sunt adesea mai multe decât se pot mânca într-o singură zi, mai ales în weekend sau în perioada sărbătorilor, cu mese bogate și oaspeți numeroși. Întrebarea despre cât timp mai pot fi consumate în siguranță ciorba, friptura sau salata de ieri apare inevitabil în fața frigiderului plin de recipiente. Răspunsul depinde de… 🔗 Complet aici: https:// e-faq.ro/cat-timp-rezista-prep aratele-gatite-in-frigider/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117768046519726727",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117734448952051681",
       "date": "Sat, 05 Dec 2026 15:38:41 +0000",
       "content": "🚀 Roberta este forma feminină a lui Robert, un nume germanic compus din hrod, „glorie, faimă”, și beraht, „strălucitor”. Sensul lui ar fi deci „cea strălucită prin faimă”. Forma feminină s-a răspândit mai ales în Italia și în țările de limbă engleză. Ce înseamnă numele Roberta? Ambele părți ale numelui vin din germana veche: prima înseamnă… # nume # semnificatianumelui 🔗 Mai mult: https:// e-faq.ro/descopera-semnificati a-numele-roberta-in-cultura-si-societate/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/117734448767564366",
-      "date": "Sat, 05 Dec 2026 15:38:39 +0000",
-      "content": "🚀 Anastasia înseamnă „înviere”. Numele vine din greacă, de la substantivul anástasis, și a fost purtat de la început de creștini, pentru care trimitea direct la Învierea lui Hristos. Ce înseamnă numele Anastasia? În greacă, anástasis înseamnă „ridicare, sculare” și, în limbajul creștin, „înviere”. Din el s-a format numele masculin Anastasios, iar Anastasia este perechea lui… # nume # semnificatianumelui 🔗 Complet aici: https:// e-faq.ro/descopera-semnificati a-si-istoria-numele-anastasia/"
     }
   ]
 }

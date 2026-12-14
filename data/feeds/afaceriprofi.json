@@ -4,8 +4,14 @@
   "site_feed": "https://afaceriprofi.ro/feed/",
   "mastodon": "https://social.5th.ro/@AfaceriProfi",
   "mastodon_rss": "https://social.5th.ro/@AfaceriProfi.rss",
-  "updated_at": "2026-12-14T01:53:23Z",
+  "updated_at": "2026-12-14T17:20:28Z",
   "site_posts": [
+    {
+      "title": "Izolație fonică pentru tavan: de ce vata minerală singură nu oprește zgomotul pașilor",
+      "link": "https://afaceriprofi.ro/izolatie-fonica-pentru-tavan-de-ce-vata-minerala-singura-nu-opreste-zgomotul-pasilor",
+      "date": "Mon, 14 Dec 2026 13:26:36 GMT",
+      "summary": ""
+    },
     {
       "title": "Ce face contabilul unui SRL lună de lună și ce schimbă prețul abonamentului",
       "link": "https://afaceriprofi.ro/ce-face-contabilul-srl-pret-abonament",
@@ -71,12 +77,6 @@
       "link": "https://afaceriprofi.ro/comunicat-de-presa-structura-cost",
       "date": "Mon, 05 Oct 2026 21:58:58 GMT",
       "summary": "Comunicat de presa care chiar apare online: model in sase blocuri, ce cere un eveniment, unde il publici si cat costa pe reteaua proprie Comunicate.eu."
-    },
-    {
-      "title": "Pentru ce clădiri este obligatoriu certificatul energetic și pentru care nu",
-      "link": "https://afaceriprofi.ro/cand-e-obligatoriu-certificat-energetic",
-      "date": "Tue, 29 Sep 2026 17:36:06 GMT",
-      "summary": "Afla cand este obligatoriu certificat energetic, ce cladiri sunt scutite de acest document si care sunt exceptiile legale pentru proprietari."
     }
   ],
   "mastodon_posts": [

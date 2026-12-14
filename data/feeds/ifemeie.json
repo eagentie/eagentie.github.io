@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-14T01:54:05Z",
+  "updated_at": "2026-12-14T17:21:18Z",
   "site_posts": [
+    {
+      "title": "Drumeție ușoară de iarnă: ce iei cu tine pe traseu",
+      "link": "https://ifemeie.ro/drumetie-usoara-de-iarna-ce-iei-cu-tine-pe-traseu/",
+      "date": "Mon, 14 Dec 2026 08:14:19 +0000",
+      "summary": "O drumeție ușoară de iarnă poate fi o idee foarte bună pentru o zi liberă,... Articolul Drumeție ușoară de iarnă: ce iei cu tine pe traseu apare prima dată în iFemeie ."
+    },
     {
       "title": "TwinStore.ro – Parfumuri originale și cosmetice online",
       "link": "https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online/",
@@ -65,15 +71,15 @@
       "link": "https://ifemeie.ro/infectiile-urinare-cum-se-pot-preveni-mai-usor-de-ce-apare-recidiva-si-ce-categorii-de-pacienti-sunt-cele-mai-afectate/",
       "date": "Fri, 25 Sep 2026 16:51:35 +0000",
       "summary": "Fără simptome evidente la început, dar cu o evoluție imprevizibilă, infecția urinară este tipul de... Articolul Infecțiile urinare: Cum se pot preveni mai uşor, de ce apare recidiva şi ce categorii de pacienţi sunt cele mai afectate? apare prima dată în iFemeie ."
-    },
-    {
-      "title": "De ce peptidele regenerative atrag tot mai mult interesul femeilor?",
-      "link": "https://ifemeie.ro/de-ce-peptidele-regenerative-atrag-tot-mai-mult-interesul-femeilor/",
-      "date": "Fri, 18 Sep 2026 15:59:38 +0000",
-      "summary": "GHK-Cu și peptidele regenerative au devenit tot mai populare în lumea beauty și longevity. Descoperă ce este GHK-Cu, de ce este studiat pentru sănătatea pielii și ce rol are Glow Blend în cercetarea peptidelor. Articolul De ce peptidele regenerative atrag tot mai mult interesul femeilor? apare prima dată în iFemeie ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@iFemeie/117783662448941703",
+      "date": "Mon, 14 Dec 2026 08:14:20 +0000",
+      "content": "O drumeție ușoară de iarnă poate fi o idee foarte bună pentru o zi liberă, mai ales dacă alegi un traseu marcat, scurt și apropiat de o localitate. Aerul rece, zăpada și potecile mai liniștite schimbă ritmul unei ieșiri obișnuite, însă cer pregătire atentă. Acest ghid se adresează persoanelor care vor să meargă câteva ore… https:// ifemeie.ro/drumetie-usoara-de- iarna-ce-iei-cu-tine-pe-traseu/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@iFemeie/117778812469864288",
@@ -139,12 +145,6 @@
       "link": "https://social.5th.ro/@iFemeie/117292871125144024",
       "date": "Fri, 18 Sep 2026 15:59:39 +0000",
       "content": "GHK-Cu și peptidele regenerative au devenit tot mai populare în lumea beauty și longevity. Descoperă ce este GHK-Cu, de ce este studiat pentru sănătatea pielii și ce rol are Glow Blend în cercetarea peptidelor. https:// ifemeie.ro/de-ce-peptidele-reg enerative-atrag-tot-mai-mult-interesul-femeilor/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@iFemeie/117223019189310699",
-      "date": "Sun, 06 Sep 2026 07:55:23 +0000",
-      "content": "Ai terminat masa, cafeaua încă este caldă, iar pe masă apare un pahar mic, parfumat. În astfel de momente, alegerea unui lichior ca digestiv după masă nu ține doar de tărie. Dulceața, nota amară și felul în care băutura se leagă de desert schimbă finalul cinei mai mult decât pare.Multe recomandări reduc digestivul la o… https:// ifemeie.ro/cum-alegi-lichiorul -de-dupa-masa-in-functie-de-aroma-si-desert/"
     }
   ]
 }

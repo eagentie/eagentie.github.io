@@ -4,8 +4,14 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-12-14T01:53:05Z",
+  "updated_at": "2026-12-14T17:20:06Z",
   "site_posts": [
+    {
+      "title": "Cutremur Vrancea 14-12-2026 ora 03:10",
+      "link": "https://cutremurul.ro/cutremur-vrancea-14-12-2026-ora-0310",
+      "date": "Mon, 14 Dec 2026 01:10:31 GMT",
+      "summary": ""
+    },
     {
       "title": "Cutremur Buzău 11-12-2026 ora 15:24",
       "link": "https://cutremurul.ro/cutremur-buzau-11-12-2026-ora-1524",
@@ -71,12 +77,6 @@
       "link": "https://cutremurul.ro/unde-seismice-p-si-s",
       "date": "Thu, 19 Nov 2026 23:17:33 GMT",
       "summary": "Ce sunt undele seismice P, S și de suprafață, cât de repede merg, de ce unda P ajunge prima și cum le folosește INFP pentru avertizarea din București."
-    },
-    {
-      "title": "Seismograful: ce este, cum funcționează și ce arată o seismogramă",
-      "link": "https://cutremurul.ro/seismograf-ce-este-si-cum-functioneaza",
-      "date": "Thu, 19 Nov 2026 23:17:33 GMT",
-      "summary": "Ce este un seismograf, cum înregistrează mișcarea solului, ce arată o seismogramă și cum lucrează Rețeaua seismică națională a INFP, după USGS și INFP."
     }
   ],
   "mastodon_posts": [

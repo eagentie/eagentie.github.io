@@ -4,8 +4,20 @@
   "site_feed": "https://topcomunicate.ro/feed/",
   "mastodon": "https://social.5th.ro/@topcomunicate_ro",
   "mastodon_rss": "https://social.5th.ro/@topcomunicate_ro.rss",
-  "updated_at": "2026-12-14T01:52:46Z",
+  "updated_at": "2026-12-14T17:19:41Z",
   "site_posts": [
+    {
+      "title": "Lanțuri cu role industriale: cum alegi pasul și numărul corect pentru aplicația ta",
+      "link": "https://topcomunicate.ro/alegere-lanturi-cu-role-pas",
+      "date": "Mon, 14 Dec 2026 12:47:07 GMT",
+      "summary": "Afla cum masori pasul si numarul de role pentru a alege lanturi cu role compatibile cu utilajul tau. Ghid practic pentru montaj corect si mentinere."
+    },
+    {
+      "title": "Cum îngrijești pielea naturală după zăpadă și sare",
+      "link": "https://topcomunicate.ro/cum-ingrijesti-pielea-naturala-dupa-zapada-si-sare",
+      "date": "Mon, 14 Dec 2026 07:55:34 GMT",
+      "summary": ""
+    },
     {
       "title": "Cadouri de ziua de naștere pentru frați și prieteni",
       "link": "https://topcomunicate.ro/cadouri-ziua-de-nastere-prieteni",
@@ -65,18 +77,6 @@
       "link": "https://topcomunicate.ro/intrebari-inainte-sa-accepti-oferta",
       "date": "Thu, 19 Nov 2026 18:38:11 GMT",
       "summary": "O ofertă de angajare se compară după atribuții, salariu, program, locul muncii și condițiile contractuale. Întrebări utile înainte de acceptare."
-    },
-    {
-      "title": "Masina nu mai porneste, dar bateria este buna? Defectiunea ascunsa care iti poate da peste cap tot bugetul!",
-      "link": "https://topcomunicate.ro/masina-nu-mai-porneste-dar-bateria-este-buna-defectiunea-ascunsa-care-iti-poate-da-peste-cap-tot-bugetul",
-      "date": "Thu, 19 Nov 2026 09:37:42 GMT",
-      "summary": ""
-    },
-    {
-      "title": "AutoEco: de ce același model de mașină poate avea trei piese diferite și cum o comanzi pe cea corectă",
-      "link": "https://topcomunicate.ro/acelasi-model-piese-diferite",
-      "date": "Wed, 18 Nov 2026 15:07:56 GMT",
-      "summary": "Afla de ce acelasi model de masina poate avea piese diferite si cum folosesti seria de caroserie pentru o comanda corecta, fara retururi."
     }
   ],
   "mastodon_posts": [

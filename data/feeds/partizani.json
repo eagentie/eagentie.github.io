@@ -4,8 +4,14 @@
   "site_feed": "https://partizani.ro/feed/",
   "mastodon": "https://social.5th.ro/@Partizani",
   "mastodon_rss": "https://social.5th.ro/@Partizani.rss",
-  "updated_at": "2026-12-14T01:53:45Z",
+  "updated_at": "2026-12-14T17:20:54Z",
   "site_posts": [
+    {
+      "title": "Paleta caldă de iarnă: cum asortezi cămelul și ciocolatiul",
+      "link": "https://partizani.ro/paleta-calda-de-iarna-cum-asortezi-camelul-si-ciocolatiul/",
+      "date": "Mon, 14 Dec 2026 08:02:33 +0000",
+      "summary": "Iarna te poate împinge ușor spre aceleași combinații de negru, gri și bleumarin. Sunt practice, dar uneori simți nevoia unor ținute mai luminoase și mai personale. Camelul și ciocolatiul oferă o alternativă ușor de purtat: păstrează aspectul îngrijit al unei garderobe de iarnă, dar aduc mai multă căldură vizuală. Cele [&#8230;] Articolul Paleta caldă de iarnă: cum asortezi cămelul și ciocolatiul apare prima dată în Partizani ."
+    },
     {
       "title": "Cum construiești o garderobă cu piese de investiție",
       "link": "https://partizani.ro/garderoba-cu-piese-de-investitie/",
@@ -59,12 +65,6 @@
       "link": "https://partizani.ro/rezistenta-la-apa-a-ceasurilor-ce-inseamna-3-5-sau-20-atm/",
       "date": "Wed, 30 Sep 2026 16:19:22 +0000",
       "summary": "Atunci când alegi un ceas, este ușor să te concentrezi asupra designului, culorii cadranului sau tipului de curea. Totuși, există o specificație tehnică ce poate influența semnificativ experiența de utilizare: rezistența la apă. Aceasta indică nivelul de protecție al mecanismului împotriva pătrunderii apei și te ajută să înțelegi în ce [&#8230;] Articolul Rezistența la apă a ceasurilor: ce înseamnă 3, 5 sau 20 ATM apare prima dată în Partizani ."
-    },
-    {
-      "title": "Ghid pentru o nuntă pe plajă fără stres: Tot ce merită să știi înainte să spui „DA” sub cerul liber",
-      "link": "https://partizani.ro/ghid-pentru-o-nunta-pe-plaja-fara-stres-tot-ce-merita-sa-stii-inainte-sa-spui-da-sub-cerul-liber/",
-      "date": "Mon, 28 Sep 2026 07:52:48 +0000",
-      "summary": "Visezi la o nuntă cu picioarele în nisip și marea drept fundal? E o alegere minunată &#8211; dar, ca orice eveniment special, vine cu propriile ei întrebări: cât costă, câți invitați poți avea, ce acte trebuie făcute, cum se organizează totul de la distanță. Vestea bună? Nimic din toate astea [&#8230;] Articolul Ghid pentru o nuntă pe plajă fără stres: Tot ce merită să știi înainte să spui „DA” sub cerul liber apare prima dată în Partizani ."
     }
   ],
   "mastodon_posts": []
