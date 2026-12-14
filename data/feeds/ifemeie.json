@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-13T09:40:16Z",
+  "updated_at": "2026-12-14T01:54:05Z",
   "site_posts": [
+    {
+      "title": "TwinStore.ro – Parfumuri originale și cosmetice online",
+      "link": "https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online/",
+      "date": "Sun, 13 Dec 2026 11:40:00 +0000",
+      "summary": "Descoperă TwinStore.ro, magazinul online dedicat frumuseții, cu o gamă variată de parfumuri originale, cosmetice, produse de machiaj și îngrijire personală de la branduri internaționale. Articolul TwinStore.ro – Parfumuri originale și cosmetice online apare prima dată în iFemeie ."
+    },
     {
       "title": "Parfumul de seară: cum îl alegi și cum îl aplici",
       "link": "https://ifemeie.ro/parfumul-de-seara-cum-il-alegi-si-cum-il-aplici/",
@@ -65,15 +71,15 @@
       "link": "https://ifemeie.ro/de-ce-peptidele-regenerative-atrag-tot-mai-mult-interesul-femeilor/",
       "date": "Fri, 18 Sep 2026 15:59:38 +0000",
       "summary": "GHK-Cu și peptidele regenerative au devenit tot mai populare în lumea beauty și longevity. Descoperă ce este GHK-Cu, de ce este studiat pentru sănătatea pielii și ce rol are Glow Blend în cercetarea peptidelor. Articolul De ce peptidele regenerative atrag tot mai mult interesul femeilor? apare prima dată în iFemeie ."
-    },
-    {
-      "title": "Cum alegi lichiorul de după masă în funcție de aromă și desert",
-      "link": "https://ifemeie.ro/cum-alegi-lichiorul-de-dupa-masa-in-functie-de-aroma-si-desert/",
-      "date": "Sun, 06 Sep 2026 07:55:22 +0000",
-      "summary": "Ai terminat masa, cafeaua încă este caldă, iar pe masă apare un pahar mic, parfumat.... Articolul Cum alegi lichiorul de după masă în funcție de aromă și desert apare prima dată în iFemeie ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@iFemeie/117778812469864288",
+      "date": "Sun, 13 Dec 2026 11:40:55 +0000",
+      "content": "Descoperă TwinStore.ro, magazinul online dedicat frumuseții, cu o gamă variată de parfumuri originale, cosmetice, produse de machiaj și îngrijire personală de la branduri internaționale. # cosmeticeonline # parfumurioriginale # TwinStore https:// ifemeie.ro/twinstore-parfumuri -originale-cosmetice-online/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@iFemeie/117766646321678899",
@@ -139,12 +145,6 @@
       "link": "https://social.5th.ro/@iFemeie/117223019189310699",
       "date": "Sun, 06 Sep 2026 07:55:23 +0000",
       "content": "Ai terminat masa, cafeaua încă este caldă, iar pe masă apare un pahar mic, parfumat. În astfel de momente, alegerea unui lichior ca digestiv după masă nu ține doar de tărie. Dulceața, nota amară și felul în care băutura se leagă de desert schimbă finalul cinei mai mult decât pare.Multe recomandări reduc digestivul la o… https:// ifemeie.ro/cum-alegi-lichiorul -de-dupa-masa-in-functie-de-aroma-si-desert/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@iFemeie/117217144344496869",
-      "date": "Sat, 05 Sep 2026 07:01:20 +0000",
-      "content": "Orice companie aeriană serioasă își pregătește singură oamenii. După semnarea contractului, noua angajată intră într-un program intern de training, cu proceduri de siguranță, echipamente, primul ajutor și serviciu la bord, încheiat cu examene. Atunci, întrebarea vine firesc: dacă pregătirea profesională este oricum asigurată de angajator, la ce ar mai folosi o pregătire înainte? Răspunsul stă… https:// ifemeie.ro/merita-un-curs-stew ardesa-ce-conteaza-cu-adevarat-la-recrutare/"
     }
   ]
 }
