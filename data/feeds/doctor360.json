@@ -4,8 +4,14 @@
   "site_feed": "https://doctor360.ro/feed/",
   "mastodon": "https://social.5th.ro/@doctor360",
   "mastodon_rss": "https://social.5th.ro/@doctor360.rss",
-  "updated_at": "2026-12-14T17:21:00Z",
+  "updated_at": "2026-12-15T13:53:57Z",
   "site_posts": [
+    {
+      "title": "Laserul în tratamentul parodontal: descoperă ce se întâmplă dincolo de procedură",
+      "link": "https://doctor360.ro/laserul-in-tratamentul-parodontal-descopera-ce-se-intampla-dincolo-de-procedura/",
+      "date": "Tue, 15 Dec 2026 08:59:55 +0000",
+      "summary": "Tehnologia din cabinetul stomatologic a evoluat spectaculos în ultimii ani, iar tratamentul parodontal asistat de laser este tot mai des menționat printre opțiunile moderne de îngrijire. Atunci când te confrunți cu sângerări gingivale sau cu diagnosticul de parodontoză, este firesc să îți dorești o soluție eficientă, confortabilă și cât mai puțin invazivă. Totuși, dincolo de [&#8230;] Articolul Laserul în tratamentul parodontal: descoperă ce se întâmplă dincolo de procedură apare prima dată în Doctor 360 ."
+    },
     {
       "title": "Scripete, troliu sau electropalan: cum urci materialele la etaj fără macara",
       "link": "https://doctor360.ro/scripete-troliu-sau-electropalan-cum-urci-materialele-la-etaj-fara-macara/",
@@ -71,15 +77,15 @@
       "link": "https://doctor360.ro/cand-se-recomanda-testul-cu-spirometru-si-ce-rezultate-ofera/",
       "date": "Fri, 22 May 2026 15:40:14 +0000",
       "summary": "Foarte multe boli pulmonare evoluează lent și pot rămâne mult timp neobservate. Uneori, simptomele sunt puse pe seama oboselii, sedentarismului sau înaintării în vârstă. Tocmai de aceea, spirometria joacă un rol important în depistarea precoce a problemelor respiratorii și în evaluarea severității acestora.Iar partea interesantă este că testul poate evidenția modificări pulmonare chiar înainte ca [&#8230;] Articolul Când se recomandă testul cu spirometru și ce rezultate oferă? apare prima dată în Doctor 360 ."
-    },
-    {
-      "title": "Claritate medicală: Cum funcționează testarea genetică și cine are nevoie de ea?",
-      "link": "https://doctor360.ro/claritate-medicala-cum-functioneaza-testarea-genetica-si-cine-are-nevoie-de-ea/",
-      "date": "Wed, 20 May 2026 18:29:53 +0000",
-      "summary": "Testarea genetică oferă informații importante pentru pacienții aflați în diferite etape ale vieții sau ale bolii. Recomandările pentru testele genetice depind de contextul individual al pacientului, de istoricul medical personal, de cel familial și de planurile de sănătate. Întrucât presupune un proces complex, de care nu e nevoie întotdeauna, e esențial să înțelegem de la [&#8230;] Articolul Claritate medicală: Cum funcționează testarea genetică și cine are nevoie de ea? apare prima dată în Doctor 360 ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@doctor360/117789504057687038",
+      "date": "Tue, 15 Dec 2026 08:59:56 +0000",
+      "content": "💡Tehnologia din cabinetul stomatologic a evoluat spectaculos în ultimii ani, iar tratamentul parodontal asistat de laser este tot mai des menționat printre opțiunile moderne de îngrijire. Atunci când te confrunți cu sângerări gingivale sau cu diagnosticul de parodontoză, este firesc să îți dorești o soluție eficientă, confortabilă și cât mai puțin invazivă.Totuși, dincolo de beneficiile… 💡 https:// doctor360.ro/laserul-in-tratam entul-parodontal-descopera-ce-se-intampla-dincolo-de-procedura/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@doctor360/117667941160833474",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@doctor360/116618979897271116",
       "date": "Fri, 22 May 2026 15:40:14 +0000",
       "content": "💡Foarte multe boli pulmonare evoluează lent și pot rămâne mult timp neobservate. Uneori, simptomele sunt puse pe seama oboselii, sedentarismului sau înaintării în vârstă. Tocmai de aceea, spirometria joacă un rol important în depistarea precoce a problemelor respiratorii și în evaluarea severității acestora.Iar partea interesantă este că testul poate evidenția modificări pulmonare chiar înainte ca… 💡 https:// doctor360.ro/cand-se-recomanda -testul-cu-spirometru-si-ce-rezultate-ofera/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@doctor360/116608322398753862",
-      "date": "Wed, 20 May 2026 18:29:54 +0000",
-      "content": "💡Testarea genetică oferă informații importante pentru pacienții aflați în diferite etape ale vieții sau ale bolii. Recomandările pentru testele genetice depind de contextul individual al pacientului, de istoricul medical personal, de cel familial și de planurile de sănătate. Întrucât presupune un proces complex, de care nu e nevoie întotdeauna, e esențial să înțelegem de la… 💡 https:// doctor360.ro/claritate-medical a-cum-functioneaza-testarea-genetica-si-cine-are-nevoie-de-ea/"
     }
   ]
 }

@@ -4,8 +4,14 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-14T17:21:29Z",
+  "updated_at": "2026-12-15T13:54:24Z",
   "site_posts": [
+    {
+      "title": "Pensiunea Norica",
+      "link": "https://top15.ro/cazare-in-marginimea-sibiului",
+      "date": "Mon, 14 Dec 2026 19:26:51 GMT",
+      "summary": "Dragi oaspeti, Pensiunea, Destinata Exclusiv Adultilor, este situata in comuna Gura Raului, comuna care face parte din salba celor mai vechi, frumoase si"
+    },
     {
       "title": "Ținute masculine pentru o vacanță de iarnă la oraș",
       "link": "https://top15.ro/tinute-masculine-pentru-o-vacanta-de-iarna-la-oras",
@@ -71,12 +77,6 @@
       "link": "https://top15.ro/originea-si-semnificatia-numelui-bogdan",
       "date": "Thu, 26 Nov 2026 12:21:54 GMT",
       "summary": "Din slavă: „dat de Dumnezeu”. Originea, variantele și istoria numelui Bogdan, de la întemeietorul Moldovei până azi."
-    },
-    {
-      "title": "Originea și semnificația numelui Ștefan",
-      "link": "https://top15.ro/originea-si-semnificatia-numelui-stefan",
-      "date": "Thu, 26 Nov 2026 12:21:54 GMT",
-      "summary": "Din grecescul „stephanos”: „cunună”. Originea, variantele și ziua onomastică (27 decembrie), explicate pe scurt."
     }
   ],
   "mastodon_posts": [
