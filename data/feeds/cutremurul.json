@@ -4,8 +4,14 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-12-15T13:53:06Z",
+  "updated_at": "2026-12-16T06:58:11Z",
   "site_posts": [
+    {
+      "title": "Cutremur Buzău 15-12-2026 ora 15:13",
+      "link": "https://cutremurul.ro/cutremur-buzau-15-12-2026-ora-1513",
+      "date": "Tue, 15 Dec 2026 13:13:08 GMT",
+      "summary": ""
+    },
     {
       "title": "Cutremur Vrancea 15-12-2026 ora 12:59",
       "link": "https://cutremurul.ro/cutremur-vrancea-15-12-2026-ora-1259",
@@ -71,12 +77,6 @@
       "link": "https://cutremurul.ro/animale-de-companie-la-cutremur",
       "date": "Thu, 19 Nov 2026 23:42:43 GMT",
       "summary": "Ce pui în rucsacul de urgență pentru câine sau pisică, câtă apă îi trebuie și ce faci cu animalul după cutremur, după DSU, Guvernul României și FEMA."
-    },
-    {
-      "title": "Cutremure în Banat și Crișana: de ce se produc și care au fost cele mai mari",
-      "link": "https://cutremurul.ro/cutremure-in-banat-si-crisana",
-      "date": "Thu, 19 Nov 2026 23:31:20 GMT",
-      "summary": "Ce fel de cutremure se produc în Banat, Crișana și Maramureș, de ce, ce magnitudini au atins și ce a fost la Banloc în 1991 și la Arad în 2023, după INFP."
     }
   ],
   "mastodon_posts": [

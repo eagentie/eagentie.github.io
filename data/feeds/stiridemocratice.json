@@ -4,8 +4,14 @@
   "site_feed": "https://stiridemocratice.ro/feed/",
   "mastodon": "https://social.5th.ro/@stiri_democratice",
   "mastodon_rss": "https://social.5th.ro/@stiri_democratice.rss",
-  "updated_at": "2026-12-15T13:54:02Z",
+  "updated_at": "2026-12-16T06:59:03Z",
   "site_posts": [
+    {
+      "title": "Ce găsești pe site-ul Senatului: proiectele de lege, comisiile și ședințele în direct",
+      "link": "https://stiridemocratice.ro/site-senat-proiecte-de-lege-comisii-sedinte",
+      "date": "Tue, 15 Dec 2026 15:30:00 GMT",
+      "summary": ""
+    },
     {
       "title": "„Pecetea celor Fara de Frica”",
       "link": "https://stiridemocratice.ro/lansarea-pecetea-celor",
@@ -70,12 +76,6 @@
       "title": "Cum eviți să combini alcoolul cu sesiunile lungi la păcănele",
       "link": "https://stiridemocratice.ro/cum-eviti-sa-combini-alcoolul-cu-sesiunile-lungi-la-pacanele",
       "date": "Sat, 15 Nov 2025 10:03:28 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Jurnalul pariorului: cum îți notezi și analizezi biletele jucate",
-      "link": "https://stiridemocratice.ro/jurnalul-pariorului-cum-iti-notezi-si-analizezi-biletele-jucate",
-      "date": "Fri, 14 Nov 2025 09:07:58 GMT",
       "summary": ""
     }
   ],
