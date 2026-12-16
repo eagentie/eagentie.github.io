@@ -4,8 +4,14 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-16T06:59:01Z",
+  "updated_at": "2026-12-16T17:57:58Z",
   "site_posts": [
+    {
+      "title": "Tratament naturist pentru cancer: ce spun studiile",
+      "link": "https://doctorite.ro/tratament-naturist-cancer-ce-spun-studiile",
+      "date": "Wed, 16 Dec 2026 08:15:00 GMT",
+      "summary": "Diferența dintre terapii complementare și medicina alternativă, ce arată studiile despre supraviețuire, ce recomandă ghidurile și semnalele de alarmă."
+    },
     {
       "title": "Sănătatea digestivă începe cu obiceiurile zilnice: ce rol au alimentația și rutina",
       "link": "https://doctorite.ro/sanatatea-digestiva-incepe-cu-obiceiurile-zilnice-ce-rol-au-alimentatia-si-rutina",
@@ -71,12 +77,6 @@
       "link": "https://doctorite.ro/colposcopie-investigatie-ginecologica",
       "date": "Tue, 03 Nov 2026 15:42:44 GMT",
       "summary": "Colposcopia permite examinarea detaliata a colului uterin pentru identificarea leziunilor precanceroase. Afla cand este indicata si cum te pregatesti."
-    },
-    {
-      "title": "Durerea care revine: de ce reabilitarea nu se oprește când trece durerea",
-      "link": "https://doctorite.ro/durerea-care-revine-reabilitare-fizioterapie-kinetoterapie",
-      "date": "Sat, 24 Oct 2026 16:23:01 GMT",
-      "summary": "Durerea de spate, umăr sau genunchi revine la aceleași mișcări? De ce reabilitarea nu se oprește când trece durerea și ce rol au fizioterapia și kinetoterapia."
     }
   ],
   "mastodon_posts": [

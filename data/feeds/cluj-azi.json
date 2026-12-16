@@ -4,8 +4,14 @@
   "site_feed": "https://cluj-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@cluj",
   "mastodon_rss": "https://social.5th.ro/@cluj.rss",
-  "updated_at": "2026-12-16T06:58:23Z",
+  "updated_at": "2026-12-16T17:57:06Z",
   "site_posts": [
+    {
+      "title": "Taekwondisti de la ACS Delta MMA Cluj-Napoca ( Taekwon-do) castiga medalii la Cupa Europei 2026 , Porec -Croatia",
+      "link": "https://cluj-azi.ro/medalii-taekwon-do-cupa-europei",
+      "date": "Wed, 16 Dec 2026 07:17:42 GMT",
+      "summary": "Sportivii de taekwon do de la ACS Delta MMA Cluj-Napoca au cucerit 13 medalii la Cupa Europei 2026 din Porec, Croatia. Rus Jasmine a obtinut trei aur."
+    },
     {
       "title": "Tinerii din Cluj care își doresc o carieră în fotografia comercială și-au construit portofolii cu produse de la nouă branduri românești",
       "link": "https://cluj-azi.ro/tinerii-din-cluj-care-isi-doresc-cariera-in-fotografia-comerciala",
@@ -71,12 +77,6 @@
       "link": "https://cluj-azi.ro/cum-pregatesti-site-ul-pentru-urmatorul-update-de-algoritm-google",
       "date": "Fri, 14 Nov 2025 07:32:14 GMT",
       "summary": "Cum pregătești site-ul pentru un nou update Google: conținut și E-E-A-T, experiența vizitatorilor, Core Web Vitals, linkuri, indexare și monitorizare."
-    },
-    {
-      "title": "Greșeli SEO în Cluj – cum le eviți (checklist 2025)",
-      "link": "https://cluj-azi.ro/greseli-articole-seo-de-evitat",
-      "date": "Mon, 18 Aug 2025 09:06:21 GMT",
-      "summary": "Greșelile SEO care te țin departe de prima pagină în Cluj: thin content, titluri slabe, interlinking incoerent, canibalizare și lipsa localizării."
     }
   ],
   "mastodon_posts": [

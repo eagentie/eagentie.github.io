@@ -4,8 +4,20 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-16T06:59:23Z",
+  "updated_at": "2026-12-16T17:58:34Z",
   "site_posts": [
+    {
+      "title": "Botez, cununie sau nuntă mică la Pensiunea Amonte",
+      "link": "https://top15.ro/evenimente-private-sibiu-pensiunea-amonte",
+      "date": "Wed, 16 Dec 2026 09:09:09 GMT",
+      "summary": "Botez, cununie civilă, nuntă mică sau aniversare lângă Sibiu: Pensiunea Amonte închiriază întreaga casă pentru un weekend, cu masa gătită la fața locului."
+    },
+    {
+      "title": "Cele mai frumoase 15 colinde de Crăciun",
+      "link": "https://top15.ro/cele-mai-frumoase-15-colinde-de-craciun",
+      "date": "Wed, 16 Dec 2026 08:35:00 GMT",
+      "summary": "15 colinde de Crăciun pe care le știu copiii și bunicii: ce spune fiecare, care au autor cunoscut și pe care le alegi pentru colindat sau pentru o serbare."
+    },
     {
       "title": "Pensiunea Norica",
       "link": "https://top15.ro/cazare-in-marginimea-sibiului",
@@ -65,18 +77,6 @@
       "link": "https://top15.ro/nume-de-baieti-2026",
       "date": "Thu, 26 Nov 2026 12:21:54 GMT",
       "summary": "Top 15 nume de băieți pentru 2026, de la Luca și Matei la Andrei și Ștefan: semnificația, originea și ziua onomastică a fiecăruia."
-    },
-    {
-      "title": "Nume de fete 2026: top 15, loc cu loc, cu semnificația lor",
-      "link": "https://top15.ro/nume-de-fete-2026",
-      "date": "Thu, 26 Nov 2026 12:21:54 GMT",
-      "summary": "Top 15 nume de fete pentru 2026, de la Sofia și Maria la Ilinca și Teodora: semnificația, originea și ziua onomastică a fiecăruia."
-    },
-    {
-      "title": "Originea și semnificația numelui Bogdan",
-      "link": "https://top15.ro/originea-si-semnificatia-numelui-bogdan",
-      "date": "Thu, 26 Nov 2026 12:21:54 GMT",
-      "summary": "Din slavă: „dat de Dumnezeu”. Originea, variantele și istoria numelui Bogdan, de la întemeietorul Moldovei până azi."
     }
   ],
   "mastodon_posts": [
