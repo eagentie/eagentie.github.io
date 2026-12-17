@@ -4,8 +4,14 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-12-17T00:01:09Z",
+  "updated_at": "2026-12-17T05:47:15Z",
   "site_posts": [
+    {
+      "title": "Cutremur Buzău 17-12-2026 ora 04:19",
+      "link": "https://cutremurul.ro/cutremur-buzau-17-12-2026-ora-0419",
+      "date": "Thu, 17 Dec 2026 02:19:56 GMT",
+      "summary": ""
+    },
     {
       "title": "Cutremur Buzău 15-12-2026 ora 15:13",
       "link": "https://cutremurul.ro/cutremur-buzau-15-12-2026-ora-1513",
@@ -71,12 +77,6 @@
       "link": "https://cutremurul.ro/mobilier-inalt-second-stabilitate",
       "date": "Fri, 20 Nov 2026 10:13:24 GMT",
       "summary": "Mobilier înalt second-hand: verifică stabilitatea, îmbinările, transportul și ancorarea sigură a bibliotecilor și dulapurilor."
-    },
-    {
-      "title": "Animalele de companie la cutremur: ce pregătești și ce faci",
-      "link": "https://cutremurul.ro/animale-de-companie-la-cutremur",
-      "date": "Thu, 19 Nov 2026 23:42:43 GMT",
-      "summary": "Ce pui în rucsacul de urgență pentru câine sau pisică, câtă apă îi trebuie și ce faci cu animalul după cutremur, după DSU, Guvernul României și FEMA."
     }
   ],
   "mastodon_posts": [
