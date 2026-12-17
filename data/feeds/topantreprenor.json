@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-16T17:57:42Z",
+  "updated_at": "2026-12-17T00:01:51Z",
   "site_posts": [
+    {
+      "title": "Ce pachet de găzduire web alegi pentru un magazin online?",
+      "link": "https://topantreprenor.ro/gazduire-web-pentru-magazin-online",
+      "date": "Wed, 16 Dec 2026 19:14:39 GMT",
+      "summary": "Află cum alegi un serviciu de găzduire web pentru magazinul tău online și care sunt diferențele dintre WordPress Hosting, WooCommerce și Managed VPS."
+    },
     {
       "title": "B-Cell implementează în 2027 patru proiecte fotovoltaice de 1,5 MW finanțate prin AFIR",
       "link": "https://topantreprenor.ro/b-cell-proiecte-fotovoltaice-afir",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/verificarea-compatibilitatii-piese-auto",
       "date": "Fri, 20 Nov 2026 06:52:44 GMT",
       "summary": "O piesă care arată identic poate să nu fie compatibilă cu vehiculul tău. Cum reduci riscul unei achiziții greșite."
-    },
-    {
-      "title": "Ai o Dacia si ti s-a stricat ceva la ea? Trucul pe care multi soferi il descopera abia dupa ce au cheltuit o avere!",
-      "link": "https://topantreprenor.ro/ai-o-dacia-si-ti-s-a-stricat-ceva-la-ea-trucul-pe-care-multi-soferi-il-descopera-abia-dupa-ce-au-cheltuit-o-avere",
-      "date": "Thu, 19 Nov 2026 09:35:57 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
