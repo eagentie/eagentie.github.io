@@ -4,8 +4,14 @@
   "site_feed": "https://pr360.ro/feed/",
   "mastodon": "https://social.5th.ro/@pr360",
   "mastodon_rss": "https://social.5th.ro/@pr360.rss",
-  "updated_at": "2026-12-17T05:46:57Z",
+  "updated_at": "2026-12-17T12:57:10Z",
   "site_posts": [
+    {
+      "title": "Cum ceri informații de interes public: pași și termene",
+      "link": "https://pr360.ro/cum-ceri-informatii-de-interes-public-pasi-si-termene",
+      "date": "Thu, 17 Dec 2026 08:40:00 GMT",
+      "summary": ""
+    },
     {
       "title": "Silviu Brînzoi: „Tratamentul din spital nu se întrerupe niciodată”",
       "link": "https://pr360.ro/silviu-brinzoi-terapie-complementara-nu-inlocuieste-oncologul",
@@ -70,12 +76,6 @@
       "title": "Închirieri auto în Cluj-Napoca: cum eviți lipsa de mașini în sezonul de vară",
       "link": "https://pr360.ro/inchirieri-auto-in-cluj-napoca-cum-eviti-lipsa-de-masini-in-sezonul-de-vara",
       "date": "Sat, 07 Mar 2026 09:58:00 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cum vinzi servicii scumpe online: funnel-uri care respectă procesul uman de decizie",
-      "link": "https://pr360.ro/cum-vinzi-servicii-scumpe-online-in-2026-funnel-uri-care-respecta-procesul-uman-de-decizie",
-      "date": "Fri, 06 Mar 2026 19:02:00 GMT",
       "summary": ""
     }
   ],

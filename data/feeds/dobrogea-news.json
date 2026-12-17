@@ -4,8 +4,14 @@
   "site_feed": "https://dobrogea-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@dobrogea",
   "mastodon_rss": "https://social.5th.ro/@dobrogea.rss",
-  "updated_at": "2026-12-17T05:47:17Z",
+  "updated_at": "2026-12-17T12:57:37Z",
   "site_posts": [
+    {
+      "title": "Fă-ți iarna car și vara sanie: cum își pregătesc afacerile din Constanța și Tulcea planul de marketing pentru sezonul următor",
+      "link": "https://dobrogea-news.ro/plan-marketing-constanta-tulcea",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "summary": "Cum pregătești marketingul sezonului următor în Constanța și Tulcea, pornind de la data la care ai nevoie de vânzări, în turism, vinuri, agricultură și export."
+    },
     {
       "title": "Un copil are nevoie de terapii de recuperare. Asociația Îngerașul Copiilor face apel la solidaritate",
       "link": "https://dobrogea-news.ro/un-copil-are-nevoie-de-terapii-de-recuperare-apel-la-solidaritate",
@@ -70,12 +76,6 @@
       "title": "Materiale promoționale personalizate pentru companii: ce alegi în funcție de campanie și buget",
       "link": "https://dobrogea-news.ro/materiale-promotionale-personalizate-pentru-companii-ce-alegi-in-functie-de-campanie-si-buget",
       "date": "Wed, 08 Apr 2026 03:14:24 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Forumvideochat.ro și VivaDiva: ce spun modelele despre realitatea din studiourile de videochat din Iași",
-      "link": "https://dobrogea-news.ro/forumvideochat-ro-si-vivadiva-ce-spun-modelele-despre-realitatea-din-studiourile-de-videochat-din-iasi",
-      "date": "Mon, 30 Mar 2026 17:18:37 GMT",
       "summary": ""
     }
   ],
