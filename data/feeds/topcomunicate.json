@@ -4,8 +4,14 @@
   "site_feed": "https://topcomunicate.ro/feed/",
   "mastodon": "https://social.5th.ro/@topcomunicate_ro",
   "mastodon_rss": "https://social.5th.ro/@topcomunicate_ro.rss",
-  "updated_at": "2026-12-18T02:16:19Z",
+  "updated_at": "2026-12-18T08:20:16Z",
   "site_posts": [
+    {
+      "title": "Uscătoare de mâini sau prosoape de hârtie? Cum alegi soluția potrivită pentru grupurile sanitare profesionale",
+      "link": "https://topcomunicate.ro/uscare-maini-grupurile-sanitare",
+      "date": "Fri, 18 Dec 2026 06:51:00 GMT",
+      "summary": "Afla cum alegi intre uscatoarele electrice si prosoapele de hartie pentru grupurile sanitare, analizand costurile si igiena."
+    },
     {
       "title": "Lanțuri cu role industriale: cum alegi pasul și numărul corect pentru aplicația ta",
       "link": "https://topcomunicate.ro/alegere-lanturi-cu-role-pas",
@@ -71,12 +77,6 @@
       "link": "https://topcomunicate.ro/uscatoare-de-maini-profesionale",
       "date": "Mon, 23 Nov 2026 10:25:00 GMT",
       "summary": "Descopera cum functioneaza sistemele automate de uscare si ce criterii tehnice conteaza la selectarea echipamentului pentru hoteluri si restaurante."
-    },
-    {
-      "title": "Ofertă de angajare: întrebări înainte să accepți",
-      "link": "https://topcomunicate.ro/intrebari-inainte-sa-accepti-oferta",
-      "date": "Thu, 19 Nov 2026 18:38:11 GMT",
-      "summary": "O ofertă de angajare se compară după atribuții, salariu, program, locul muncii și condițiile contractuale. Întrebări utile înainte de acceptare."
     }
   ],
   "mastodon_posts": [
