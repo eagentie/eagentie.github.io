@@ -4,8 +4,14 @@
   "site_feed": "https://ziar360.ro/feed/",
   "mastodon": "https://social.5th.ro/@ziar360",
   "mastodon_rss": "https://social.5th.ro/@ziar360.rss",
-  "updated_at": "2026-12-18T08:20:36Z",
+  "updated_at": "2026-12-18T15:44:41Z",
   "site_posts": [
+    {
+      "title": "Ce include un abonament de curățenie pentru birouri",
+      "link": "https://ziar360.ro/ce-include-un-abonament-de-curatenie-pentru-birouri",
+      "date": "Fri, 18 Dec 2026 09:10:18 GMT",
+      "summary": ""
+    },
     {
       "title": "Sharm el Sheikh și Istanbul îți aduc iarna fără frig",
       "link": "https://ziar360.ro/sharm-el-sheikh-si-istanbul-iti-aduc-iarna-fara-frig",
@@ -71,12 +77,6 @@
       "link": "https://ziar360.ro/divertisment-interactiv-rezultat",
       "date": "Fri, 16 Oct 2026 11:13:04 GMT",
       "summary": "Tehnologia a adaugat statistici live si optiuni de participare. Afla cum interactiunea modifica perceptia asupra rezultatului in divertisment."
-    },
-    {
-      "title": "Explorat, platforma fondată în Suceava care oferă peste 400.000 de experiențe turistice",
-      "link": "https://ziar360.ro/explorat-platforma-fondata-in-suceava-care-ofera-peste-400000-de-experiente-turistice",
-      "date": "Fri, 16 Oct 2026 11:11:52 GMT",
-      "summary": "Explorat - O platformă de rezervări fondată în Suceava de antreprenori români aduce la un loc experiențe turistice din întreaga lume."
     }
   ],
   "mastodon_posts": [

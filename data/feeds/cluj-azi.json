@@ -4,8 +4,14 @@
   "site_feed": "https://cluj-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@cluj",
   "mastodon_rss": "https://social.5th.ro/@cluj.rss",
-  "updated_at": "2026-12-18T08:20:51Z",
+  "updated_at": "2026-12-18T15:44:55Z",
   "site_posts": [
+    {
+      "title": "Când osul are nevoie de sprijin înainte de implant: ce presupune adiția osoasă și cum contribuie tehnologia laser la o vindecare mai blândă",
+      "link": "https://cluj-azi.ro/cand-osul-are-nevoie-de-sprijin-inainte-de-implant-ce-presupune-aditia-osoasa-si-cum-contribuie-tehnologia-laser-la-o-vindecare-mai-blanda",
+      "date": "Fri, 18 Dec 2026 09:29:32 GMT",
+      "summary": ""
+    },
     {
       "title": "De la aeroport la prima oprire în Cluj cu GCA Rent a Car",
       "link": "https://cluj-azi.ro/aeroport-prima-oprire-cluj-gca-rent-a-car",
@@ -71,12 +77,6 @@
       "link": "https://cluj-azi.ro/modelele-afla-pe-forumvideochat-ro-adevarul-despre-vivadiva-si-celelalte-studiouri-de-videochat-din-iasi",
       "date": "Mon, 30 Mar 2026 17:15:10 GMT",
       "summary": ""
-    },
-    {
-      "title": "2025: advertoriale de autor vs advertoriale scrise generic, ce funcționează mai bine",
-      "link": "https://cluj-azi.ro/2025-advertoriale-de-autor-vs-advertoriale-scrise-generic-ce-functioneaza-mai-bine",
-      "date": "Mon, 01 Dec 2025 06:42:20 GMT",
-      "summary": "Advertorialul de autor sau cel scris generic? De ce conținutul șablon nu mai convinge și ce aduc vocea proprie și autoritatea autorului."
     }
   ],
   "mastodon_posts": [

@@ -4,8 +4,14 @@
   "site_feed": "https://afaceri24.ro/feed/",
   "mastodon": "https://social.5th.ro/@afaceri24",
   "mastodon_rss": "https://social.5th.ro/@afaceri24.rss",
-  "updated_at": "2026-12-18T08:21:05Z",
+  "updated_at": "2026-12-18T15:45:11Z",
   "site_posts": [
+    {
+      "title": "5 produse de la PetPal utile pentru îngrijirea câinelui acasă",
+      "link": "https://afaceri24.ro/produse-ingrijire-cainelui-acasa",
+      "date": "Fri, 18 Dec 2026 08:57:42 GMT",
+      "summary": "Afla cum alegi produsele potrivite pentru igiena cainelui acasa. Ghid practic cu sfaturi pentru baie, periaj si protectie antiparazitara."
+    },
     {
       "title": "Vitamina B12 în rutina zilnică: cum folosești mesele ca reper pentru administrare",
       "link": "https://afaceri24.ro/vitamina-b12-in-rutina-zilnica-cum-folosesti-mesele-ca-reper-pentru-administrare",
@@ -71,12 +77,6 @@
       "link": "https://afaceri24.ro/traficul-schimba-tipul-murdariei",
       "date": "Thu, 22 Oct 2026 07:55:00 GMT",
       "summary": "Curățarea mochetelor în Oradea: diferențe între zonele cu trafic, suprafața accesibilă, suport și organizarea lucrării."
-    },
-    {
-      "title": "Shining Crown și seria sa: ce diferă între variante",
-      "link": "https://afaceri24.ro/shining-crown-variantesloturi",
-      "date": "Tue, 20 Oct 2026 16:15:20 GMT",
-      "summary": "Descopera diferenta dintre Shining Crown original si variantele 40 Lines. Compara grilele, liniile si sistemele de jackpot pentru a alege varianta."
     }
   ],
   "mastodon_posts": [

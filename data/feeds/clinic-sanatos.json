@@ -4,8 +4,14 @@
   "site_feed": "https://clinic-sanatos.ro/feed/",
   "mastodon": "https://social.5th.ro/@clinic_sanatos",
   "mastodon_rss": "https://social.5th.ro/@clinic_sanatos.rss",
-  "updated_at": "2026-12-18T08:21:26Z",
+  "updated_at": "2026-12-18T15:45:31Z",
   "site_posts": [
+    {
+      "title": "Cum recunoști din timp semnele bolii parodontale și de ce abordarea modernă cu laser schimbă complet experiența pacientului",
+      "link": "https://clinic-sanatos.ro/cum-recunosti-din-timp-semnele-bolii-parodontale-si-de-ce-abordarea-moderna-cu-laser-schimba-complet-experienta-pacientului/",
+      "date": "Fri, 18 Dec 2026 08:57:22 +0000",
+      "summary": "Puțini oameni merg la medicul stomatolog atunci când observă puțin sânge pe periuța de dinți.... Articolul Cum recunoști din timp semnele bolii parodontale și de ce abordarea modernă cu laser schimbă complet experiența pacientului apare prima dată în Clinic Sanatos ."
+    },
     {
       "title": "Vergeturile: de ce apar si cum ai grija de pielea corpului",
       "link": "https://clinic-sanatos.ro/vergeturi-si-grija-de-pielea/",
@@ -71,15 +77,15 @@
       "link": "https://clinic-sanatos.ro/ce-ceasuri-inteligente-sunt-bune-pentru-stres-si-recuperare/",
       "date": "Fri, 24 Apr 2026 06:56:00 +0000",
       "summary": "Cele mai bune smartwatch-uri pentru stres și recuperare sunt cele care oferă monitorizare avansată a... Articolul Ce ceasuri inteligente sunt bune pentru stres și recuperare? apare prima dată în Clinic Sanatos ."
-    },
-    {
-      "title": "Cum arată autismul la maturitate, dincolo de diagnostic",
-      "link": "https://clinic-sanatos.ro/cum-arata-autismul-la-maturitate-dincolo-de-diagnostic/",
-      "date": "Wed, 22 Apr 2026 15:52:09 +0000",
-      "summary": "Imaginea despre autism a fost construită de-a lungul timpului aproape exclusiv în jurul copiilor. Copilul... Articolul Cum arată autismul la maturitate, dincolo de diagnostic apare prima dată în Clinic Sanatos ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@clinic_sanatos/117806481179016769",
+      "date": "Fri, 18 Dec 2026 08:57:26 +0000",
+      "content": "Puțini oameni merg la medicul stomatolog atunci când observă puțin sânge pe periuța de dinți. De cele mai multe ori, reacția firească este să punem totul pe seama unui periaj mai energic, a unei periuțe cu peri prea duri sau a unei perioade de oboseală și stres. Trece o săptămână, apoi o lună, sângerarea pare… .... https:// clinic-sanatos.ro/cum-recunost i-din-timp-semnele-bolii-parodontale-si-de-ce-abordarea-moderna-cu-laser-schimba-complet-experienta-pacientului/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@clinic_sanatos/117745785342380325",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@clinic_sanatos/116481029613168704",
       "date": "Tue, 28 Apr 2026 06:57:40 +0000",
       "content": "Cele mai bune smartwatch-uri pentru stres și recuperare sunt cele care oferă monitorizare avansată a ritmului cardiac, analiză HRV (variabilitatea ritmului cardiac), tracking al somnului și recomandări personalizate, iar în 2026 modele precum Samsung Galaxy Watch sunt printre cele mai echilibrate opțiuni pentru sănătate și wellbeing.De ce contează monitorizarea stresului și recuperăriiStresul și .... https:// clinic-sanatos.ro/ce-ceasuri-i nteligente-sunt-bune-pentru-stres-si-recuperare/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@clinic_sanatos/116238364211396800",
-      "date": "Mon, 16 Mar 2026 10:24:40 +0000",
-      "content": "Aminoacizii sunt compuși organici esențiali care stau la baza proteinelor din organism. Practic, fiecare celulă, țesut sau organ depinde de prezența acestor molecule pentru a funcționa corect. Proteinele formate din aminoacizi participă la procese fundamentale precum regenerarea celulară, producerea enzimelor și hormonilor sau menținerea structurii musculare. De aceea, aportul adecvat de aminoacizi .... https:// clinic-sanatos.ro/aminoacizii- in-alimentatie-de-ce-sunt-importanti-pentru-organism/"
     }
   ]
 }
