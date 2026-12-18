@@ -4,14 +4,8 @@
   "site_feed": "https://UniversulTech.ro/feed/",
   "mastodon": "https://social.5th.ro/@UniversulTech",
   "mastodon_rss": "https://social.5th.ro/@UniversulTech.rss",
-  "updated_at": "2026-12-17T22:48:44Z",
+  "updated_at": "2026-12-18T02:18:00Z",
   "site_posts": [
-    {
-      "title": "Qwen3 TTS aduce sinteza vocală multilingvă în browser",
-      "link": "https://universultech.ro/qwen3-tts-sinteza-vocala-in-browser/",
-      "date": "Thu, 17 Dec 2026 21:42:22 +0000",
-      "summary": "Qwen3 TTS este un studio AI în browser pentru sinteză vocală multilingvă, proiectarea vocilor din descrieri și clonare vocală, cu acces gratuit pentru teste. Articolul Qwen3 TTS aduce sinteza vocală multilingvă în browser apare prima dată în Universul Tech ."
-    },
     {
       "title": "Multisplit Daikin in Smart Home: 5 automatizari pentru controlul pe zone",
       "link": "https://universultech.ro/multisplit-daikin-in-smart-home-5-automatizari-pentru-controlul-pe-zone/",
@@ -77,6 +71,12 @@
       "link": "https://universultech.ro/camera-de-interior-sau-camera-de-exterior-diferentele-care-conteaza-la-alegere-explicate-de-spy-shop/",
       "date": "Thu, 27 Aug 2026 11:46:06 +0000",
       "summary": "La prima vedere, diferența pare simplă: una se montează în casă, cealaltă afară. În realitate, alegerea ține de mai mult&#8230; Articolul Cameră de interior sau cameră de exterior? Diferențele care contează la alegere, explicate de Spy Shop apare prima dată în Universul Tech ."
+    },
+    {
+      "title": "De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă",
+      "link": "https://universultech.ro/de-la-bord-clasic-la-computer-pe-roti-cat-de-digitala-a-devenit-masina-moderna/",
+      "date": "Wed, 19 Aug 2026 19:36:21 +0000",
+      "summary": "Acum câțiva ani, tehnologia din mașină însemna în principal radio, navigație și câteva comenzi în plus pe volan. Astăzi, multe&#8230; Articolul De la bord clasic la computer pe roți: cât de digitală a devenit mașina modernă apare prima dată în Universul Tech ."
     }
   ],
   "mastodon_posts": [
