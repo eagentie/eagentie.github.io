@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-19T06:09:55Z",
+  "updated_at": "2026-12-19T11:58:46Z",
   "site_posts": [
+    {
+      "title": "Calendarul IC Events 2027. Ce evenimente de business să-ți treci în agendă, de la retailArena la Future Banking Summit",
+      "link": "https://noutati24.ro/calendar-ic-events-2027",
+      "date": "Sat, 19 Dec 2026 08:41:01 GMT",
+      "summary": "Afla ce evenimente de business sunt programate in 2027 la ic events, de la retailArena la Future Banking Summit, si cum te poti pregati pentru ele."
+    },
     {
       "title": "Perchezițiile din 26 noiembrie. PSP spune că au fost vizate firme autorizate și că articolele pirotehnice au fost ridicate ca probe",
       "link": "https://noutati24.ro/perchezitii-firme-pirotehnice-26-noiembrie",
@@ -70,12 +76,6 @@
       "title": "Decantorul nu repară un vin închis: aerisirea și sedimentul cer timpi diferiți",
       "link": "https://noutati24.ro/decantorul-nu-repara-un-vin-inchis-aerisirea-si-sedimentul-cer-timpi-diferiti",
       "date": "Sat, 05 Sep 2026 20:03:42 GMT",
-      "summary": ""
-    },
-    {
-      "title": "O oră vie de limba română pentru copiii din diaspora: „Ora de Poveste” ajunge la ediția a IV-a",
-      "link": "https://noutati24.ro/o-ora-vie-de-limba-romana-pentru-copiii-din-diaspora-ora-de-poveste-ajunge-la-editia-a-iv-a",
-      "date": "Mon, 31 Aug 2026 06:00:15 GMT",
       "summary": ""
     }
   ],

@@ -4,8 +4,38 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-19T06:10:24Z",
+  "updated_at": "2026-12-19T11:59:10Z",
   "site_posts": [
+    {
+      "title": "Ai un magazin? Câte ore pe lună îți ia să depui încasările la bancă?",
+      "link": "https://topantreprenor.ro/ore-pe-luna-depuneri-bancare",
+      "date": "Sat, 19 Dec 2026 08:47:58 GMT",
+      "summary": "Afla cat timp pierzi lunar la banca si cum o firma de paza poate reduce ore pe luna petrecute cu transportul valorilor din magazinul tau."
+    },
+    {
+      "title": "Case de marcat pentru PFA. Obligații fiscale și costuri de operare",
+      "link": "https://topantreprenor.ro/case-de-marcat-pfa",
+      "date": "Sat, 19 Dec 2026 08:40:42 GMT",
+      "summary": "Afla cum stabilesti daca PFA-ul tau are nevoie de case de marcat, ce activitati sunt exceptate si cum compari costurile de achizitie si service."
+    },
+    {
+      "title": "Cash & carry sau furnizor specializat? De unde te aprovizionezi pentru afacerea ta fast-food?",
+      "link": "https://topantreprenor.ro/aprovizionare-fast-food",
+      "date": "Sat, 19 Dec 2026 08:38:33 GMT",
+      "summary": "Afla de unde te aprovizionezi pentru afacerea ta de fast food. Compara avantajele magazinelor cash and carry cu cele ale furnizorilor specializati."
+    },
+    {
+      "title": "Ai nevoie de un grătar electric într-un restaurant vegan?",
+      "link": "https://topantreprenor.ro/gratar-electric-restaurant-vegan",
+      "date": "Sat, 19 Dec 2026 08:35:41 GMT",
+      "summary": "Afla cum alegi un gratar electric pentru restaurantul vegan. Compara dimensiunile si specificatiile tehnice pentru a gestiona eficient orele de varf."
+    },
+    {
+      "title": "Cei mai bogați români: cine sunt și de unde vin cifrele",
+      "link": "https://topantreprenor.ro/cei-mai-bogati-romani",
+      "date": "Sat, 19 Dec 2026 07:50:00 GMT",
+      "summary": ""
+    },
     {
       "title": "Ce pachet de găzduire web alegi pentru un magazin online?",
       "link": "https://topantreprenor.ro/gazduire-web-pentru-magazin-online",
@@ -47,36 +77,6 @@
       "link": "https://topantreprenor.ro/vata-bazaltica-10-cm",
       "date": "Wed, 09 Dec 2026 09:42:00 GMT",
       "summary": "Afla daca 10 cm de vata bazaltica sunt suficienti pentru izolarea casei. Analizam cerintele MC 001-2022 pentru pereti, mansarde si acoperisuri."
-    },
-    {
-      "title": "Containere birou: cum reduci costurile sediului firmei",
-      "link": "https://topantreprenor.ro/containere-birou-cum-reduci-costurile-sediului-firmei",
-      "date": "Wed, 09 Dec 2026 08:18:58 GMT",
-      "summary": "Află de ce tot mai multe firme aleg containere birou izolate în locul chiriilor clasice: buget predictibil, montaj rapid cu macara și confort tot anul."
-    },
-    {
-      "title": "Ce scrii în descrierea firmei pe Google poate ajunge cuvânt cu cuvânt în răspunsul AI-ului",
-      "link": "https://topantreprenor.ro/descriere-firma-google",
-      "date": "Tue, 08 Dec 2026 11:18:45 GMT",
-      "summary": "Din 1.558 de surse citate de AI-ul Google la căutări locale, 73,7% sunt profiluri de companie pe Google. Cum scrii descrierea ca AI-ul să te citeze corect."
-    },
-    {
-      "title": "Cum câștigi încrederea clienților într-o nișă sensibilă",
-      "link": "https://topantreprenor.ro/incredere-clienti-magazin-online-nisa-sensibila",
-      "date": "Mon, 07 Dec 2026 18:44:40 GMT",
-      "summary": "Cum câștigă un magazin online încrederea clienților într-o nișă sensibilă: discreție verificabilă, stoc propriu, informație corectă și zero presiune."
-    },
-    {
-      "title": "Vinzi mai greu, deși oferta e mai bună? Când ajută un rebranding",
-      "link": "https://topantreprenor.ro/rebranding-cand-ajuta-vanzarile",
-      "date": "Fri, 04 Dec 2026 20:53:02 GMT",
-      "summary": "Vinzi mai greu, deși oferta e mai bună? Semnele că afacerea a depășit brandul, când ajută un rebranding și ce verifici înainte să compari oferte."
-    },
-    {
-      "title": "Piese auto second-hand: verificarea compatibilității",
-      "link": "https://topantreprenor.ro/verificarea-compatibilitatii-piese-auto",
-      "date": "Fri, 20 Nov 2026 06:52:44 GMT",
-      "summary": "O piesă care arată identic poate să nu fie compatibilă cu vehiculul tău. Cum reduci riscul unei achiziții greșite."
     }
   ],
   "mastodon_posts": [
