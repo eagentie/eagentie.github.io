@@ -4,8 +4,14 @@
   "site_feed": "https://brasov-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@brasov",
   "mastodon_rss": "https://social.5th.ro/@brasov.rss",
-  "updated_at": "2026-12-19T11:58:40Z",
+  "updated_at": "2026-12-19T16:59:53Z",
   "site_posts": [
+    {
+      "title": "Unic în România: elevii din Adjud fac recensământul acustic",
+      "link": "https://brasov-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071",
+      "date": "Sat, 19 Dec 2026 16:24:05 GMT",
+      "summary": "NOCTURNA 0071: elevii din Adjud, Vrancea, construiesc la „Principele Radu” și „Emil Botta” stațiile pentru recensământul acustic al păsărilor migratoare."
+    },
     {
       "title": "Agenție sau consultant de marketing în Brașov? Ce verifici după un an în care vânzările au fost sub așteptări",
       "link": "https://brasov-azi.ro/agentie-consultant-marketing-brasov",
@@ -70,12 +76,6 @@
       "title": "ecomTEAM 2026: Evenimentul care reunește între 16-18 septembrie comunitatea de eCommerce la Brașov",
       "link": "https://brasov-azi.ro/ecomteam-2026-evenimentul-care-reuneste-intre-16-18-septembrie-comunitatea-de-ecommerce-la-brasov",
       "date": "Mon, 31 Aug 2026 12:07:34 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Ai sub 30 de ani și nu lucrezi, nici nu studiezi? Nu ești singur — și ai o soluție",
-      "link": "https://brasov-azi.ro/ai-sub-30-de-ani-si-nu-lucrezi-nici-nu-studiezi-nu-esti-singur-si-ai-o-solutie",
-      "date": "Thu, 16 Jul 2026 19:24:08 GMT",
       "summary": ""
     }
   ],

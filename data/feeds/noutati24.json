@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-19T11:58:46Z",
+  "updated_at": "2026-12-19T17:00:00Z",
   "site_posts": [
+    {
+      "title": "Ai rămas cu mașina în drum în București sau Ilfov? Ce faci în primele 10 minute",
+      "link": "https://noutati24.ro/tractare-auto-bucuresti-ilfov",
+      "date": "Sat, 19 Dec 2026 12:45:52 GMT",
+      "summary": "Afla cat costa tractarea in Bucuresti si Ilfov si cum primesti ajutor rapid. Tarifele pornesc de la 220 lei, iar interventia dureaza 20-30 de minute."
+    },
     {
       "title": "Calendarul IC Events 2027. Ce evenimente de business să-ți treci în agendă, de la retailArena la Future Banking Summit",
       "link": "https://noutati24.ro/calendar-ic-events-2027",
@@ -70,12 +76,6 @@
       "title": "Cum funcționează sistemele de descărcare la cisternele de combustibil?",
       "link": "https://noutati24.ro/cum-functioneaza-sistemele-de-descarcare-la-cisternele-de-combustibil",
       "date": "Wed, 09 Sep 2026 09:44:26 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Decantorul nu repară un vin închis: aerisirea și sedimentul cer timpi diferiți",
-      "link": "https://noutati24.ro/decantorul-nu-repara-un-vin-inchis-aerisirea-si-sedimentul-cer-timpi-diferiti",
-      "date": "Sat, 05 Sep 2026 20:03:42 GMT",
       "summary": ""
     }
   ],
