@@ -4,8 +4,14 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-19T17:00:41Z",
+  "updated_at": "2026-12-19T20:15:42Z",
   "site_posts": [
+    {
+      "title": "Doctor implant dentar: cum alegi medicul potrivit pentru un tratament sigur și de durată",
+      "link": "https://doctorite.ro/doctor-implant-dentar-cum-alegi-medicul-potrivit-pentru-un-tratament-sigur-si-de-durata",
+      "date": "Sat, 19 Dec 2026 19:03:38 GMT",
+      "summary": ""
+    },
     {
       "title": "Summer body 2027: ce tratamente corporale non-invazive să îți programezi încă din iarnă?",
       "link": "https://doctorite.ro/tratamente-corporale-non-invazive",
@@ -70,12 +76,6 @@
       "title": "Cinci obiceiuri zilnice prin care îți susții imunitatea iarna",
       "link": "https://doctorite.ro/cinci-obiceiuri-zilnice-prin-care-iti-sustii-imunitatea-iarna",
       "date": "Fri, 27 Nov 2026 11:02:41 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Rigiditate articulara dimineata: de ce apare si ce poti face pentru a te misca mai usor?",
-      "link": "https://doctorite.ro/rigiditate-articulara-dimineata-de-ce-apare-si-ce-poti-face-pentru-a-te-misca-mai-usor",
-      "date": "Thu, 26 Nov 2026 06:36:02 GMT",
       "summary": ""
     }
   ],
