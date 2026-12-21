@@ -4,8 +4,14 @@
   "site_feed": "https://topcomunicate.ro/feed/",
   "mastodon": "https://social.5th.ro/@topcomunicate_ro",
   "mastodon_rss": "https://social.5th.ro/@topcomunicate_ro.rss",
-  "updated_at": "2026-12-21T15:06:52Z",
+  "updated_at": "2026-12-21T22:36:29Z",
   "site_posts": [
+    {
+      "title": "Cum te ajută rezidența în Bulgaria dacă vrei să îți deschizi un cont bancar?",
+      "link": "https://topcomunicate.ro/cont-bancar-rezidenta-bulgaria",
+      "date": "Mon, 21 Dec 2026 22:33:11 GMT",
+      "summary": "Afla ce documente si conditii de rezidenta sunt necesare pentru a deschide un cont bancar in Bulgaria si cum gestionezi costurile."
+    },
     {
       "title": "Închizi biroul între Crăciun și Anul Nou? Ce mai rămâne de stabilit după ce ai aprobat concediile?",
       "link": "https://topcomunicate.ro/organizare-birou-craciun-si-anul",
@@ -71,12 +77,6 @@
       "link": "https://topcomunicate.ro/mesaje-informative-fara-promisiuni",
       "date": "Sun, 06 Dec 2026 17:45:07 GMT",
       "summary": "Afla cum sa redactezi texte clare, fara promisiuni care induc in eroare. Verifica sursele si respecta regulile de etica in comunicarea comerciala."
-    },
-    {
-      "title": "„BUCUREȘTI, NOAPTEA NE CHEAMĂ” — noul videoclip muzical românesc al regizorului Patrick Harb (P. HARB)",
-      "link": "https://topcomunicate.ro/patrick-harb-videoclip-bucuresti",
-      "date": "Sun, 29 Nov 2026 23:51:08 GMT",
-      "summary": "Patrick Harb lanseaza videoclipul Bucuresti, Noaptea Ne Cheama, primul filmat despre Lipscani. Vezi cum regizorul surprinde energia noptii in capitala."
     }
   ],
   "mastodon_posts": [

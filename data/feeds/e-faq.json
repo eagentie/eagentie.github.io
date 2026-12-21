@@ -4,8 +4,14 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-21T15:07:44Z",
+  "updated_at": "2026-12-21T22:37:26Z",
   "site_posts": [
+    {
+      "title": "Poți obține rezidența în Bulgaria dacă nu ai un loc de muncă în această țară?",
+      "link": "https://e-faq.ro/rezidenta-bulgaria-fara-loc-de-munca/",
+      "date": "Mon, 21 Dec 2026 22:32:59 +0000",
+      "summary": "Lipsa unui contract de munca nu blocheaza obtinerea rezidentei. Verifica cum demonstrezi resursele financiare si asigurarea medicala pentru sederea in Bulgaria. Articolul Poți obține rezidența în Bulgaria dacă nu ai un loc de muncă în această țară? apare prima dată în FAQ - Intrebari Frecvente ."
+    },
     {
       "title": "Cum îți măsori viteza de citire și memoria înainte de un antrenament",
       "link": "https://e-faq.ro/citire-optimizata-evaluare-speeread/",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/obiecte-de-colectie-documentezi-starea/",
       "date": "Thu, 19 Nov 2026 06:55:17 +0000",
       "summary": "Pentru un obiect vechi sau de colecție contează detaliile observabile. Află cum documentezi starea, marcajele și proveniența fără afirmații imposibil de probat. Articolul Obiecte de colecție: cum documentezi starea și originea apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "Copii cu CES, adulti independenti: rolul educatiei in drumul spre autonomie",
-      "link": "https://e-faq.ro/copii-cu-ces-adulti-independenti-rolul-educatiei-in-drumul-spre-autonomie/",
-      "date": "Thu, 29 Oct 2026 10:25:40 +0000",
-      "summary": "Noul spatiu de autoservire al Asociatiei CONIL transforma teoria in abilitati practice pentru tinerii cu nevoi speciale. Articolul Copii cu CES, adulti independenti: rolul educatiei in drumul spre autonomie apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117826675253233392",
+      "date": "Mon, 21 Dec 2026 22:33:03 +0000",
+      "content": "🚀 &lt;p&gt;Lipsa unui contract de munca nu blocheaza obtinerea rezidentei. Verifica cum demonstrezi resursele financiare si asigurarea medicala pentru sederea in Bulgaria.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/rezidenta-bulgaria-fa ra-loc-de-munca/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117788771331285352",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117734449302988775",
       "date": "Sat, 05 Dec 2026 15:38:47 +0000",
       "content": "🚀 Ezra înseamnă „ajutor”. Numele este ebraic și e cunoscut din Biblie, de la Ezra, preot și cărturar evreu care a condus o parte dintre exilați înapoi de la Babilon la Ierusalim. În Bibliile românești, același personaj apare cu forma Ezdra. Ce înseamnă numele Ezra? Ezra vine de la rădăcina ebraică ʿ-z-r, „a ajuta”, din care… # nume # semnificatianumelui 🔗 Complet aici: https:// e-faq.ro/descopera-semnificati a-si-istoria-numele-ezra/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/117734449134980464",
-      "date": "Sat, 05 Dec 2026 15:38:44 +0000",
-      "content": "🚀 Roberto este forma italiană, spaniolă și portugheză a lui Robert. Vine din germanicul Hrodebert (sau Hrodberht), format din hrod, „faimă, glorie”, și beraht, „strălucitor”, deci înseamnă „cel strălucit prin faimă”. De unde vine numele Roberto? Numele s-a născut la popoarele germanice din Evul Mediu timpuriu și a fost dus în toată Europa de franci și… # nume # semnificatianumelui 🔗 Mai mult: https:// e-faq.ro/descopera-semnificati a-numele-roberto-in-cultura-si-societate/"
     }
   ]
 }
