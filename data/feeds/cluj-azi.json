@@ -4,8 +4,14 @@
   "site_feed": "https://cluj-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@cluj",
   "mastodon_rss": "https://social.5th.ro/@cluj.rss",
-  "updated_at": "2026-12-21T05:32:17Z",
+  "updated_at": "2026-12-21T15:07:25Z",
   "site_posts": [
+    {
+      "title": "Cluj: ritualuri marine de sezon pentru saloane în 2027",
+      "link": "https://cluj-azi.ro/cluj-ritualuri-marine-saloane-2027",
+      "date": "Mon, 21 Dec 2026 13:18:08 GMT",
+      "summary": "Descoperă calendarul de ritualuri marine 2027 pentru saloanele din Cluj: confortul pielii iarna, îngrijire personalizată și organizarea consumului."
+    },
     {
       "title": "Când osul are nevoie de sprijin înainte de implant: ce presupune adiția osoasă și cum contribuie tehnologia laser la o vindecare mai blândă",
       "link": "https://cluj-azi.ro/cand-osul-are-nevoie-de-sprijin-inainte-de-implant-ce-presupune-aditia-osoasa-si-cum-contribuie-tehnologia-laser-la-o-vindecare-mai-blanda",
@@ -70,12 +76,6 @@
       "title": "Standuri expoziționale și materiale pentru evenimente: cum pregătești o prezență care se vede",
       "link": "https://cluj-azi.ro/standuri-expozitionale-si-materiale-pentru-evenimente-cum-pregatesti-o-prezenta-care-se-vede",
       "date": "Wed, 08 Apr 2026 02:56:32 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Modelele află pe Forumvideochat.ro adevărul despre VivaDiva și celelalte studiouri de videochat din Iași",
-      "link": "https://cluj-azi.ro/modelele-afla-pe-forumvideochat-ro-adevarul-despre-vivadiva-si-celelalte-studiouri-de-videochat-din-iasi",
-      "date": "Mon, 30 Mar 2026 17:15:10 GMT",
       "summary": ""
     }
   ],
