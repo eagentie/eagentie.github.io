@@ -4,8 +4,14 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-21T22:38:13Z",
+  "updated_at": "2026-12-22T03:55:42Z",
   "site_posts": [
+    {
+      "title": "Poți pierde rezidența în Bulgaria dacă petreci prea mult timp în România?",
+      "link": "https://top15.ro/rezidenta-bulgaria-romania",
+      "date": "Mon, 21 Dec 2026 22:32:49 GMT",
+      "summary": "Afla cat timp poti sta in romania fara sa pierzi dreptul de sedere in Bulgaria. Reguli clare pentru sederea prelungita si permanenta."
+    },
     {
       "title": "Calendarul IC Events 2027. Ce evenimente de business să-ți treci în agendă, de la retailArena la Future Banking Summit (copie)",
       "link": "https://top15.ro/calendar-ic-events-2027",
@@ -70,12 +76,6 @@
       "title": "Iubirea de lângă tine: de ce tot mai mulți români își caută perechea în orașul lor",
       "link": "https://top15.ro/iubirea-de-langa-tine-de-ce-tot-mai-multi-romani-isi-cauta-perechea-in-orasul-lor",
       "date": "Sun, 06 Dec 2026 06:45:07 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Soluții de climatizare interioară în 2026: 5 spații din casă și unitatea potrivită pentru fiecare",
-      "link": "https://top15.ro/solutii-de-climatizare-interioara-in-2026-5-spatii-din-casa-si-unitatea-potrivita-pentru-fiecare",
-      "date": "Fri, 04 Dec 2026 11:56:43 GMT",
       "summary": ""
     }
   ],

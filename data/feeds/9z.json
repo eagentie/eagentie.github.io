@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-21T22:38:11Z",
+  "updated_at": "2026-12-22T03:55:40Z",
   "site_posts": [
+    {
+      "title": "Poți obține rezidența în Bulgaria pentru toți membrii familiei?",
+      "link": "https://9z.ro/rezidenta-in-bulgaria-familie",
+      "date": "Mon, 21 Dec 2026 22:32:49 GMT",
+      "summary": "Afla ce documente si conditii sunt necesare pentru a obtine rezidenta in bulgaria pentru sot, copii si parinti, in functie de statutul fiecarui membru."
+    },
     {
       "title": "Trucuri financiare pentru lash artiști independenți",
       "link": "https://9z.ro/trucuri-financiare-lash-artist",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/artemistax-expert-contabil-consultant-fiscal-bucuresti",
       "date": "Tue, 08 Dec 2026 17:42:12 GMT",
       "summary": "ARTEMISTAX București – Daniela Cristina Colan, expert contabil și consultant fiscal. Contabilitate, fiscalitate și supervizare financiar-contabilă."
-    },
-    {
-      "title": "IRDASYS dezvoltă site-uri, aplicații și magazine custom",
-      "link": "https://9z.ro/irdasys-dezvolta-site-uri-aplicatii-magazine",
-      "date": "Tue, 08 Dec 2026 12:24:47 GMT",
-      "summary": "IRDASYS dezvoltă site-uri fără WordPress, aplicații web adaptate proceselor interne și magazine online personalizate, cu integrări ERP, furnizori și curieri."
     }
   ],
   "mastodon_posts": [
