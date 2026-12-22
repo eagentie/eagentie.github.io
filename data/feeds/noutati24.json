@@ -4,8 +4,20 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-22T03:54:40Z",
+  "updated_at": "2026-12-22T11:31:10Z",
   "site_posts": [
+    {
+      "title": "Zgomote la suspensie: cum afli rapid piesa vinovată",
+      "link": "https://noutati24.ro/zgomote-la-suspensie-cauze-cosmo-motors-iasi",
+      "date": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "summary": "Zgomote la suspensie când treci peste gropi? Vezi 7 cauze frecvente, semnele de urgență și cum găsește simulatorul de drumuri piesa cu joc."
+    },
+    {
+      "title": "Recondiționare turbină prin curier la Turbine.ro: ghid",
+      "link": "https://noutati24.ro/reconditionare-turbina-prin-curier",
+      "date": "Tue, 22 Dec 2026 04:23:40 GMT",
+      "summary": "Recondiționare turbină prin curier în 5 pași: formular, ambalare, deviz și montaj. Vezi cum trimiți piesa în siguranță, din orice județ."
+    },
     {
       "title": "Ai rămas cu mașina în drum în București sau Ilfov? Ce faci în primele 10 minute",
       "link": "https://noutati24.ro/tractare-auto-bucuresti-ilfov",
@@ -64,18 +76,6 @@
       "title": "Căsătoria făcută pe plajă în străinătate - recunoscută în Româina?",
       "link": "https://noutati24.ro/casatoria-facuta-pe-plaja-in-strainatate-recunoscuta-in-romaina",
       "date": "Mon, 28 Sep 2026 07:51:58 GMT",
-      "summary": ""
-    },
-    {
-      "title": "De ce un plafon medical de 30.000 de euro este periculos de mic pentru călătoriile în afara Europei?",
-      "link": "https://noutati24.ro/de-ce-un-plafon-medical-de-30-000-de-euro-este-periculos-de-mic-pentru-calatoriile-in-afara-europei",
-      "date": "Thu, 17 Sep 2026 09:31:00 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cum funcționează sistemele de descărcare la cisternele de combustibil?",
-      "link": "https://noutati24.ro/cum-functioneaza-sistemele-de-descarcare-la-cisternele-de-combustibil",
-      "date": "Wed, 09 Sep 2026 09:44:26 GMT",
       "summary": ""
     }
   ],

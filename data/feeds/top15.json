@@ -4,8 +4,20 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-22T03:55:42Z",
+  "updated_at": "2026-12-22T11:32:24Z",
   "site_posts": [
+    {
+      "title": "Argint 925, rodiu sau aur: cum alegi bijuteria potrivită",
+      "link": "https://top15.ro/argint-925-rodiu-sau-aur-cum-alegi-bijuteria",
+      "date": "Tue, 22 Dec 2026 10:49:32 GMT",
+      "summary": "Argint 925, placat cu rodiu sau cu aur? Află ce înseamnă marcajul 925, ce metal ți se potrivește după ten și stil și cum îți păstrezi bijuteriile frumoase."
+    },
+    {
+      "title": "Prime Supplements, brandul de suplimente sportive din Sibiu, intră în 2027 alături de CSU Sibiu, Dinamo București și Rapid București",
+      "link": "https://top15.ro/prime-supplements-parteneri-2027",
+      "date": "Tue, 22 Dec 2026 04:24:31 GMT",
+      "summary": "Prime Supplements, brand de suplimente sportive din Sibiu, intră în 2027 ca partener al CSU Sibiu, Dinamo București și Rapid București."
+    },
     {
       "title": "Poți pierde rezidența în Bulgaria dacă petreci prea mult timp în România?",
       "link": "https://top15.ro/rezidenta-bulgaria-romania",
@@ -65,18 +77,6 @@
       "link": "https://top15.ro/rent-a-van-bucaresti-utilitare",
       "date": "Fri, 11 Dec 2026 08:43:38 GMT",
       "summary": "Ai nevoie de servicii rent a van Bucharest fără șofer? Pe www.bucharest-rent-a-van.com găsești autoutilitare de 3,5 tone, cu permis categoria B și km nelimitați"
-    },
-    {
-      "title": "Acasă de sărbători: ghid pentru românii din diaspora care vin în București",
-      "link": "https://top15.ro/cazare-bucuresti-sarbatori-diaspora",
-      "date": "Thu, 10 Dec 2026 14:52:35 GMT",
-      "summary": "Cand romanii din diaspora revin in Bucuresti pentru sarbatorile de Craciun, aici gasesti un ghid pentru a petrece o seara in oras."
-    },
-    {
-      "title": "Iubirea de lângă tine: de ce tot mai mulți români își caută perechea în orașul lor",
-      "link": "https://top15.ro/iubirea-de-langa-tine-de-ce-tot-mai-multi-romani-isi-cauta-perechea-in-orasul-lor",
-      "date": "Sun, 06 Dec 2026 06:45:07 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
