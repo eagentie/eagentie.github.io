@@ -4,8 +4,14 @@
   "site_feed": "https://pentruoameni.ro/feed/",
   "mastodon": "https://social.5th.ro/@pentruoameni",
   "mastodon_rss": "https://social.5th.ro/@pentruoameni.rss",
-  "updated_at": "2026-12-22T11:30:21Z",
+  "updated_at": "2026-12-22T19:16:00Z",
   "site_posts": [
+    {
+      "title": "Ce propune Irineu Darău pentru județul Brașov: prioritățile anunțate la lansarea candidaturii pentru CJ",
+      "link": "https://pentruoameni.ro/prioritatile-lui-irineu-darau-judetul-brasov/",
+      "date": "Mon, 21 Dec 2026 10:44:00 +0000",
+      "summary": "Prioritatile lui Irineu Darau pentru judetul Brasov: dezvoltare echilibrata, investitii, servicii publice si reducerea decalajelor urban-rural. Articolul Ce propune Irineu Darău pentru județul Brașov: prioritățile anunțate la lansarea candidaturii pentru CJ apare prima dată în Pentru Oameni ."
+    },
     {
       "title": "Plictiseala la sală și plafonarea după primele luni: cum variezi antrenamentele fără să schimbi zece abonamente",
       "link": "https://pentruoameni.ro/plictiseala-la-sala-si-plafonarea-dupa-primele-luni-cum-variezi-antrenamentele-fara-sa-schimbi-zece-abonamente/",
@@ -71,15 +77,15 @@
       "link": "https://pentruoameni.ro/premiera-in-romania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor/",
       "date": "Thu, 24 Sep 2026 10:29:17 +0000",
       "summary": "Pe 10 octombrie, la București, elevi, profesori, specialiști și mentori vor lucra &#238;mpreună pornind de la experiențe reale, colectate anonim, pentru a construi soluții care pot ajunge ulterior &#238;n școli. Siguranța unui copil se poate pierde &#238;ntr-o conversație online, &#238;n relația cu un coleg, &#238;ntr-o sală de clasă, pe drumul spre casă sau &#238;ntr-un context [&#8230;] Articolul Premieră în România: primul hackathon multidisciplinar dedicat soluțiilor pentru siguranța elevilor apare prima dată în Pentru Oameni ."
-    },
-    {
-      "title": "FONDUL SOCIAL EUROPEAN+ (FSE+)Programul Incluziune și Demnitate Socială (PIDS) 2021-2027",
-      "link": "https://pentruoameni.ro/fondul-social-european-fseprogramul-incluziune-si-demnitate-sociala-pids-2021-2027/",
-      "date": "Tue, 15 Sep 2026 15:49:00 +0000",
-      "summary": "Prioritate: P7. Sprijin pentru persoanele cu dizabilități Obiectiv specific: ESO4.11 &#8211; Lărgirea accesului egal și &#238;n timp util la servicii de calitate, sustenabile și la prețuri accesibile, inclusiv &#238;mbunătățirea accesibilității pentru persoanele cu dizabilități Operațiune: Acțiunea 7.3 Dezvoltarea de servicii de &#238;ngrijire de zi &#8211; terapii psihologice pentru copiii cu dizabilități Titlu Apel: Servicii de [&#8230;] Articolul FONDUL SOCIAL EUROPEAN+ (FSE+)Programul Incluziune și Demnitate Socială (PIDS) 2021-2027 apare prima dată în Pentru Oameni ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@pentruoameni/117829899400526790",
+      "date": "Tue, 22 Dec 2026 12:13:00 +0000",
+      "content": "Prioritatile lui Irineu Darau pentru judetul Brasov: dezvoltare echilibrata, investitii, servicii publice si reducerea decalajelor urban-rural. .... https:// pentruoameni.ro/prioritatile-l ui-irineu-darau-judetul-brasov/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@pentruoameni/117808123212382913",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@pentruoameni/117326280597070421",
       "date": "Thu, 24 Sep 2026 13:36:07 +0000",
       "content": "Pe 10 octombrie, la București, elevi, profesori, specialiști și mentori vor lucra împreună pornind de la experiențe reale, colectate anonim, pentru a construi soluții care pot ajunge ulterior în școli. Siguranța unui copil se poate pierde într-o conversație online, în relația cu un coleg, într-o sală de clasă, pe drumul spre casă sau într-un context… .... https:// pentruoameni.ro/premiera-in-ro mania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@pentruoameni/117275843304686734",
-      "date": "Tue, 15 Sep 2026 15:49:15 +0000",
-      "content": "Prioritate: P7. Sprijin pentru persoanele cu dizabilități Obiectiv specific: ESO4.11 - Lărgirea accesului egal și în timp util la servicii de calitate, sustenabile și la prețuri accesibile, inclusiv îmbunătățirea accesibilității pentru persoanele cu dizabilități Operațiune: Acțiunea 7.3 Dezvoltarea de servicii de îngrijire de zi - terapii psihologice pentru copiii cu dizabilități .... https:// pentruoameni.ro/fondul-social- european-fseprogramul-incluziune-si-demnitate-sociala-pids-2021-2027/"
     }
   ]
 }

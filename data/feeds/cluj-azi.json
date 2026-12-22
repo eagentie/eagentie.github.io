@@ -4,8 +4,14 @@
   "site_feed": "https://cluj-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@cluj",
   "mastodon_rss": "https://social.5th.ro/@cluj.rss",
-  "updated_at": "2026-12-22T11:31:07Z",
+  "updated_at": "2026-12-22T19:16:39Z",
   "site_posts": [
+    {
+      "title": "Ucea: Lorinn Lazăr, locuitor al comunei de 16 ani, își asumă candidatura la primărie",
+      "link": "https://cluj-azi.ro/ucea-lorinn-lazar-usr",
+      "date": "Tue, 22 Dec 2026 08:58:00 GMT",
+      "summary": "Lorinn Lazar isi asuma candidatura din partea USR pentru Primaria Ucea, dupa ani de implicare civica si politica."
+    },
     {
       "title": "Cluj: ritualuri marine de sezon pentru saloane în 2027",
       "link": "https://cluj-azi.ro/cluj-ritualuri-marine-saloane-2027",
@@ -70,12 +76,6 @@
       "title": "Ploșnițe de pat în Cluj-Napoca: greșeala pe care o fac majoritatea",
       "link": "https://cluj-azi.ro/plosnite-de-pat-in-cluj-napoca-greseala-pe-care-o-fac-majoritatea",
       "date": "Thu, 23 Apr 2026 19:32:40 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Standuri expoziționale și materiale pentru evenimente: cum pregătești o prezență care se vede",
-      "link": "https://cluj-azi.ro/standuri-expozitionale-si-materiale-pentru-evenimente-cum-pregatesti-o-prezenta-care-se-vede",
-      "date": "Wed, 08 Apr 2026 02:56:32 GMT",
       "summary": ""
     }
   ],

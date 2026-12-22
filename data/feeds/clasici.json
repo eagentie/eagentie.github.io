@@ -4,8 +4,14 @@
   "site_feed": "https://clasici.ro/feed/",
   "mastodon": "https://social.5th.ro/@clasici",
   "mastodon_rss": "https://social.5th.ro/@clasici.rss",
-  "updated_at": "2026-12-22T11:31:23Z",
+  "updated_at": "2026-12-22T19:16:52Z",
   "site_posts": [
+    {
+      "title": "„Schimbarea nu vine într-o zi”: USR Brașov și-a marcat cei zece ani de la înființare",
+      "link": "https://clasici.ro/usr-brasov-zece-ani-schimbarea",
+      "date": "Sat, 19 Dec 2026 06:26:00 GMT",
+      "summary": "Liderii USR Brasov au rememorat cei zece ani de la infiintare si au anuntat primele candidaturi pentru alegerile locale din 2028."
+    },
     {
       "title": "„Pecetea celor Fără de Frică”: Mihai Viteazul și frații Buzești, povestiți pentru elevi de Arina Avram",
       "link": "https://clasici.ro/pecetea-celor-fara-de-frica-arina-avram-mihai-viteazul",
@@ -70,12 +76,6 @@
       "title": "Ce deserturi tradiționale merită încercate în Roma",
       "link": "https://clasici.ro/ce-deserturi-traditionale-merita-incercate-in-roma",
       "date": "Fri, 12 Jun 2026 10:45:00 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Medic chirurg Medicover Pipera: când să programezi un consult",
-      "link": "https://clasici.ro/medic-chirurg-medicover-pipera-cand-sa-programezi-un-consult",
-      "date": "Sun, 10 May 2026 06:30:00 GMT",
       "summary": ""
     }
   ],

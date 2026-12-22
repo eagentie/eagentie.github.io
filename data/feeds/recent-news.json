@@ -4,8 +4,14 @@
   "site_feed": "https://recent-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@recent_news",
   "mastodon_rss": "https://social.5th.ro/@recent_news.rss",
-  "updated_at": "2026-12-22T11:30:24Z",
+  "updated_at": "2026-12-22T19:16:03Z",
   "site_posts": [
+    {
+      "title": "Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu",
+      "link": "https://recent-news.ro/cristian-mihail-cojocaru-primaria-halchiu/",
+      "date": "Sun, 20 Dec 2026 13:12:00 +0000",
+      "summary": "Cristian Mihail Cojocaru, consilier local din 2024, candideaza din partea USR la Primaria Halchiu la alegerile locale din 2028. Articolul Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu apare prima dată în Recent News ."
+    },
     {
       "title": "„Pecetea celor Fara de Frica”",
       "link": "https://recent-news.ro/lansarea-pecetea-celor/",
@@ -59,15 +65,15 @@
       "link": "https://recent-news.ro/solicitare-privind-adoptarea-de-urgenta-a-unor-masuri-pentru-protejarea-cumparatorilor-de-locuinte-afectati-de-indisponibilitatea-sistemelor-ancpi/",
       "date": "Mon, 20 Jul 2026 08:38:12 +0000",
       "summary": "Către, Parlamentul Rom&#226;niei &#206;n atenția: Domnului Președinte al Senatului Rom&#226;niei Domnului Președinte al Camerei Deputaților Liderilor Grupurilor Parlamentare Membrilor Comisiilor&#8230; Articolul Solicitare privind adoptarea de urgență a unor măsuri pentru protejarea cumpărătorilor de locuințe afectați de indisponibilitatea sistemelor ANCPI apare prima dată în Recent News ."
-    },
-    {
-      "title": "Imobiliare, credite și asigurări: ecosistemul câștigător în 2026. Acceleratorul revine la Iași",
-      "link": "https://recent-news.ro/imobiliare-credite-si-asigurari-ecosistemul-castigator-in-2026-acceleratorul-revine-la-iasi/",
-      "date": "Wed, 24 Jun 2026 08:49:35 +0000",
-      "summary": "Pe 30 iunie 2026, Sala Eminescu a Grand Hotel Traian din Iași va găzdui cea de-a doua ediție a evenimentului&#8230; Articolul Imobiliare, credite și asigurări: ecosistemul câștigător în 2026. Acceleratorul revine la Iași apare prima dată în Recent News ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@recent_news/117829914087308854",
+      "date": "Tue, 22 Dec 2026 12:16:44 +0000",
+      "content": "Cristian Mihail Cojocaru, consilier local din 2024, candideaza din partea USR la Primaria Halchiu la alegerile locale din 2028. https:// recent-news.ro/cristian-mihail -cojocaru-primaria-halchiu/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@recent_news/117734244894612058",
@@ -133,12 +139,6 @@
       "link": "https://social.5th.ro/@recent_news/116804935789596975",
       "date": "Wed, 24 Jun 2026 11:51:16 +0000",
       "content": "Pe 30 iunie 2026, Sala Eminescu a Grand Hotel Traian din Iași va găzdui cea de-a doua ediție a evenimentului Matricea Succesului, organizat de Acceleratorul.com. Evenimentul reunește profesioniști din imobiliare, brokeraj de credite și asigurări într-un format structurat în jurul prezentărilor aplicate, workshopurilor și sesiunilor de networking. Matricea Succesului este o https:// recent-news.ro/imobiliare-cred ite-si-asigurari-ecosistemul-castigator-in-2026-acceleratorul-revine-la-iasi/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@recent_news/116799281475117835",
-      "date": "Tue, 23 Jun 2026 11:53:18 +0000",
-      "content": "Articol informativ pentru pacienți din București despre diverticulita complicată și momentele în care este necesară consultarea unui specialist. https:// recent-news.ro/diverticulita-c omplicata-cand-poate-fi-nevoie-de-tratament-chirurgical/"
     }
   ]
 }

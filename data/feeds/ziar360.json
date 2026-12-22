@@ -4,8 +4,14 @@
   "site_feed": "https://ziar360.ro/feed/",
   "mastodon": "https://social.5th.ro/@ziar360",
   "mastodon_rss": "https://social.5th.ro/@ziar360.rss",
-  "updated_at": "2026-12-22T11:30:50Z",
+  "updated_at": "2026-12-22T19:16:25Z",
   "site_posts": [
+    {
+      "title": "Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu",
+      "link": "https://ziar360.ro/cristian-mihail-cojocaru-primaria-halchiu",
+      "date": "Sun, 20 Dec 2026 13:12:00 GMT",
+      "summary": "Cristian Mihail Cojocaru, consilier local din 2024, candideaza din partea USR la Primaria Halchiu la alegerile locale din 2028."
+    },
     {
       "title": "Ce include un abonament de curățenie pentru birouri",
       "link": "https://ziar360.ro/ce-include-un-abonament-de-curatenie-pentru-birouri",
@@ -71,12 +77,6 @@
       "link": "https://ziar360.ro/cum-combati-oboseala-creativa-a-reclamelor-prin-mesaje-construite-pe-problemele-reale-ale-pietei",
       "date": "Mon, 19 Oct 2026 10:41:09 GMT",
       "summary": ""
-    },
-    {
-      "title": "Drumul contează, nu doar rezultatul: cum a devenit divertismentul mai interactiv",
-      "link": "https://ziar360.ro/divertisment-interactiv-rezultat",
-      "date": "Fri, 16 Oct 2026 11:13:04 GMT",
-      "summary": "Tehnologia a adaugat statistici live si optiuni de participare. Afla cum interactiunea modifica perceptia asupra rezultatului in divertisment."
     }
   ],
   "mastodon_posts": [

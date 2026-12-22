@@ -4,8 +4,14 @@
   "site_feed": "https://EraTehnologica.ro/feed/",
   "mastodon": "https://social.5th.ro/@eratehnologica",
   "mastodon_rss": "https://social.5th.ro/@eratehnologica.rss",
-  "updated_at": "2026-12-22T11:32:02Z",
+  "updated_at": "2026-12-22T19:17:46Z",
   "site_posts": [
+    {
+      "title": "Hărman: consiliera locală Filofteia Matei, din nou în cursa pentru primărie",
+      "link": "https://eratehnologica.ro/harman-filofteia-matei-usr/",
+      "date": "Sat, 19 Dec 2026 19:01:00 +0000",
+      "summary": "Consiliera locala Filofteia Matei candideaza din nou la Primaria Harman, din partea USR Brasov. Articolul Hărman: consiliera locală Filofteia Matei, din nou în cursa pentru primărie apare prima dată în Era Tehnologica ."
+    },
     {
       "title": "Telefon second hand sau recondiționat: cum alegi?",
       "link": "https://eratehnologica.ro/telefon-second-hand-sau-reconditionat/",
@@ -71,15 +77,15 @@
       "link": "https://eratehnologica.ro/cum-iti-personalizezi-profilul-mastodon-ca-sa-para-profesionist/",
       "date": "Wed, 17 Dec 2025 16:58:54 +0000",
       "summary": "V-ați săturat de algoritmii care decid ce văd cititorii dumneavoastră? Mastodon este soluția descentralizată care oferă control total asupra audienței.&#8230; Articolul Cum îți personalizezi profilul Mastodon ca să pară profesionist apare prima dată în Era Tehnologica ."
-    },
-    {
-      "title": "Cum măsori performanța unui advertorial SEO în 2025",
-      "link": "https://eratehnologica.ro/cum-masori-performanta-unui-advertorial-seo-in-2025/",
-      "date": "Mon, 01 Dec 2025 12:07:49 +0000",
-      "summary": "Răspuns rapid pentru Featured Snippet: Performanța unui advertorial SEO se măsoară prin trei piloni principali în 2025: 1) Analiza detaliată&#8230; Articolul Cum măsori performanța unui advertorial SEO în 2025 apare prima dată în Era Tehnologica ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@eratehnologica/117829906521473536",
+      "date": "Tue, 22 Dec 2026 12:14:48 +0000",
+      "content": "Consiliera locala Filofteia Matei candideaza din nou la Primaria Harman, din partea USR Brasov. .... https:// eratehnologica.ro/harman-filof teia-matei-usr/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@eratehnologica/117353160506385739",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@eratehnologica/115798177053954627",
       "date": "Sun, 28 Dec 2025 16:39:17 +0000",
       "content": "/tmp/tmp5quj7dgg.html .... https:// eratehnologica.ro/sarcina-si-b olile-de-inima/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@eratehnologica/115797209272700704",
-      "date": "Sun, 28 Dec 2025 12:33:10 +0000",
-      "content": "/tmp/tmppg_rmtj6.html .... https:// eratehnologica.ro/tratamente-f aciale-in-sarcina-ce-e-sigur-si-ce-nu/"
     }
   ]
 }

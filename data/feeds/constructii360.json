@@ -4,8 +4,14 @@
   "site_feed": "https://constructii360.ro/feed/",
   "mastodon": "https://social.5th.ro/@constructii360",
   "mastodon_rss": "https://social.5th.ro/@constructii360.rss",
-  "updated_at": "2026-12-22T11:31:12Z",
+  "updated_at": "2026-12-22T19:16:44Z",
   "site_posts": [
+    {
+      "title": "Alegeri locale 2028 în județul Brașov: USR și-a anunțat primii nouă candidați",
+      "link": "https://constructii360.ro/alegeri-locale-judetul-brasov-candidati-usr/",
+      "date": "Mon, 21 Dec 2026 16:47:00 +0000",
+      "summary": "USR Brasov si-a anuntat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la Consiliul Judetean si sapte comune. Articolul Alegeri locale 2028 în județul Brașov: USR și-a anunțat primii nouă candidați apare prima dată în Constructii 360 ."
+    },
     {
       "title": "Containere de vanzare pret: ce influențează investiția",
       "link": "https://constructii360.ro/containere-de-vanzare-pret-ce-influenteaza-investitia/",
@@ -59,15 +65,15 @@
       "link": "https://constructii360.ro/chirie-sau-rata-calculul-pe-care-trebuie-sa-il-faci-daca-vrei-sa-economisesti/",
       "date": "Sun, 06 Sep 2026 23:01:00 +0000",
       "summary": "La 600 de euro pe lună, o chirie înseamnă 7.200 de euro pe an. În Articolul Chirie sau rată? Calculul pe care trebuie să îl faci dacă vrei să economisești. apare prima dată în Constructii 360 ."
-    },
-    {
-      "title": "Pregătirea Terenului pentru Pavaj și Alei Betonate: Ghid Complet pentru o Fundație Durabilă",
-      "link": "https://constructii360.ro/pregatirea-terenului-pentru-pavaj-si-alei-betonate-ghid-complet-pentru-o-fundatie-durabila/",
-      "date": "Mon, 24 Aug 2026 15:20:41 +0000",
-      "summary": "Construirea unei alei pavate sau betonate, a unei terase ori a oricărei suprafețe exterioare care Articolul Pregătirea Terenului pentru Pavaj și Alei Betonate: Ghid Complet pentru o Fundație Durabilă apare prima dată în Constructii 360 ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@constructii360/117829920592881295",
+      "date": "Tue, 22 Dec 2026 12:18:23 +0000",
+      "content": "🆕USR Brasov si-a anuntat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la Consiliul Judetean si sapte comune. https:// constructii360.ro/alegeri-loca le-judetul-brasov-candidati-usr/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@constructii360/117800983564436340",
@@ -133,12 +139,6 @@
       "link": "https://social.5th.ro/@constructii360/117150627143882209",
       "date": "Mon, 24 Aug 2026 13:05:08 +0000",
       "content": "🆕Achiziționarea materialelor de construcții direct de la sursă, cum ar fi o balastieră, reprezintă o strategie inteligentă pentru oricine dorește să obțină agregate de calitate la un preț avantajos. Indiferent dacă construiești o casă, amenajezi o curte sau ești implicat în proiecte de infrastructură, înțelegerea procesului de achiziție https:// constructii360.ro/cum-cumperi- nisip-si-pietris-direct-de-la-balastiera-ghid-practic-de-la-alegerea-sortului-pana-la-transport-si-pret-pe-metru-cub-tona/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@constructii360/117109452583572051",
-      "date": "Mon, 17 Aug 2026 06:33:54 +0000",
-      "content": "🆕 Material tehnic sponsorizat, realizat cu informații furnizate de CleanSpot Oradea. La fel ca într-o lucrare de finisaj, suportul contează. O saltea nu este o bucată uniformă de textil, ci un ansamblu de husă, matlasare, adezivi, spumă, latex sau arcuri. De aceea, o spălare saltele Oradea executată corect pornește de la material și construcție, nu… https:// constructii360.ro/spalare-salt ele-oradea-materialul-decide-metoda-si-rezultatul/"
     }
   ]
 }

@@ -4,8 +4,14 @@
   "site_feed": "https://afaceriprofi.ro/feed/",
   "mastodon": "https://social.5th.ro/@AfaceriProfi",
   "mastodon_rss": "https://social.5th.ro/@AfaceriProfi.rss",
-  "updated_at": "2026-12-22T11:31:16Z",
+  "updated_at": "2026-12-22T19:16:47Z",
   "site_posts": [
+    {
+      "title": "De la strângerea de semnături la candidați pentru 2028: un deceniu de USR în județul Brașov",
+      "link": "https://afaceriprofi.ro/un-deceniu-de-usr-in-judetul-brasov",
+      "date": "Tue, 22 Dec 2026 11:12:00 GMT",
+      "summary": "De la primele campanii de strangere de semnaturi la candidatii pentru 2028: zece ani de USR in judetul Brasov."
+    },
     {
       "title": "Izolație fonică pentru tavan: de ce vata minerală singură nu oprește zgomotul pașilor",
       "link": "https://afaceriprofi.ro/izolatie-fonica-pentru-tavan-de-ce-vata-minerala-singura-nu-opreste-zgomotul-pasilor",
@@ -71,12 +77,6 @@
       "link": "https://afaceriprofi.ro/programarea-curatarii-tapiteriei-intr-un-spatiu-de-lucru-cum-reduci-intreruperile",
       "date": "Mon, 19 Oct 2026 04:49:53 GMT",
       "summary": ""
-    },
-    {
-      "title": "Comunicat de presă care apare online: structură, publicare, cost",
-      "link": "https://afaceriprofi.ro/comunicat-de-presa-structura-cost",
-      "date": "Mon, 05 Oct 2026 21:58:58 GMT",
-      "summary": "Comunicat de presa care chiar apare online: model in sase blocuri, ce cere un eveniment, unde il publici si cat costa pe reteaua proprie Comunicate.eu."
     }
   ],
   "mastodon_posts": [

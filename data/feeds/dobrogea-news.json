@@ -4,8 +4,14 @@
   "site_feed": "https://dobrogea-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@dobrogea",
   "mastodon_rss": "https://social.5th.ro/@dobrogea.rss",
-  "updated_at": "2026-12-22T11:30:56Z",
+  "updated_at": "2026-12-22T19:16:30Z",
   "site_posts": [
+    {
+      "title": "USR Brașov la 10 ani: primii candidați pentru alegerile locale din 2028, anunțați la Hotel Aro",
+      "link": "https://dobrogea-news.ro/usr-brasov-10-ani-hotel-aro",
+      "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+      "summary": "USR Brasov a implinit 10 ani si a anuntat la Hotel Aro primii noua candidati pentru alegerile locale din 2028."
+    },
     {
       "title": "Fă-ți iarna car și vara sanie: cum își pregătesc afacerile din Constanța și Tulcea planul de marketing pentru sezonul următor",
       "link": "https://dobrogea-news.ro/plan-marketing-constanta-tulcea",
@@ -70,12 +76,6 @@
       "title": "Curele, rulmenți și motoare electrice într-un singur loc: de ce merită să comanzi de la curea.ro",
       "link": "https://dobrogea-news.ro/curele-rulmenti-si-motoare-electrice-intr-un-singur-loc-de-ce-merita-sa-comanzi-de-la-curea-ro",
       "date": "Fri, 10 Apr 2026 09:12:45 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Materiale promoționale personalizate pentru companii: ce alegi în funcție de campanie și buget",
-      "link": "https://dobrogea-news.ro/materiale-promotionale-personalizate-pentru-companii-ce-alegi-in-functie-de-campanie-si-buget",
-      "date": "Wed, 08 Apr 2026 03:14:24 GMT",
       "summary": ""
     }
   ],

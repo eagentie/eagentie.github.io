@@ -4,8 +4,14 @@
   "site_feed": "https://aiadvertising.ro/feed/",
   "mastodon": "https://social.5th.ro/@ai_advertising",
   "mastodon_rss": "https://social.5th.ro/@ai_advertising.rss",
-  "updated_at": "2026-12-22T11:30:34Z",
+  "updated_at": "2026-12-22T19:16:11Z",
   "site_posts": [
+    {
+      "title": "USR Brașov la 10 ani: primii candidați pentru alegerile locale din 2028, anunțați la Hotel Aro",
+      "link": "https://aiadvertising.ro/usr-brasov-10-ani-hotel-aro",
+      "date": "Mon, 21 Dec 2026 13:00:00 GMT",
+      "summary": "USR Brasov a implinit 10 ani si a anuntat la Hotel Aro primii noua candidati pentru alegerile locale din 2028."
+    },
     {
       "title": "Meta Ads: ce este și cum funcționează reclamele pe Facebook și Instagram",
       "link": "https://aiadvertising.ro/ce-este-meta-ads",
@@ -71,12 +77,6 @@
       "link": "https://aiadvertising.ro/supraveghere-video-pene-de-curent",
       "date": "Fri, 25 Sep 2026 16:37:44 GMT",
       "summary": "Afla cum sa pastrezi supravegherea video activa in timpul penelor de curent, folosind UPS, camere cu acumulator si solutii 4G."
-    },
-    {
-      "title": "De ce să alegi un model hibrid de vânzare: cum combini site-ul propriu cu Infinity Marketplace",
-      "link": "https://aiadvertising.ro/model-hibrid-site-ul-propriu-marketplace-2",
-      "date": "Fri, 25 Sep 2026 15:40:56 GMT",
-      "summary": "Afla cum un model hibrid de vanzare combina site ul propriu cu un marketplace pentru a stabili veniturile si a reduce riscul de trafic."
     }
   ],
   "mastodon_posts": [

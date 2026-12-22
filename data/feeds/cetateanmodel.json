@@ -4,8 +4,14 @@
   "site_feed": "https://cetateanmodel.ro/feed/",
   "mastodon": "https://social.5th.ro/@cetatean_model",
   "mastodon_rss": "https://social.5th.ro/@cetatean_model.rss",
-  "updated_at": "2026-12-22T11:30:36Z",
+  "updated_at": "2026-12-22T19:16:14Z",
   "site_posts": [
+    {
+      "title": "Daniela Olariu, candidata USR pentru Primăria Săcele",
+      "link": "https://cetateanmodel.ro/daniela-olariu-candidat-primaria-sacele",
+      "date": "Sun, 20 Dec 2026 20:22:00 GMT",
+      "summary": "Daniela Olariu, membra USR din 2018, candideaza la Primaria Sacele la alegerile locale din 2028."
+    },
     {
       "title": "Dăruim prin Mișcare 19.12.2026",
       "link": "https://cetateanmodel.ro/daruim-prin-miscare-19-12-2026",
@@ -70,12 +76,6 @@
       "title": "Cancerul hepatic: opțiuni chirurgicale și perspective",
       "link": "https://cetateanmodel.ro/cancerul-hepatic-optiuni-chirurgicale-si-perspective",
       "date": "Fri, 31 Jul 2026 08:32:01 GMT",
-      "summary": ""
-    },
-    {
-      "title": "CONIL FEST 2026: sărbătoarea în care fiecare copil strălucește",
-      "link": "https://cetateanmodel.ro/conil-fest-2026-sarbatoarea-in-care-fiecare-copil-straluceste",
-      "date": "Fri, 29 May 2026 10:41:27 GMT",
       "summary": ""
     }
   ],

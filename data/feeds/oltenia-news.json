@@ -4,8 +4,14 @@
   "site_feed": "https://oltenia-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@oltenia",
   "mastodon_rss": "https://social.5th.ro/@oltenia.rss",
-  "updated_at": "2026-12-22T11:31:20Z",
+  "updated_at": "2026-12-22T19:16:49Z",
   "site_posts": [
+    {
+      "title": "Voila: consiliera locală Simona Ciuban vrea să păstreze tradiționalul în zonă",
+      "link": "https://oltenia-news.ro/voila-simona-ciuban-usr",
+      "date": "Sat, 19 Dec 2026 10:55:00 GMT",
+      "summary": "Simona Ciuban, consiliera locala in Voila, candideaza la primarie din partea USR si vrea sa pastreze traditionalul in zona."
+    },
     {
       "title": "Muzeul Regiunii Porților de Fier din Drobeta-Turnu Severin: ce vezi",
       "link": "https://oltenia-news.ro/muzeul-regiunii-portilor-de-fier-drobeta-turnu-severin-ce-vezi",
@@ -70,12 +76,6 @@
       "title": "Sit & Go vs MTT: ce format de turneu de poker e potrivit pentru tine",
       "link": "https://oltenia-news.ro/sit-go-vs-mtt-ce-format-de-turneu-de-poker-e-potrivit-pentru-tine",
       "date": "Fri, 14 Nov 2025 09:07:58 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cum optimizezi pentru featured snippets și poziția zero în Google",
-      "link": "https://oltenia-news.ro/cum-optimizezi-pentru-featured-snippets-si-pozitia-zero-in-google",
-      "date": "Fri, 14 Nov 2025 07:32:14 GMT",
       "summary": ""
     }
   ],

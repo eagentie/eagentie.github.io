@@ -4,8 +4,14 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-22T11:30:39Z",
+  "updated_at": "2026-12-22T19:16:16Z",
   "site_posts": [
+    {
+      "title": "Hălchiu: consilierul local Cristian Mihail Cojocaru își anunță candidatura la primărie",
+      "link": "https://iasi-azi.ro/halchiu-cristian-mihail-cojocaru-usr",
+      "date": "Sun, 20 Dec 2026 19:13:00 GMT",
+      "summary": "Consilierul local Cristian Mihail Cojocaru isi anunta candidatura din partea USR pentru Primaria Halchiu."
+    },
     {
       "title": "Unic în România: elevii din Adjud fac recensământul acustic",
       "link": "https://iasi-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071",
@@ -71,12 +77,6 @@
       "link": "https://iasi-azi.ro/iasi-pentru-vizitatori-internationali-limba-plata-si-obiceiuri-locale",
       "date": "Fri, 14 Aug 2026 12:21:00 GMT",
       "summary": "Iași pentru turiști internaționali: plată, transport, resurse oficiale și obiceiuri locale."
-    },
-    {
-      "title": "Vin acasă în august cu prieteni din străinătate? Glam Apartments oferă cazare în Iași pentru vacanțe împreună",
-      "link": "https://iasi-azi.ro/vin-acasa-in-august-cu-prieteni-din-strainatate-glam-apartments-ofera-cazare-in-iasi-pentru-vacante-impreuna",
-      "date": "Thu, 13 Aug 2026 09:26:35 GMT",
-      "summary": "August are un ritm aparte în România. Este luna concediilor, a întâlnirilor de familie și, pentru foarte mulți români care locuiesc în străinătate, perioada."
     }
   ],
   "mastodon_posts": [

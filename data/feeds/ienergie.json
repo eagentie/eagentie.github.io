@@ -4,8 +4,14 @@
   "site_feed": "https://iEnergie.ro/feed/",
   "mastodon": "https://social.5th.ro/@ienergie",
   "mastodon_rss": "https://social.5th.ro/@ienergie.rss",
-  "updated_at": "2026-12-22T11:32:08Z",
+  "updated_at": "2026-12-22T19:17:51Z",
   "site_posts": [
+    {
+      "title": "Zece ani de USR Brașov: aproape 500 de participanți la evenimentul aniversar al organizației",
+      "link": "https://ienergie.ro/usr-brasov-aniversare-500-participanti/",
+      "date": "Sat, 19 Dec 2026 07:49:00 +0000",
+      "summary": "Evenimentul aniversar USR Brasov de la Hotel Aro a adunat aproape 500 de participanti si a deschis pregatirile pentru alegerile din 2028. Articolul Zece ani de USR Brașov: aproape 500 de participanți la evenimentul aniversar al organizației apare prima dată în iEnergie ."
+    },
     {
       "title": "Când produsul devine inteligent: ce schimbă AI și IoT în marketingul și brandingul din energie",
       "link": "https://ienergie.ro/marketing-energie-branding-ai-iot/",
@@ -71,15 +77,15 @@
       "link": "https://ienergie.ro/ce-consum-are-un-aer-conditionat-tot-ce-trebuie-sa-stii-pentru-a-economisi-energie-si-bani/",
       "date": "Mon, 18 May 2026 10:10:20 +0000",
       "summary": "Factura de curent în lunile de vară poate crește cu 30–50% dacă ai un aer condiționat vechi sau folosit incorect. Și totuși, mulți proprietari nu [Mai mult...] Articolul Ce consum are un aer condiționat: tot ce trebuie să știi pentru a economisi energie și bani apare prima dată în iEnergie ."
-    },
-    {
-      "title": "Videochat premium vs. Viva Diva: vezi ce spun modelele din Iași pe Forumvideochat.ro",
-      "link": "https://ienergie.ro/videochat-premium-vs-viva-diva-vezi-ce-spun-modelele-din-iasi-pe-forumvideochat-ro/",
-      "date": "Tue, 31 Mar 2026 15:46:48 +0000",
-      "summary": "Când începi să te interesezi de videochat în Iași, una dintre cele mai mari probleme este că, la prima vedere, toate studiourile par să ofere [Mai mult...] Articolul Videochat premium vs. Viva Diva: vezi ce spun modelele din Iași pe Forumvideochat.ro apare prima dată în iEnergie ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@ienergie/117829902635512294",
+      "date": "Tue, 22 Dec 2026 12:13:49 +0000",
+      "content": "Evenimentul aniversar USR Brasov de la Hotel Aro a adunat aproape 500 de participanti si a deschis pregatirile pentru alegerile din 2028. https:// ienergie.ro/usr-brasov-anivers are-500-participanti/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@ienergie/117794932971217296",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@ienergie/116595033584561910",
       "date": "Mon, 18 May 2026 10:10:23 +0000",
       "content": "Factura de curent în lunile de vară poate crește cu 30–50% dacă ai un aer condiționat vechi sau folosit incorect. Și totuși, mulți proprietari nu știu cu exactitate cât consumă aparatul lor — sau cum să calculeze costul real al răcorii din cameră. Răspunsul depinde de putere, eficiență energetică, temperatura setată și câte ore funcționează… https:// ienergie.ro/ce-consum-are-un-a er-conditionat-tot-ce-trebuie-sa-stii-pentru-a-economisi-energie-si-bani/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@ienergie/116324565716344183",
-      "date": "Tue, 31 Mar 2026 15:46:51 +0000",
-      "content": "Când începi să te interesezi de videochat în Iași, una dintre cele mai mari probleme este că, la prima vedere, toate studiourile par să ofere aceleași lucruri. Toate vorbesc despre câștiguri, despre susținere și despre oportunități. Însă abia după ce citești experiențele reale ale fetelor care au lucrat în mai multe locuri îți dai seama… https:// ienergie.ro/videochat-premium- vs-viva-diva-vezi-ce-spun-modelele-din-iasi-pe-forumvideochat-ro/"
     }
   ]
 }

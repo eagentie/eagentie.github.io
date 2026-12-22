@@ -4,7 +4,7 @@
   "site_feed": "https://brasov-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@brasov",
   "mastodon_rss": "https://social.5th.ro/@brasov.rss",
-  "updated_at": "2026-12-22T11:31:01Z",
+  "updated_at": "2026-12-22T19:16:34Z",
   "site_posts": [
     {
       "title": "Containere Brasov: soluții rapide pentru firme și teren",
@@ -17,6 +17,12 @@
       "link": "https://brasov-azi.ro/recensamant-acustic-pasari-migratoare-elevii-adjud-nocturna-0071",
       "date": "Sat, 19 Dec 2026 16:24:05 GMT",
       "summary": "NOCTURNA 0071: elevii din Adjud, Vrancea, construiesc la „Principele Radu” și „Emil Botta” stațiile pentru recensământul acustic al păsărilor migratoare."
+    },
+    {
+      "title": "USR Brașov, la 10 ani de la înființare: Allen Coliban candidează la Primăria Brașov, Irineu Darău la președinția Consiliului Județean",
+      "link": "https://brasov-azi.ro/usr-brasov-10-ani-coliban-darau-candidaturi",
+      "date": "Fri, 18 Dec 2026 19:12:00 GMT",
+      "summary": "USR Brasov a marcat 10 ani de la infiintare si si-a anuntat primii noua candidati: Allen Coliban la Primaria Brasov, Irineu Darau la Consiliul Judetean."
     },
     {
       "title": "Agenție sau consultant de marketing în Brașov? Ce verifici după un an în care vânzările au fost sub așteptări",
@@ -71,12 +77,6 @@
       "link": "https://brasov-azi.ro/onomastica-andrei-minivacanta",
       "date": "Wed, 28 Oct 2026 17:26:08 GMT",
       "summary": "Afla cum sa organizezi onomastica pentru Andrei atunci cand minivacanta complica planurile. Sfaturi practice pentru cadouri si urari."
-    },
-    {
-      "title": "Evenimentele business din Brașov se schimbă: de ce networkingul devine tot mai important",
-      "link": "https://brasov-azi.ro/networking-b2b-brasov",
-      "date": "Tue, 15 Sep 2026 11:55:30 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

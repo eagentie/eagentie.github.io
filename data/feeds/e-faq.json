@@ -4,13 +4,19 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-22T11:31:31Z",
+  "updated_at": "2026-12-22T19:16:59Z",
   "site_posts": [
     {
       "title": "Poți obține rezidența în Bulgaria dacă nu ai un loc de muncă în această țară?",
       "link": "https://e-faq.ro/rezidenta-bulgaria-fara-loc-de-munca/",
       "date": "Mon, 21 Dec 2026 22:32:59 +0000",
       "summary": "Lipsa unui contract de munca nu blocheaza obtinerea rezidentei. Verifica cum demonstrezi resursele financiare si asigurarea medicala pentru sederea in Bulgaria. Articolul Poți obține rezidența în Bulgaria dacă nu ai un loc de muncă în această țară? apare prima dată în FAQ - Intrebari Frecvente ."
+    },
+    {
+      "title": "Irineu Darău, candidatul USR pentru CJ Brașov: locuri de muncă bine plătite și dezvoltarea mediului rural",
+      "link": "https://e-faq.ro/irineu-darau-locuri-de-munca-mediu-rural/",
+      "date": "Mon, 21 Dec 2026 20:42:00 +0000",
+      "summary": "Irineu Darau candideaza la CJ Brasov cu prioritati precum locuri de munca bine platite, combaterea abandonului scolar si dezvoltarea rurala. Articolul Irineu Darău, candidatul USR pentru CJ Brașov: locuri de muncă bine plătite și dezvoltarea mediului rural apare prima dată în FAQ - Intrebari Frecvente ."
     },
     {
       "title": "Cum îți măsori viteza de citire și memoria înainte de un antrenament",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/buget-magazin-online-prestashop/",
       "date": "Tue, 24 Nov 2026 08:28:47 +0000",
       "summary": "Descopera ce influenteaza pretul unui magazin online PrestaShop. De la importul catalogului la integrari, vezi cum sa eviti surprizele la facturare. Articolul Bugetul unui magazin online PrestaShop și costurile care merită clarificate înainte de dezvoltare apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "Obiecte de colecție: cum documentezi starea și originea",
-      "link": "https://e-faq.ro/obiecte-de-colectie-documentezi-starea/",
-      "date": "Thu, 19 Nov 2026 06:55:17 +0000",
-      "summary": "Pentru un obiect vechi sau de colecție contează detaliile observabile. Află cum documentezi starea, marcajele și proveniența fără afirmații imposibil de probat. Articolul Obiecte de colecție: cum documentezi starea și originea apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117829894758737362",
+      "date": "Tue, 22 Dec 2026 12:11:49 +0000",
+      "content": "🚀 &lt;p&gt;Irineu Darau candideaza la CJ Brasov cu prioritati precum locuri de munca bine platite, combaterea abandonului scolar si dezvoltarea rurala.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/irineu-darau-locuri-d e-munca-mediu-rural/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117826675253233392",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117734449523993838",
       "date": "Sat, 05 Dec 2026 15:38:50 +0000",
       "content": "🚀 Sensul lui Theodora e „darul lui Dumnezeu”. E un nume grecesc, format din theos, „Dumnezeu”, și dōron, „dar”, perechea feminină a lui Theodoros, din care româna are Teodor și Tudor. Ce înseamnă numele Theodora? Cele două părți ale numelui se citesc ușor: „Dumnezeu” și „dar”. Theodora este deci fetița primită ca un dar de la… # nume # semnificatianumelui 🔗 Mai mult: https:// e-faq.ro/descopera-semnificati a-numele-theodora-in-cultura-si-istorie/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/117734449302988775",
-      "date": "Sat, 05 Dec 2026 15:38:47 +0000",
-      "content": "🚀 Ezra înseamnă „ajutor”. Numele este ebraic și e cunoscut din Biblie, de la Ezra, preot și cărturar evreu care a condus o parte dintre exilați înapoi de la Babilon la Ierusalim. În Bibliile românești, același personaj apare cu forma Ezdra. Ce înseamnă numele Ezra? Ezra vine de la rădăcina ebraică ʿ-z-r, „a ajuta”, din care… # nume # semnificatianumelui 🔗 Complet aici: https:// e-faq.ro/descopera-semnificati a-si-istoria-numele-ezra/"
     }
   ]
 }

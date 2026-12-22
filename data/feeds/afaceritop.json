@@ -4,8 +4,14 @@
   "site_feed": "https://afaceritop.ro/feed/",
   "mastodon": "https://social.5th.ro/@afaceri_top",
   "mastodon_rss": "https://social.5th.ro/@afaceri_top.rss",
-  "updated_at": "2026-12-22T11:30:45Z",
+  "updated_at": "2026-12-22T19:16:21Z",
   "site_posts": [
+    {
+      "title": "Președintele USR Brașov, Irineu Darău, intră în cursa pentru Consiliul Județean",
+      "link": "https://afaceritop.ro/presedintele-usr-brasov-candidat-cj",
+      "date": "Sun, 20 Dec 2026 16:21:00 GMT",
+      "summary": "Presedintele USR Brasov, Irineu Darau, isi anunta candidatura pentru Consiliul Judetean la evenimentul aniversar de la Hotel Aro."
+    },
     {
       "title": "De ce claritatea condițiilor contează pentru relația dintre companii și clienți",
       "link": "https://afaceritop.ro/claritate-conditii-relatia-companii-clienti",
@@ -70,12 +76,6 @@
       "title": "Evenimente dulci cu personalitate: de ce tot mai mulți aleg Rapsodia Cake pentru nunți, botezuri și petreceri speciale",
       "link": "https://afaceritop.ro/evenimente-dulci-cu-personalitate-de-ce-tot-mai-multi-aleg-rapsodia-cake-pentru-nunti-botezuri-si-petreceri-speciale",
       "date": "Mon, 01 Jun 2026 05:23:17 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Ce înseamnă productivitate conectată în 2026?",
-      "link": "https://afaceritop.ro/ce-inseamna-productivitate-conectata-in-2026",
-      "date": "Tue, 26 May 2026 07:44:00 GMT",
       "summary": ""
     }
   ],

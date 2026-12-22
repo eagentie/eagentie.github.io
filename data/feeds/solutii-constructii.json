@@ -4,8 +4,14 @@
   "site_feed": "https://solutii-constructii.ro/feed/",
   "mastodon": "https://social.5th.ro/@SolutiiConstructii",
   "mastodon_rss": "https://social.5th.ro/@SolutiiConstructii.rss",
-  "updated_at": "2026-12-22T11:31:41Z",
+  "updated_at": "2026-12-22T19:17:05Z",
   "site_posts": [
+    {
+      "title": "Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării",
+      "link": "https://solutii-constructii.ro/candidati-usr-harman-bunesti-sacele-cristian/",
+      "date": "Fri, 18 Dec 2026 21:22:00 +0000",
+      "summary": "USR Brasov are candidati la primarie in Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea pentru alegerile locale din 2028. Articolul Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării apare prima dată în Solutii Constructii ."
+    },
     {
       "title": "Câți saci de peleți consumă un termoșemineu pe zi: calcul după putere și ore de funcționare",
       "link": "https://solutii-constructii.ro/cati-saci-peleti-termosimneu/",
@@ -71,15 +77,15 @@
       "link": "https://solutii-constructii.ro/balamale-rezistente-usile-de-intrare/",
       "date": "Mon, 19 Oct 2026 06:36:30 +0000",
       "summary": "Descopera cum alegi balamalele potrivite in functie de greutatea si materialul usii. Informatii despre otel, rulmenti si sisteme de reglare pentru o functionare corecta. Articolul Care sunt cele mai rezistente balamale pentru ușile de intrare? apare prima dată în Solutii Constructii ."
-    },
-    {
-      "title": "Oglinzi grele fără burghiu și fără găuri în perete: cum se montează corect",
-      "link": "https://solutii-constructii.ro/oglinzi-grele-fara-burghiu-si-fara-gauri-in-perete-cum-se-monteaza-corect/",
-      "date": "Wed, 14 Oct 2026 14:12:00 +0000",
-      "summary": "Tehnica e împrumutată din industria auto și folosită de ani buni de producătorii de mobilier și designerii de Articolul Oglinzi grele fără burghiu și fără găuri în perete: cum se montează corect apare prima dată în Solutii Constructii ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@SolutiiConstructii/117829922132222241",
+      "date": "Tue, 22 Dec 2026 12:18:47 +0000",
+      "content": "USR Brasov are candidati la primarie in Harman, Bunesti, Sacele, Cristian, Halchiu, Voila si Ucea pentru alegerile locale din 2028. ... 🌐 Vezi: https:// solutii-constructii.ro/candida ti-usr-harman-bunesti-sacele-cristian/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@SolutiiConstructii/117806419282174509",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@SolutiiConstructii/117488888609281657",
       "date": "Fri, 23 Oct 2026 06:49:28 +0000",
       "content": "Descopera cum sa alegi discul potrivit pentru beton armat, gresie porcelanata si piatra naturala. Evita ciobiturile si protejeaza echipamentul. ... 🌐 Continuarea: https:// solutii-constructii.ro/discuri -diamantate-beton-armat/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@SolutiiConstructii/117466188409107975",
-      "date": "Mon, 19 Oct 2026 06:36:30 +0000",
-      "content": "Descopera cum alegi balamalele potrivite in functie de greutatea si materialul usii. Informatii despre otel, rulmenti si sisteme de reglare pentru o functionare corecta. ... 🌐 Vezi: https:// solutii-constructii.ro/balamal e-rezistente-usile-de-intrare/"
     }
   ]
 }

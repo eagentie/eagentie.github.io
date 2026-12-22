@@ -4,8 +4,14 @@
   "site_feed": "https://banat-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@banat",
   "mastodon_rss": "https://social.5th.ro/@banat.rss",
-  "updated_at": "2026-12-22T11:30:47Z",
+  "updated_at": "2026-12-22T19:16:23Z",
   "site_posts": [
+    {
+      "title": "Consiliul Județean Brașov: Irineu Darău își anunță candidatura și deschiderea spre forțele reformiste",
+      "link": "https://banat-news.ro/darau-colaborare-forte-reformiste",
+      "date": "Sat, 19 Dec 2026 14:34:00 GMT",
+      "summary": "Irineu Darau candideaza la Consiliul Judetean Brasov, iar USR Brasov se declara deschis colaborarii cu fortele reformiste si societatea civila."
+    },
     {
       "title": "Extra Security lansează noul extrasecurity.ro: software, echipamente pentru spații publice și sisteme CCTV, într-un singur loc",
       "link": "https://banat-news.ro/extra-security-lanseaza-extrasecurity-ro",
@@ -70,12 +76,6 @@
       "title": "Cum alegi corect o curea de transmisie: ghid complet pentru curele trapezoidale, dințate și Poly-V",
       "link": "https://banat-news.ro/cum-alegi-corect-o-curea-de-transmisie-ghid-complet-pentru-curele-trapezoidale-dintate-si-poly-v",
       "date": "Tue, 14 Apr 2026 09:18:11 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Călătoria ta în videochat în Iași începe cu o alegere informată. Află pe Forumvideochat.ro despre Viva Diva sau Heylux",
-      "link": "https://banat-news.ro/calatoria-ta-in-videochat-in-iasi-incepe-cu-o-alegere-informata-afla-pe-forumvideochat-ro-despre-viva-diva-sau-heylux",
-      "date": "Tue, 31 Mar 2026 15:49:29 GMT",
       "summary": ""
     }
   ],

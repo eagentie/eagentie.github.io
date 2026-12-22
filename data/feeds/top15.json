@@ -4,7 +4,7 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-22T11:32:24Z",
+  "updated_at": "2026-12-22T19:18:03Z",
   "site_posts": [
     {
       "title": "Argint 925, rodiu sau aur: cum alegi bijuteria potrivită",
@@ -23,6 +23,12 @@
       "link": "https://top15.ro/rezidenta-bulgaria-romania",
       "date": "Mon, 21 Dec 2026 22:32:49 GMT",
       "summary": "Afla cat timp poti sta in romania fara sa pierzi dreptul de sedere in Bulgaria. Reguli clare pentru sederea prelungita si permanenta."
+    },
+    {
+      "title": "Aniversare cu miză electorală: USR Brașov își prezintă primii nouă candidați",
+      "link": "https://top15.ro/usr-brasov-primii-noua-candidati",
+      "date": "Mon, 21 Dec 2026 15:08:00 GMT",
+      "summary": "USR Brasov si-a prezentat primii noua candidati pentru administratiile locale si judetene la evenimentul de 10 ani de la Hotel Aro."
     },
     {
       "title": "Calendarul IC Events 2027. Ce evenimente de business să-ți treci în agendă, de la retailArena la Future Banking Summit (copie)",
@@ -71,12 +77,6 @@
       "link": "https://top15.ro/piesele-negre-care-merg-cu-orice-tinuta-de-iarna",
       "date": "Fri, 11 Dec 2026 10:56:56 GMT",
       "summary": ""
-    },
-    {
-      "title": "Rent a van Bucharest fără șofer: utilitare de 3,5 tone",
-      "link": "https://top15.ro/rent-a-van-bucaresti-utilitare",
-      "date": "Fri, 11 Dec 2026 08:43:38 GMT",
-      "summary": "Ai nevoie de servicii rent a van Bucharest fără șofer? Pe www.bucharest-rent-a-van.com găsești autoutilitare de 3,5 tone, cu permis categoria B și km nelimitați"
     }
   ],
   "mastodon_posts": [

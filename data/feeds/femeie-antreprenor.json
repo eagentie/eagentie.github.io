@@ -4,8 +4,14 @@
   "site_feed": "https://femeie-antreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@femeie_antreprenor",
   "mastodon_rss": "https://social.5th.ro/@femeie_antreprenor.rss",
-  "updated_at": "2026-12-22T11:30:42Z",
+  "updated_at": "2026-12-22T19:16:18Z",
   "site_posts": [
+    {
+      "title": "Voila: consiliera locală Simona Ciuban vrea să păstreze tradiționalul în zonă",
+      "link": "https://femeie-antreprenor.ro/voila-simona-ciuban-usr/",
+      "date": "Sat, 19 Dec 2026 10:55:00 +0000",
+      "summary": "Simona Ciuban, consiliera locala in Voila, candideaza la primarie din partea USR si vrea sa pastreze traditionalul in zona. Articolul Voila: consiliera locală Simona Ciuban vrea să păstreze tradiționalul în zonă apare prima dată în Femeie Antreprenor ."
+    },
     {
       "title": "Cum aleg firmele un program de facturare potrivit?",
       "link": "https://femeie-antreprenor.ro/cum-aleg-firmele-un-program-de-facturare-potrivit/",
@@ -23,15 +29,15 @@
       "link": "https://femeie-antreprenor.ro/cadouri-corporate-aur-parteneri/",
       "date": "Tue, 03 Nov 2026 13:00:43 +0000",
       "summary": "Bijuteriile din aur 14K personalizate ofera o solutie eleganta pentru cadourile corporate. Afla cum o piesa discreta poate marca o colaborare importanta. Articolul Cadouri din aur pentru un partener de afaceri: idei corporate elegante apare prima dată în Femeie Antreprenor ."
-    },
-    {
-      "title": "Ce urmează după tratamentul de canal la microscop – cum se alege restaurarea dintelui",
-      "link": "https://femeie-antreprenor.ro/ce-urmeaza-dupa-tratamentul-de-canal-la-microscop-cum-se-alege-restaurarea-dintelui/",
-      "date": "Fri, 16 Oct 2026 07:37:46 +0000",
-      "summary": "Tratamentul s-a încheiat, anestezia a trecut, iar dintele nu mai doare la fel. Totuși, o întrebare rămâne: ce îl va proteja când revii la mestecat? Un tratament de canal la microscop poate ajuta medicul să observe mai bine interiorul dintelui, însă microscopul nu stabilește dacă la final ajunge o obturație, un onlay sau o coroană. Asta [&#8230;] Articolul Ce urmează după tratamentul de canal la microscop &#8211; cum se alege restaurarea dintelui apare prima dată în Femeie Antreprenor ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@femeie_antreprenor/117829917043418707",
+      "date": "Tue, 22 Dec 2026 12:17:29 +0000",
+      "content": "🔥Simona Ciuban, consiliera locala in Voila, candideaza la primarie din partea USR si vrea sa pastreze traditionalul in zona. ✅ https:// femeie-antreprenor.ro/voila-si mona-ciuban-usr/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@femeie_antreprenor/117665992016778924",
@@ -97,12 +103,6 @@
       "link": "https://social.5th.ro/@femeie_antreprenor/117115836673744761",
       "date": "Tue, 18 Aug 2026 09:37:27 +0000",
       "content": "🔥Într-o perioadă în care cea mai mare parte a comunicării se desfășoară online, materialele tipărite continuă să aibă un rol important în modul în care o afacere este percepută. O broșură bine realizată, o carte de vizită atent concepută sau un pliant clar organizat pot transmite profesionalism și pot face informația mai ușor de reținut.… ✅ https:// femeie-antreprenor.ro/cum-aleg i-materialele-tiparite-potrivite-pentru-comunicarea-unei-afaceri/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@femeie_antreprenor/117088705344155078",
-      "date": "Thu, 13 Aug 2026 14:37:36 +0000",
-      "content": "🔥Ai citit despre tehnica Pomodoro, ai oprit notificările, ai încercat să bei mai multă apă. Și totuși, sunt zile în care mintea pur și simplu nu colaborează, indiferent ce faci. Nu e lipsă de voință și nu e oboseală obișnuită. La femei, capacitatea de concentrare e influențată de factori pe care majoritatea ghidurilor de productivitate… ✅ https:// femeie-antreprenor.ro/concentr area-la-femei-functioneaza-altfel-iata-de-ce-sfaturile-standard-nu-ajuta/"
     }
   ]
 }

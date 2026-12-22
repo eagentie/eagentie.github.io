@@ -4,7 +4,7 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-22T11:31:56Z",
+  "updated_at": "2026-12-22T19:17:42Z",
   "site_posts": [
     {
       "title": "Cum gestionezi disconfortul gastric asociat administrării de antiinflamatoare? Șapte opțiuni de luat în considerare în 2027",
@@ -23,6 +23,12 @@
       "link": "https://doctorite.ro/doctor-implant-dentar-cum-alegi-medicul-potrivit-pentru-un-tratament-sigur-si-de-durata",
       "date": "Sat, 19 Dec 2026 19:03:38 GMT",
       "summary": ""
+    },
+    {
+      "title": "Candidatura lui Allen Coliban la Brașov: PNRR, Sala Polivalentă și creșele, în discursul fostului primar",
+      "link": "https://doctorite.ro/coliban-pnrr-sala-polivalenta-crese",
+      "date": "Sat, 19 Dec 2026 12:52:00 GMT",
+      "summary": "Allen Coliban si-a anuntat candidatura la Primaria Brasov. Discursul a vizat fondurile PNRR pierdute, Sala Polivalenta, cresele si urbanismul."
     },
     {
       "title": "Summer body 2027: ce tratamente corporale non-invazive să îți programezi încă din iarnă?",
@@ -71,12 +77,6 @@
       "link": "https://doctorite.ro/medflow-intra-in-grupul-medio",
       "date": "Thu, 10 Dec 2026 18:15:16 GMT",
       "summary": "MedFlow a fost preluat de grupul medio. Afla cum clinicile private acceseaza un marketplace digital cu activare rapida si testare gratuita de 90 de zile."
-    },
-    {
-      "title": "Chimioterapia: ce este, cum se face și cât durează tratamentul",
-      "link": "https://doctorite.ro/chimioterapie-ce-este-cum-se-face-cat-dureaza",
-      "date": "Wed, 09 Dec 2026 22:41:00 GMT",
-      "summary": "Ce este chimioterapia, cum acționează citostaticele, cum decurge o ședință, câte cicluri se fac și ce efecte secundare trebuie raportate imediat medicului."
     }
   ],
   "mastodon_posts": [

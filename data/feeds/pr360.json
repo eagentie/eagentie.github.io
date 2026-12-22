@@ -4,8 +4,14 @@
   "site_feed": "https://pr360.ro/feed/",
   "mastodon": "https://social.5th.ro/@pr360",
   "mastodon_rss": "https://social.5th.ro/@pr360.rss",
-  "updated_at": "2026-12-22T11:30:31Z",
+  "updated_at": "2026-12-22T19:16:09Z",
   "site_posts": [
+    {
+      "title": "Bunești: Cristian Radu, candidatul USR la primărie, pune accent pe majorități și colaborare",
+      "link": "https://pr360.ro/bunesti-cristian-radu-usr",
+      "date": "Sun, 20 Dec 2026 09:51:00 GMT",
+      "summary": "Cristian Radu, viceprimar si candidat USR la Primaria Bunesti, vorbeste despre majoritati construite in jurul intereselor comunitatii."
+    },
     {
       "title": "Cum ceri informații de interes public: pași și termene",
       "link": "https://pr360.ro/cum-ceri-informatii-de-interes-public-pasi-si-termene",
@@ -70,12 +76,6 @@
       "title": "Citește și tu recenzii Viva Diva Iași pe Forumvideochat.com! Îți dai seama ce studio merită cu adevărat",
       "link": "https://pr360.ro/citeste-si-tu-recenzii-viva-diva-iasi-pe-forumvideochat-com-iti-dai-seama-ce-studio-merita-cu-adevarat",
       "date": "Sat, 04 Apr 2026 01:53:28 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Închirieri auto în Cluj-Napoca: cum eviți lipsa de mașini în sezonul de vară",
-      "link": "https://pr360.ro/inchirieri-auto-in-cluj-napoca-cum-eviti-lipsa-de-masini-in-sezonul-de-vara",
-      "date": "Sat, 07 Mar 2026 09:58:00 GMT",
       "summary": ""
     }
   ],

@@ -4,13 +4,19 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-22T11:32:21Z",
+  "updated_at": "2026-12-22T19:18:01Z",
   "site_posts": [
     {
       "title": "Poți obține rezidența în Bulgaria pentru toți membrii familiei?",
       "link": "https://9z.ro/rezidenta-in-bulgaria-familie",
       "date": "Mon, 21 Dec 2026 22:32:49 GMT",
       "summary": "Afla ce documente si conditii sunt necesare pentru a obtine rezidenta in bulgaria pentru sot, copii si parinti, in functie de statutul fiecarui membru."
+    },
+    {
+      "title": "Alegeri locale 2028 în județul Brașov: USR și-a anunțat primii nouă candidați",
+      "link": "https://9z.ro/alegeri-locale-judetul-brasov-candidati-usr",
+      "date": "Mon, 21 Dec 2026 16:47:00 GMT",
+      "summary": "USR Brasov si-a anuntat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la Consiliul Judetean si sapte comune."
     },
     {
       "title": "Trucuri financiare pentru lash artiști independenți",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/bani-inainte-de-sarbatori-lucruri-nefolosite-tarabix",
       "date": "Tue, 08 Dec 2026 20:45:05 GMT",
       "summary": "Înainte de sărbători, lucrurile nefolosite pot aduce bani pentru cadouri. Ce vinzi, cum pui prețul și cum publici un anunț gratuit pe Tarabix.ro, fără comision."
-    },
-    {
-      "title": "ARTEMISTAX – Mai mult decât contabilitate",
-      "link": "https://9z.ro/artemistax-expert-contabil-consultant-fiscal-bucuresti",
-      "date": "Tue, 08 Dec 2026 17:42:12 GMT",
-      "summary": "ARTEMISTAX București – Daniela Cristina Colan, expert contabil și consultant fiscal. Contabilitate, fiscalitate și supervizare financiar-contabilă."
     }
   ],
   "mastodon_posts": [

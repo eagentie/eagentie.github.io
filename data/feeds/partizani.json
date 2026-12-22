@@ -4,8 +4,14 @@
   "site_feed": "https://partizani.ro/feed/",
   "mastodon": "https://social.5th.ro/@Partizani",
   "mastodon_rss": "https://social.5th.ro/@Partizani.rss",
-  "updated_at": "2026-12-22T11:31:47Z",
+  "updated_at": "2026-12-22T19:17:10Z",
   "site_posts": [
+    {
+      "title": "Săcele: Daniela Olariu, de la problemele concrete ale comunității la candidatura pentru primărie",
+      "link": "https://partizani.ro/sacele-daniela-olariu-usr/",
+      "date": "Sat, 19 Dec 2026 16:23:00 +0000",
+      "summary": "Daniela Olariu a intrat in politica pornind de la problemele comunitatii si candideaza acum din partea USR la Primaria Sacele. Articolul Săcele: Daniela Olariu, de la problemele concrete ale comunității la candidatura pentru primărie apare prima dată în Partizani ."
+    },
     {
       "title": "Paleta caldă de iarnă: cum asortezi cămelul și ciocolatiul",
       "link": "https://partizani.ro/paleta-calda-de-iarna-cum-asortezi-camelul-si-ciocolatiul/",
@@ -59,12 +65,6 @@
       "link": "https://partizani.ro/ciorapii-compresivi-pentru-dama-nu-se-aleg-dupa-cat-de-strans-se-simt-diferenta-dintre-15-20-si-20-30-mmhg/",
       "date": "Fri, 02 Oct 2026 14:41:31 +0000",
       "summary": "Spre seară, picioarele pot deveni grele, gleznele se pot umfla, iar elasticul șosetelor lasă urme vizibile. Când cauți ciorapi de damă cu compresie diferită, tentația este să alegi varianta care strânge cel mai tare. Numai că senzația de presiune nu spune singură dacă ai făcut alegerea potrivită. Problemele întâlnite la [&#8230;] Articolul Ciorapii compresivi pentru damă nu se aleg după cât de strâns se simt: diferența dintre 15-20 și 20-30 mmHg apare prima dată în Partizani ."
-    },
-    {
-      "title": "Rezistența la apă a ceasurilor: ce înseamnă 3, 5 sau 20 ATM",
-      "link": "https://partizani.ro/rezistenta-la-apa-a-ceasurilor-ce-inseamna-3-5-sau-20-atm/",
-      "date": "Wed, 30 Sep 2026 16:19:22 +0000",
-      "summary": "Atunci când alegi un ceas, este ușor să te concentrezi asupra designului, culorii cadranului sau tipului de curea. Totuși, există o specificație tehnică ce poate influența semnificativ experiența de utilizare: rezistența la apă. Aceasta indică nivelul de protecție al mecanismului împotriva pătrunderii apei și te ajută să înțelegi în ce [&#8230;] Articolul Rezistența la apă a ceasurilor: ce înseamnă 3, 5 sau 20 ATM apare prima dată în Partizani ."
     }
   ],
   "mastodon_posts": []

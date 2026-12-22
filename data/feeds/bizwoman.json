@@ -4,8 +4,14 @@
   "site_feed": "https://bizwoman.ro/feed/",
   "mastodon": "https://social.5th.ro/@BIZWoman",
   "mastodon_rss": "https://social.5th.ro/@BIZWoman.rss",
-  "updated_at": "2026-12-22T11:32:18Z",
+  "updated_at": "2026-12-22T19:17:59Z",
   "site_posts": [
+    {
+      "title": "Săcele: Daniela Olariu, de la problemele concrete ale comunității la candidatura pentru primărie",
+      "link": "https://bizwoman.ro/sacele-daniela-olariu-usr",
+      "date": "Sat, 19 Dec 2026 16:23:00 GMT",
+      "summary": "Daniela Olariu a intrat in politica pornind de la problemele comunitatii si candideaza acum din partea USR la Primaria Sacele."
+    },
     {
       "title": "Arina Avram, de la enciclopedia „Femei celebre” la eroii lui Mihai Viteazul",
       "link": "https://bizwoman.ro/arina-avram-femei-celebre-pecetea-celor-fara-de-frica",
@@ -71,12 +77,6 @@
       "link": "https://bizwoman.ro/tumorile-digestive-cand-este-indicata-interventia-chirurgicala",
       "date": "Fri, 31 Jul 2026 08:32:01 GMT",
       "summary": ""
-    },
-    {
-      "title": "Închirieri auto Cipru: 7 lucruri de verificat înainte să închiriezi o decapotabilă în Larnaca",
-      "link": "https://bizwoman.ro/inchirieri-auto-cipru-7-lucruri-de-verificat-inainte-sa-inchiriezi-o-decapotabila-in-larnaca",
-      "date": "Mon, 20 Jul 2026 20:28:57 GMT",
-      "summary": "Inchirieri auto Larnaca pentru decapotabile: 7 verificări esențiale înainte să rezervi. Compară masini de inchiriat Cipru și evită surprizele la ghișeu."
     }
   ],
   "mastodon_posts": [

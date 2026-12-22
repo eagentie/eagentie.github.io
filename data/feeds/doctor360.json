@@ -4,8 +4,14 @@
   "site_feed": "https://doctor360.ro/feed/",
   "mastodon": "https://social.5th.ro/@doctor360",
   "mastodon_rss": "https://social.5th.ro/@doctor360.rss",
-  "updated_at": "2026-12-22T11:31:53Z",
+  "updated_at": "2026-12-22T19:17:39Z",
   "site_posts": [
+    {
+      "title": "USR Brașov și-a lansat candidații: primul pas spre alegerile locale din 2028",
+      "link": "https://doctor360.ro/usr-brasov-lansare-candidati-alegeri-locale/",
+      "date": "Tue, 22 Dec 2026 07:45:00 +0000",
+      "summary": "USR Brasov si-a lansat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la primariile din judet. Articolul USR Brașov și-a lansat candidații: primul pas spre alegerile locale din 2028 apare prima dată în Doctor 360 ."
+    },
     {
       "title": "Laserul în tratamentul parodontal: descoperă ce se întâmplă dincolo de procedură",
       "link": "https://doctor360.ro/laserul-in-tratamentul-parodontal-descopera-ce-se-intampla-dincolo-de-procedura/",
@@ -71,15 +77,15 @@
       "link": "https://doctor360.ro/ambrozia-trebuie-smulsa-acum-apel-la-voluntari-pentru-actiune-de-curatare-in-parcul-natural-vacaresti/",
       "date": "Wed, 10 Jun 2026 13:40:31 +0000",
       "summary": "Asociația Stop Ambroziei organizează sâmbătă, 13 iunie, între orele 08:00 și 14:00, o acțiune de&#160;curățare&#160;a ambroziei din Parcul Natural Văcărești, în parteneriat cu Administrația Parcului Natural Văcărești și Primăria Capitalei.&#160;Acțiunea este prima dintr-o serie de intervenții programate de Asociația Stop Ambroziei în luna iunie, o perioadă-cheie pentru combaterea plantei.&#160;Voluntarii se pot&#160;înscrie&#160;pe site-ul asociației: https://stopambroziei.ro/voluntariat/.&#160;&#160; Ambrozia [&#8230;] Articolul Ambrozia trebuie smulsă acum: apel la voluntari pentru acțiune de curățare în Parcul Natural Văcărești apare prima dată în Doctor 360 ."
-    },
-    {
-      "title": "Când se recomandă testul cu spirometru și ce rezultate oferă?",
-      "link": "https://doctor360.ro/cand-se-recomanda-testul-cu-spirometru-si-ce-rezultate-ofera/",
-      "date": "Fri, 22 May 2026 15:40:14 +0000",
-      "summary": "Foarte multe boli pulmonare evoluează lent și pot rămâne mult timp neobservate. Uneori, simptomele sunt puse pe seama oboselii, sedentarismului sau înaintării în vârstă. Tocmai de aceea, spirometria joacă un rol important în depistarea precoce a problemelor respiratorii și în evaluarea severității acestora.Iar partea interesantă este că testul poate evidenția modificări pulmonare chiar înainte ca [&#8230;] Articolul Când se recomandă testul cu spirometru și ce rezultate oferă? apare prima dată în Doctor 360 ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@doctor360/117829927692359493",
+      "date": "Tue, 22 Dec 2026 12:20:11 +0000",
+      "content": "💡USR Brasov si-a lansat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la primariile din judet. 💡 https:// doctor360.ro/usr-brasov-lansar e-candidati-alegeri-locale/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@doctor360/117789504057687038",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@doctor360/116726093030680036",
       "date": "Wed, 10 Jun 2026 13:40:31 +0000",
       "content": "💡Asociația Stop Ambroziei organizează sâmbătă, 13 iunie, între orele 08:00 și 14:00, o acțiune de curățare a ambroziei din Parcul Natural Văcărești, în parteneriat cu Administrația Parcului Natural Văcărești și Primăria Capitalei. Acțiunea este prima dintr-o serie de intervenții programate de Asociația Stop Ambroziei în luna iunie, o perioadă-cheie pentru combaterea 💡 https:// doctor360.ro/ambrozia-trebuie- smulsa-acum-apel-la-voluntari-pentru-actiune-de-curatare-in-parcul-natural-vacaresti/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@doctor360/116618979897271116",
-      "date": "Fri, 22 May 2026 15:40:14 +0000",
-      "content": "💡Foarte multe boli pulmonare evoluează lent și pot rămâne mult timp neobservate. Uneori, simptomele sunt puse pe seama oboselii, sedentarismului sau înaintării în vârstă. Tocmai de aceea, spirometria joacă un rol important în depistarea precoce a problemelor respiratorii și în evaluarea severității acestora.Iar partea interesantă este că testul poate evidenția modificări pulmonare chiar înainte ca… 💡 https:// doctor360.ro/cand-se-recomanda -testul-cu-spirometru-si-ce-rezultate-ofera/"
     }
   ]
 }

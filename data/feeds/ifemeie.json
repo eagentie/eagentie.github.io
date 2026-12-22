@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-22T11:32:12Z",
+  "updated_at": "2026-12-22T19:17:54Z",
   "site_posts": [
+    {
+      "title": "Candidaturi pentru primăriile din județul Brașov: șapte nume anunțate de USR",
+      "link": "https://ifemeie.ro/sapte-candidati-usr-primarii-brasov/",
+      "date": "Sun, 20 Dec 2026 15:07:00 +0000",
+      "summary": "Sapte candidati USR pentru primariile din judetul Brasov, anuntati la evenimentul de zece ani al organizatiei de la Hotel Aro. Articolul Candidaturi pentru primăriile din județul Brașov: șapte nume anunțate de USR apare prima dată în iFemeie ."
+    },
     {
       "title": "Retururi fără stres: ce trebuie să știe un lash artist când comandă produse?",
       "link": "https://ifemeie.ro/retur-fara-stres-lash-artist/",
@@ -65,15 +71,15 @@
       "link": "https://ifemeie.ro/greseli-montare-scaunului-auto/",
       "date": "Mon, 19 Oct 2026 14:21:55 +0000",
       "summary": "Descopera cele 5 greseli frecvente la montarea scaunului auto si cum le corectezi. Verifica fixarea si unghiul de inclinare inainte de drum. Articolul 5 greșeli frecvente la montarea scaunului auto apare prima dată în iFemeie ."
-    },
-    {
-      "title": "De ce multe femei simt că nu ajung suficient de ușor la orgasm",
-      "link": "https://ifemeie.ro/multe-femei-orgasm-dificil/",
-      "date": "Tue, 13 Oct 2026 17:44:23 +0000",
-      "summary": "Descopera cauzele comune ale dificultatii de a ajunge la orgasm si cum poti imbunatati experienta prin relaxare si comunicare. Articolul De ce multe femei simt că nu ajung suficient de ușor la orgasm apare prima dată în iFemeie ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@iFemeie/117829928944217504",
+      "date": "Tue, 22 Dec 2026 12:20:31 +0000",
+      "content": "Sapte candidati USR pentru primariile din judetul Brasov, anuntati la evenimentul de zece ani al organizatiei de la Hotel Aro. https:// ifemeie.ro/sapte-candidati-usr -primarii-brasov/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@iFemeie/117796577187858056",
@@ -139,12 +145,6 @@
       "link": "https://social.5th.ro/@iFemeie/117434840764268712",
       "date": "Tue, 13 Oct 2026 17:44:23 +0000",
       "content": "Descopera cauzele comune ale dificultatii de a ajunge la orgasm si cum poti imbunatati experienta prin relaxare si comunicare. https:// ifemeie.ro/multe-femei-orgasm- dificil/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@iFemeie/117410758240462494",
-      "date": "Fri, 09 Oct 2026 11:39:53 +0000",
-      "content": "O aniversare importantă, fie că marchează 20, 30 sau 50 de ani de căsătorie, o zi de naștere rotundă sau o reușită de o viață, cere un cadou care rămâne relevant mult după ce lumânările sau confetti-ul dispar. Spre deosebire de multe alte daruri, o bijuterie premium nu se uzează moral odată cu trecerea timpului,… https:// ifemeie.ro/cum-alegi-o-bijuter ie-premium-pentru-o-aniversare-importanta-ce-recomanda-teilor/"
     }
   ]
 }
