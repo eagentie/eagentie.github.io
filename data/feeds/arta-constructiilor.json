@@ -4,8 +4,14 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2026-12-22T23:52:16Z",
+  "updated_at": "2026-12-23T05:57:38Z",
   "site_posts": [
+    {
+      "title": "Pavaj pentru curtea grădiniței: 7 criterii EcoPavele",
+      "link": "https://arta-constructiilor.ro/pavaj-pentru-curtea-gradinitei/",
+      "date": "Wed, 23 Dec 2026 04:22:54 +0000",
+      "summary": "Siguranță la cădere, grosime, drenaj, culori și buget: ghid practic pentru directorii și administratorii care pregătesc curtea grădiniței sau a școlii. Articolul Pavaj pentru curtea grădiniței: 7 criterii EcoPavele apare prima dată în Arta Constructiilor ."
+    },
     {
       "title": "Casă nouă: când este obligatoriu raportul nZEB și ce verifică auditorul",
       "link": "https://arta-constructiilor.ro/cand-este-obligatoriu-raportul-nzeb/",
@@ -53,15 +59,15 @@
       "link": "https://arta-constructiilor.ro/termopane-salamander-rabla-termopane-2027/",
       "date": "Sat, 12 Dec 2026 18:05:00 +0000",
       "summary": "- Programul Rabla pentru Termopane, anunțat în contextul măsurilor de eficiență energetică, ar putea reprezenta o oportunitate pentru proprietarii care doresc să înlocuiască ferestrele vechi în 2027. - Bugetul de 50 de milioane de lei menționat pentru 2025 nu garantează lansarea unei sesiuni de finanțare în 2027. - Înlocuirea tâmplăriei vechi poate contribui la reducerea pierderilor de energie, îmbunătățirea izolării fonice și creșterea confortului locuinței. - Termopanele Salamander reprezintă o opțiune de luat în calcul datorită diversității sistemelor de profile PVC și posibilităților de configurare. - Performanța unei ferestre depinde de întregul ansamblu: profil PVC, geam termoizolant, feronerie, garnituri și montaj. - Proprietarii interesați de finanțare trebuie să urmărească anunțurile oficiale ale Administrației Fondului pentru Mediu și să verifice viitoarele condiții de eligibilitate. Articolul Termopane Salamander &#8211; acces Programul Rabla Termopane 2027 apare prima dată în Arta Constructiilor ."
-    },
-    {
-      "title": "UrbanProExpert: analiză urbanistică înainte de cumpărare",
-      "link": "https://arta-constructiilor.ro/urbanproexpert-analiza-urbanistica-terenuri/",
-      "date": "Sat, 12 Dec 2026 09:50:38 +0000",
-      "summary": "Un teren intravilan nu este automat construibil. UrbanProExpert oferă servicii de analiză urbanistică pentru cumpărarea, vânzarea, dezmembrarea și comasarea terenurilor, disponibile online la nivel național. Articolul UrbanProExpert: analiză urbanistică înainte de cumpărare apare prima dată în Arta Constructiilor ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@ArtaConstructiilor/117833713219706620",
+      "date": "Wed, 23 Dec 2026 04:22:54 +0000",
+      "content": "Siguranță la cădere, grosime, drenaj, culori și buget: ghid practic pentru directorii și administratorii care pregătesc curtea grădiniței sau a școlii. .... 🌐 https:// arta-constructiilor.ro/pavaj-p entru-curtea-gradinitei/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@ArtaConstructiilor/117831326632168246",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@ArtaConstructiilor/117767025373311633",
       "date": "Fri, 11 Dec 2026 09:43:18 +0000",
       "content": "Bucătărie realizată la comandă din Pal Melaminat Stejar H305 Egger cu uși din MDF Vopsit UltraMat cu frezare mâner model cârlig pe orizontală, nuanță Verde Canna, blat termorezistent 38 mm grosime, canturi abs plastifiate, feronerie Blum cu închidere silențioasă, scurgător vase, coș Jolly, pistoane la uși suspendate, înălțător blat și plintă PVC Albe. .... 🌐 https:// arta-constructiilor.ro/ghid-mo bila-de-bucatarie/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@ArtaConstructiilor/117762668053247978",
-      "date": "Thu, 10 Dec 2026 15:15:11 +0000",
-      "content": "Studiile de eficienta energetica pentru cladirilor ofera solutii adaptate, de la renovari pana la noi constructii, optimizand consumul si valorificand fonduri publice. .... 🌐 https:// arta-constructiilor.ro/auditul -energetic-si-studiile-de-eficienta-energetica/"
     }
   ]
 }
