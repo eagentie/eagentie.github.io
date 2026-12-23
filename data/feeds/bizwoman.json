@@ -4,8 +4,14 @@
   "site_feed": "https://bizwoman.ro/feed/",
   "mastodon": "https://social.5th.ro/@BIZWoman",
   "mastodon_rss": "https://social.5th.ro/@BIZWoman.rss",
-  "updated_at": "2026-12-23T13:43:34Z",
+  "updated_at": "2026-12-23T19:58:23Z",
   "site_posts": [
+    {
+      "title": "De ce timpul trece mai repede atunci când suntem în vacanță?",
+      "link": "https://bizwoman.ro/de-ce-timpul-trece-repede",
+      "date": "Tue, 22 Dec 2026 15:41:14 GMT",
+      "summary": "Afla de ce timpul trece mai repede in vacanta si cum perceptia se schimba in functie de activitati."
+    },
     {
       "title": "Săcele: Daniela Olariu, de la problemele concrete ale comunității la candidatura pentru primărie",
       "link": "https://bizwoman.ro/sacele-daniela-olariu-usr",
@@ -70,12 +76,6 @@
       "title": "Lansarea proiectului „O nouă șansă independenței”",
       "link": "https://bizwoman.ro/lansarea-proiectului-o-noua-sansa-independentei",
       "date": "Tue, 04 Aug 2026 13:44:40 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Tumorile digestive: când este indicată intervenția chirurgicală?",
-      "link": "https://bizwoman.ro/tumorile-digestive-cand-este-indicata-interventia-chirurgicala",
-      "date": "Fri, 31 Jul 2026 08:32:01 GMT",
       "summary": ""
     }
   ],

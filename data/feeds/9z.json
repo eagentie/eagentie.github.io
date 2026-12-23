@@ -4,7 +4,7 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-23T13:43:36Z",
+  "updated_at": "2026-12-23T19:58:25Z",
   "site_posts": [
     {
       "title": "Poți obține rezidența în Bulgaria pentru toți membrii familiei?",
@@ -17,6 +17,12 @@
       "link": "https://9z.ro/alegeri-locale-judetul-brasov-candidati-usr",
       "date": "Mon, 21 Dec 2026 16:47:00 GMT",
       "summary": "USR Brasov si-a anuntat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la Consiliul Judetean si sapte comune."
+    },
+    {
+      "title": "De ce aceeași cameră de hotel poate avea prețuri diferite de la o zi la alta",
+      "link": "https://9z.ro/pret-hotel-dinamic",
+      "date": "Wed, 16 Dec 2026 15:41:14 GMT",
+      "summary": "Afla de ce pretul aceleiasi camere de hotel se modifica zilnic. Sistemul de tarifare dinamica tine cont de cerere, disponibilitate si evenimente locale."
     },
     {
       "title": "Trucuri financiare pentru lash artiști independenți",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/programari-servicii-auto-online-veix",
       "date": "Wed, 09 Dec 2026 15:08:01 GMT",
       "summary": "Programări servicii auto online la service, vulcanizare sau detailing: cu Veix vezi orele libere și prețurile și te programezi din telefon, gratuit."
-    },
-    {
-      "title": "Bani înainte de sărbători: ce faci cu lucrurile nefolosite din casă",
-      "link": "https://9z.ro/bani-inainte-de-sarbatori-lucruri-nefolosite-tarabix",
-      "date": "Tue, 08 Dec 2026 20:45:05 GMT",
-      "summary": "Înainte de sărbători, lucrurile nefolosite pot aduce bani pentru cadouri. Ce vinzi, cum pui prețul și cum publici un anunț gratuit pe Tarabix.ro, fără comision."
     }
   ],
   "mastodon_posts": [

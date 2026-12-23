@@ -4,8 +4,14 @@
   "site_feed": "https://pentruoameni.ro/feed/",
   "mastodon": "https://social.5th.ro/@pentruoameni",
   "mastodon_rss": "https://social.5th.ro/@pentruoameni.rss",
-  "updated_at": "2026-12-23T13:41:42Z",
+  "updated_at": "2026-12-23T19:56:40Z",
   "site_posts": [
+    {
+      "title": "Vacanță cu mașina sau cu avionul? Avantaje, dezavantaje și costuri",
+      "link": "https://pentruoameni.ro/vacanta-cu-masina-avion-costuri/",
+      "date": "Mon, 21 Dec 2026 15:41:14 +0000",
+      "summary": "Alegerea dintre masina si avion depinde de distanta, buget si timpul disponibil. Analizam costurile si avantajele fiecarui mijloc de transport. Articolul Vacanță cu mașina sau cu avionul? Avantaje, dezavantaje și costuri apare prima dată în Pentru Oameni ."
+    },
     {
       "title": "Ce propune Irineu Darău pentru județul Brașov: prioritățile anunțate la lansarea candidaturii pentru CJ",
       "link": "https://pentruoameni.ro/prioritatile-lui-irineu-darau-judetul-brasov/",
@@ -71,15 +77,15 @@
       "link": "https://pentruoameni.ro/omaly-un-nou-brand-romanesc-si-o-noua-perspectiva-asupra-comertului-online/",
       "date": "Wed, 30 Sep 2026 18:09:22 +0000",
       "summary": "Cumpărăturile online au devenit atât de firești, încât pentru mulți consumatori procesul începe înainte de a ști exact ce vor cumpăra. O căutare pe Google, o ofertă care atrage atenția sau un produs întâlnit întâmplător pot fi suficiente pentru a porni o sesiune de shopping. Într-un spațiu digital în care oferta este aproape nelimitată, diferența [&#8230;] Articolul Omaly, un nou brand românesc și o nouă perspectivă asupra comerțului online apare prima dată în Pentru Oameni ."
-    },
-    {
-      "title": "Premieră în România: primul hackathon multidisciplinar dedicat soluțiilor pentru siguranța elevilor",
-      "link": "https://pentruoameni.ro/premiera-in-romania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor/",
-      "date": "Thu, 24 Sep 2026 10:29:17 +0000",
-      "summary": "Pe 10 octombrie, la București, elevi, profesori, specialiști și mentori vor lucra &#238;mpreună pornind de la experiențe reale, colectate anonim, pentru a construi soluții care pot ajunge ulterior &#238;n școli. Siguranța unui copil se poate pierde &#238;ntr-o conversație online, &#238;n relația cu un coleg, &#238;ntr-o sală de clasă, pe drumul spre casă sau &#238;ntr-un context [&#8230;] Articolul Premieră în România: primul hackathon multidisciplinar dedicat soluțiilor pentru siguranța elevilor apare prima dată în Pentru Oameni ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@pentruoameni/117836381410030745",
+      "date": "Wed, 23 Dec 2026 15:41:27 +0000",
+      "content": "Alegerea dintre masina si avion depinde de distanta, buget si timpul disponibil. Analizam costurile si avantajele fiecarui mijloc de transport. .... https:// pentruoameni.ro/vacanta-cu-mas ina-avion-costuri/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@pentruoameni/117829899400526790",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@pentruoameni/117361329167349017",
       "date": "Wed, 30 Sep 2026 18:09:25 +0000",
       "content": "Cumpărăturile online au devenit atât de firești, încât pentru mulți consumatori procesul începe înainte de a ști exact ce vor cumpăra. O căutare pe Google, o ofertă care atrage atenția sau un produs întâlnit întâmplător pot fi suficiente pentru a porni o sesiune de shopping. Într-un spațiu digital în care oferta este aproape nelimitată, diferența… .... https:// pentruoameni.ro/omaly-un-nou-b rand-romanesc-si-o-noua-perspectiva-asupra-comertului-online/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@pentruoameni/117326280597070421",
-      "date": "Thu, 24 Sep 2026 13:36:07 +0000",
-      "content": "Pe 10 octombrie, la București, elevi, profesori, specialiști și mentori vor lucra împreună pornind de la experiențe reale, colectate anonim, pentru a construi soluții care pot ajunge ulterior în școli. Siguranța unui copil se poate pierde într-o conversație online, în relația cu un coleg, într-o sală de clasă, pe drumul spre casă sau într-un context… .... https:// pentruoameni.ro/premiera-in-ro mania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor/"
     }
   ]
 }

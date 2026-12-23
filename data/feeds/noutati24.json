@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-23T13:42:30Z",
+  "updated_at": "2026-12-23T19:57:24Z",
   "site_posts": [
+    {
+      "title": "Cum adaptăm preparatele cu carne de pui pentru copii? Ce recomandă medicul pediatru în funcție de vârstă",
+      "link": "https://noutati24.ro/carne-de-pui-copii-varsta",
+      "date": "Wed, 23 Dec 2026 16:11:29 GMT",
+      "summary": "Afla cum adaptezi carnea de pui pentru copii in functie de varsta, de la piureuri la preparate moi, cu sfaturi practice de la un medic pediatru."
+    },
     {
       "title": "Zgomote la suspensie: cum afli rapid piesa vinovată",
       "link": "https://noutati24.ro/zgomote-la-suspensie-cauze-cosmo-motors-iasi",
@@ -71,12 +77,6 @@
       "link": "https://noutati24.ro/verificari-anunt-auto-second-hand",
       "date": "Sat, 14 Nov 2026 13:59:18 GMT",
       "summary": "Ce trebuie să conțină un anunț auto second-hand pentru a verifica oferta înainte de prima vizionare: fotografii, dotări, stare, dovezi și întrebări utile."
-    },
-    {
-      "title": "Comunitatea de sustenabilitate eEco iese din online",
-      "link": "https://noutati24.ro/comunitatea-de-sustenabilitate-eeco-iese-din-online",
-      "date": "Tue, 13 Oct 2026 08:11:17 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
