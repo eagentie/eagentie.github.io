@@ -4,8 +4,14 @@
   "site_feed": "https://clinic-sanatos.ro/feed/",
   "mastodon": "https://social.5th.ro/@clinic_sanatos",
   "mastodon_rss": "https://social.5th.ro/@clinic_sanatos.rss",
-  "updated_at": "2026-12-23T05:57:22Z",
+  "updated_at": "2026-12-23T13:43:06Z",
   "site_posts": [
+    {
+      "title": "Cum citești un catalog de peptide de cercetare: 5 criterii pentru laboratoare",
+      "link": "https://clinic-sanatos.ro/catalog-de-peptide-criterii-laboratoare/",
+      "date": "Wed, 23 Dec 2026 07:51:05 +0000",
+      "summary": "Verifici identitatea moleculara, cantitatea si certificatul de analiza pentru a asigura trasabilitatea experimentelor. Cinci pasuri pentru o selectie corecta a reactivilor. Articolul Cum citești un catalog de peptide de cercetare: 5 criterii pentru laboratoare apare prima dată în Clinic Sanatos ."
+    },
     {
       "title": "Candidaturi pentru primăriile din județul Brașov: șapte nume anunțate de USR",
       "link": "https://clinic-sanatos.ro/sapte-candidati-usr-primarii-brasov/",
@@ -71,15 +77,15 @@
       "link": "https://clinic-sanatos.ro/infectii-urinare-repetate-legatura-dintre-leucocitele-crescute-si-sanatatea-aparatului-renal/",
       "date": "Thu, 21 May 2026 15:52:17 +0000",
       "summary": "În momentul în care analizele de sânge indică valori peste limitele normale pentru leucocite, organismul... Articolul Infecții urinare repetate: Legătura dintre leucocitele crescute și sănătatea aparatului renal apare prima dată în Clinic Sanatos ."
-    },
-    {
-      "title": "Chirurgia minim invazivă în cancerul de colon: ce opțiuni există",
-      "link": "https://clinic-sanatos.ro/chirurgia-minim-invaziva-in-cancerul-de-colon-ce-optiuni-exista/",
-      "date": "Sun, 10 May 2026 06:30:00 +0000",
-      "summary": "Te-ai întrebat vreodată cum a evoluat medicina modernă în lupta împotriva afecțiunilor oncologice? Diagnosticul de... Articolul Chirurgia minim invazivă în cancerul de colon: ce opțiuni există apare prima dată în Clinic Sanatos ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@clinic_sanatos/117834532122307322",
+      "date": "Wed, 23 Dec 2026 07:51:09 +0000",
+      "content": "Verifici identitatea moleculara, cantitatea si certificatul de analiza pentru a asigura trasabilitatea experimentelor. Cinci pasuri pentru o selectie corecta a reactivilor. .... https:// clinic-sanatos.ro/catalog-de-p eptide-criterii-laboratoare/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@clinic_sanatos/117829929234502238",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@clinic_sanatos/116613365101552852",
       "date": "Thu, 21 May 2026 15:52:19 +0000",
       "content": "În momentul în care analizele de sânge indică valori peste limitele normale pentru leucocite, organismul nostru transmite un mesaj clar: lupta împotriva infecției a devenit prioritară pentru întreg sistemul imunitar, nu se mai desfășoară doar la nivelul vezicii și sistemului urinar. Pacienții cu infecții urinare repetate vor avea nevoie în permanență de monitorizarea .... https:// clinic-sanatos.ro/infectii-uri nare-repetate-legatura-dintre-leucocitele-crescute-si-sanatatea-aparatului-renal/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@clinic_sanatos/116549658603454965",
-      "date": "Sun, 10 May 2026 09:50:55 +0000",
-      "content": "Te-ai întrebat vreodată cum a evoluat medicina modernă în lupta împotriva afecțiunilor oncologice? Diagnosticul de cancer colorectal nu mai reprezintă astăzi o sentință fără speranță, ci începutul unui plan terapeutic bine structurat. Tehnologia actuală permite intervenții precise, care pun pe primul loc confortul și siguranța pacientului. Interesul pentru metodele de tratament mai puțin traumatice a… .... https:// clinic-sanatos.ro/chirurgia-mi nim-invaziva-in-cancerul-de-colon-ce-optiuni-exista/"
     }
   ]
 }

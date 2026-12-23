@@ -4,8 +4,14 @@
   "site_feed": "https://bucovina-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@bucovina",
   "mastodon_rss": "https://social.5th.ro/@bucovina.rss",
-  "updated_at": "2026-12-23T05:57:04Z",
+  "updated_at": "2026-12-23T13:42:46Z",
   "site_posts": [
+    {
+      "title": "Mașini noi în Suceava: ce poți găsi la Darex Auto, de la test drive la service",
+      "link": "https://bucovina-news.ro/de-la-alegerea-masinii-si-optiunile-de-finantare-pana-la-revizii-si-piese",
+      "date": "Wed, 23 Dec 2026 09:06:58 GMT",
+      "summary": "Dacă ești în căutarea unei mașini noi în Suceava, poți începe cu o vizită la Darex Auto, în Șcheia. Aici poți vedea modelele disponibile, poți cere o ofertă"
+    },
     {
       "title": "Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu",
       "link": "https://bucovina-news.ro/cristian-mihail-cojocaru-primaria-halchiu",
@@ -70,12 +76,6 @@
       "title": "Cum gestionezi imagini featured în postarea Mastodon din WordPress",
       "link": "https://bucovina-news.ro/cum-gestionezi-imagini-featured-in-postarea-mastodon-din-wordpress",
       "date": "Wed, 17 Dec 2025 16:58:54 GMT",
-      "summary": ""
-    },
-    {
-      "title": "De ce nu există biletul zilei 100% sigur și cum să-ți setezi așteptările",
-      "link": "https://bucovina-news.ro/de-ce-nu-exista-biletul-zilei-100-sigur-si-cum-sa-ti-setezi-asteptarile",
-      "date": "Sat, 15 Nov 2025 10:03:28 GMT",
       "summary": ""
     }
   ],

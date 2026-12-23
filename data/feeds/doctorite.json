@@ -4,8 +4,20 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-23T05:57:28Z",
+  "updated_at": "2026-12-23T13:43:12Z",
   "site_posts": [
+    {
+      "title": "Crăciunul nu îți îmbolnăvește dinții. Îți amintește că ai uitat de ei tot anul.",
+      "link": "https://doctorite.ro/dureri-dentare-craciun-preventie",
+      "date": "Wed, 23 Dec 2026 09:39:41 GMT",
+      "summary": "Afla de ce masa de craciun poate declansa dureri dentare ascunse si cum o vizita la medic poate evita complicatiile. Informatii utile pentru sanatatea ta."
+    },
+    {
+      "title": "Cum adaptăm preparatele cu carne de pui pentru copii? Ce recomandă medicul pediatru în funcție de vârstă",
+      "link": "https://doctorite.ro/carne-de-pui-copii-varsta",
+      "date": "Tue, 22 Dec 2026 07:45:00 GMT",
+      "summary": "Afla cum adaptezi carnea de pui in meniul copilului, de la piureuri la preparate moi, in functie de varsta si de recomandariile specialistilor."
+    },
     {
       "title": "Cum gestionezi disconfortul gastric asociat administrării de antiinflamatoare? Șapte opțiuni de luat în considerare în 2027",
       "link": "https://doctorite.ro/cum-gestionezi-disconfortul-gastric-asociat-administrarii-de-antiinflamatoare-sapte-optiuni-de-luat-in-considerare-in-2027",
@@ -65,18 +77,6 @@
       "link": "https://doctorite.ro/peptidele-de-cercetare-documentatie",
       "date": "Fri, 11 Dec 2026 09:47:55 GMT",
       "summary": "Afla cum functioneaza peptidele de cercetare si de ce verificarea certificatului de analiza este esentiala pentru siguranta datelor din laborator."
-    },
-    {
-      "title": "După chimioterapie: ce urmează, cât durează durerile și cum se reface organismul",
-      "link": "https://doctorite.ro/dupa-chimioterapie-ce-urmeaza-refacerea-organismului",
-      "date": "Fri, 11 Dec 2026 07:20:00 GMT",
-      "summary": "Ce simți în zilele de după ședință, cât durează oboseala și durerile, ce arată analizele de control și care sunt semnele pentru care suni imediat medicul."
-    },
-    {
-      "title": "MedFlow devine Medio: start-up-ul românesc de medtech intră în grupul Medio și aduce clinicilor private un marketplace de soluții digitale cu activare dintr-un singur clic",
-      "link": "https://doctorite.ro/medflow-intra-in-grupul-medio",
-      "date": "Thu, 10 Dec 2026 18:15:16 GMT",
-      "summary": "MedFlow a fost preluat de grupul medio. Afla cum clinicile private acceseaza un marketplace digital cu activare rapida si testare gratuita de 90 de zile."
     }
   ],
   "mastodon_posts": [

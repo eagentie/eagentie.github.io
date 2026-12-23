@@ -4,8 +4,20 @@
   "site_feed": "https://ziar360.ro/feed/",
   "mastodon": "https://social.5th.ro/@ziar360",
   "mastodon_rss": "https://social.5th.ro/@ziar360.rss",
-  "updated_at": "2026-12-23T05:56:31Z",
+  "updated_at": "2026-12-23T13:42:12Z",
   "site_posts": [
+    {
+      "title": "Ce criterii contează cu adevărat când alegi un software de salarizare",
+      "link": "https://ziar360.ro/ce-criterii-conteaza-cu-adevarat-cand-alegi-un-software-de-salarizare",
+      "date": "Wed, 23 Dec 2026 09:04:28 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Flagrant delict: ce drepturi ai și cum decurge procedura de reținere în primele 24 de ore",
+      "link": "https://ziar360.ro/flagrant-delict-ce-drepturi-ai-si-cum-decurge-procedura-de-retinere-in-primele-24-de-ore",
+      "date": "Wed, 23 Dec 2026 09:04:03 GMT",
+      "summary": ""
+    },
     {
       "title": "Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu",
       "link": "https://ziar360.ro/cristian-mihail-cojocaru-primaria-halchiu",
@@ -64,18 +76,6 @@
       "title": "5 greșeli de ambalare care îți pot strica preparatele de cofetărie și catering până ajung la client",
       "link": "https://ziar360.ro/5-greseli-de-ambalare-care-iti-pot-strica-preparatele-de-cofetarie-si-catering-pana-ajung-la-client",
       "date": "Tue, 27 Oct 2026 06:43:53 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Ghidul parintelui modern: Cum alegi cea mai buna gradinita pentru copilul tau?",
-      "link": "https://ziar360.ro/ghidul-parintelui-modern-cum-alegi-cea-mai-buna-gradinita-pentru-copilul-tau",
-      "date": "Thu, 22 Oct 2026 16:47:37 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cum combați oboseala creativă a reclamelor prin mesaje construite pe problemele reale ale pieței?",
-      "link": "https://ziar360.ro/cum-combati-oboseala-creativa-a-reclamelor-prin-mesaje-construite-pe-problemele-reale-ale-pietei",
-      "date": "Mon, 19 Oct 2026 10:41:09 GMT",
       "summary": ""
     }
   ],
