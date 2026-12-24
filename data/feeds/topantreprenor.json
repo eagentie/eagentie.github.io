@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-24T06:15:18Z",
+  "updated_at": "2026-12-24T13:53:04Z",
   "site_posts": [
+    {
+      "title": "PrintOnDreams, atelier din județul Arad: produse personalizate la comandă, de la o singură bucată",
+      "link": "https://topantreprenor.ro/atelier-din-judetul-arad-produse",
+      "date": "Thu, 24 Dec 2026 10:15:28 GMT",
+      "summary": "Afla preturile si detaliile de livrare pentru un atelier din judetul Arad care face produse personalizate la comanda, chiar si de la o singura bucata."
+    },
     {
       "title": "Rezalto: plan gratuit fără limită de timp pentru saloane",
       "link": "https://topantreprenor.ro/rezalto-plan-gratuit-fara-limita",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/nuantele-de-maro-vedetele-iernii-in-garderoba-de-zi-cu-zi",
       "date": "Mon, 14 Dec 2026 07:55:13 GMT",
       "summary": ""
-    },
-    {
-      "title": "Service PC la domiciliu în Timișoara și creare site-uri web",
-      "link": "https://topantreprenor.ro/service-pc-la-domiciliu-in-timisoara-si-creare-site-uri-web",
-      "date": "Sun, 13 Dec 2026 07:57:01 GMT",
-      "summary": "Service PC la domiciliu în Timișoara pentru calculatoare și laptopuri, plus creare site-uri web, optimizare SEO și mentenanță pentru firme din România."
     }
   ],
   "mastodon_posts": [

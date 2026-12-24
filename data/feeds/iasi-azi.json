@@ -4,8 +4,14 @@
   "site_feed": "https://iasi-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@Iasi",
   "mastodon_rss": "https://social.5th.ro/@Iasi.rss",
-  "updated_at": "2026-12-24T06:14:19Z",
+  "updated_at": "2026-12-24T13:52:14Z",
   "site_posts": [
+    {
+      "title": "Elite Air ia în calcul un al doilea business lounge la Iași, în terminalul T3 al aeroportului",
+      "link": "https://iasi-azi.ro/elite-air-lounge-iasi-t3",
+      "date": "Thu, 24 Dec 2026 11:20:35 GMT",
+      "summary": "Elite Air evalueaza deschiderea unui al doilea business lounge la Aeroportul International Iasi, in terminalul T3, pentru zborurile din afara Schengen."
+    },
     {
       "title": "Hălchiu: consilierul local Cristian Mihail Cojocaru își anunță candidatura la primărie",
       "link": "https://iasi-azi.ro/halchiu-cristian-mihail-cojocaru-usr",
@@ -71,12 +77,6 @@
       "link": "https://iasi-azi.ro/cum-alegi-electrician-iasi-verificari-inainte-interventie",
       "date": "Mon, 17 Aug 2026 07:04:34 GMT",
       "summary": "Află ce verifici la un electrician în Iași: autorizare, tipul lucrării, costul, programul, documentele și condițiile intervenției."
-    },
-    {
-      "title": "Iași pentru vizitatori internaționali: limbă, plată și obiceiuri locale",
-      "link": "https://iasi-azi.ro/iasi-pentru-vizitatori-internationali-limba-plata-si-obiceiuri-locale",
-      "date": "Fri, 14 Aug 2026 12:21:00 GMT",
-      "summary": "Iași pentru turiști internaționali: plată, transport, resurse oficiale și obiceiuri locale."
     }
   ],
   "mastodon_posts": [
