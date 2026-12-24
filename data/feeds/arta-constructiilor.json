@@ -4,8 +4,14 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2026-12-24T13:53:21Z",
+  "updated_at": "2026-12-24T19:59:26Z",
   "site_posts": [
+    {
+      "title": "Comara Product SRL: servicii de construcții în București, Ilfov și Ialomița",
+      "link": "https://arta-constructiilor.ro/comara-product-srl-constructii/",
+      "date": "Thu, 24 Dec 2026 16:27:33 +0000",
+      "summary": "Excavări, garduri, pavaje, acoperișuri și materiale de construcții de la Comara Product SRL. Articolul Comara Product SRL: servicii de construcții în București, Ilfov și Ialomița apare prima dată în Arta Constructiilor ."
+    },
     {
       "title": "Ferestre VELUX în Gorj. Ce verifică montatorul ATTICALUX",
       "link": "https://arta-constructiilor.ro/ferestre-velux-in-gorj-alegerea-modelului-si-montajul/",
@@ -53,15 +59,15 @@
       "link": "https://arta-constructiilor.ro/marketing-imobiliar-vanzari-proiect-rezidential/",
       "date": "Mon, 14 Dec 2026 08:00:00 +0000",
       "summary": "Cum afli unde se oprește decizia cumpărătorilor într-un proiect rezidențial, de la cerere și vizionare până la contract, și ce schimbi înainte de un buget mai mare de publicitate. Articolul Vânzări sub plan într-un proiect rezidențial? Cum afli unde se blochează decizia cumpărătorilor apare prima dată în Arta Constructiilor ."
-    },
-    {
-      "title": "Cum alegi un telefon pentru creatorii de conținut: 7 pași practici pentru foto, video și editare",
-      "link": "https://arta-constructiilor.ro/cum-alegi-un-telefon-pentru-creatorii-de-continut-7-pasi-practici-pentru-foto-video-si-editare/",
-      "date": "Mon, 14 Dec 2026 07:38:36 +0000",
-      "summary": "Sursa foto: Shutterstock&#160; &#160; Creatorii de conținut lucrează astăzi aproape în întregime de pe telefon, de la filmarea unui reel și fotografiile de produs la editare, subtitrare și publicare. Telefonul a devenit cameră, studio de montaj și instrument de comunicare în același timp, iar alegerea modelului potrivit influențează direct calitatea conținutului și timpul petrecut pentru [&#8230;] Articolul Cum alegi un telefon pentru creatorii de conținut: 7 pași practici pentru foto, video și editare apare prima dată în Arta Constructiilor ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@ArtaConstructiilor/117842224991450478",
+      "date": "Thu, 24 Dec 2026 16:27:33 +0000",
+      "content": "Excavări, garduri, pavaje, acoperișuri și materiale de construcții de la Comara Product SRL. .... 🌐 https:// arta-constructiilor.ro/comara- product-srl-constructii/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@ArtaConstructiilor/117834829263707805",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@ArtaConstructiilor/117772716537039498",
       "date": "Sat, 12 Dec 2026 09:50:38 +0000",
       "content": "Un teren intravilan nu este automat construibil. UrbanProExpert oferă servicii de analiză urbanistică pentru cumpărarea, vânzarea, dezmembrarea și comasarea terenurilor, disponibile online la nivel național. .... 🌐 https:// arta-constructiilor.ro/urbanpr oexpert-analiza-urbanistica-terenuri/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@ArtaConstructiilor/117767303943167270",
-      "date": "Fri, 11 Dec 2026 10:54:09 +0000",
-      "content": "Cum obții un finisaj profesional? Pentru o șlefuire corectă a pietrei naturale cu discuri diamantate este esențial să: alegi granulația potrivită respecți viteza de lucru folosești apă lucrezi progresiv verifici constant suprafața Aplicând aceste tehnici, vei obține un rezultat durabil, estetic și de calitate profesională. .... 🌐 https:// arta-constructiilor.ro/pentru- montatori-ateliere-si-distribuitori-de-marmura-granit-travertin-cuart/"
     }
   ]
 }
