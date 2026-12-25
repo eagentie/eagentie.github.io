@@ -4,8 +4,32 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-12-25T13:40:35Z",
+  "updated_at": "2026-12-25T19:48:59Z",
   "site_posts": [
+    {
+      "title": "Cutremur Vrancea 25-12-2026 ora 21:14",
+      "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-2114",
+      "date": "Fri, 25 Dec 2026 19:14:27 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Vrancea 25-12-2026 ora 19:14",
+      "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-1914",
+      "date": "Fri, 25 Dec 2026 17:14:43 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Vrancea 25-12-2026 ora 19:03",
+      "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-1903",
+      "date": "Fri, 25 Dec 2026 17:03:57 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cutremur Vrancea 25-12-2026 ora 17:53",
+      "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-1753",
+      "date": "Fri, 25 Dec 2026 15:53:12 GMT",
+      "summary": ""
+    },
     {
       "title": "Cutremur Vrancea 25-12-2026 ora 14:12",
       "link": "https://cutremurul.ro/cutremur-vrancea-25-12-2026-ora-1412",
@@ -52,30 +76,6 @@
       "title": "Cutremur Buzău 15-12-2026 ora 15:13",
       "link": "https://cutremurul.ro/cutremur-buzau-15-12-2026-ora-1513",
       "date": "Tue, 15 Dec 2026 13:13:08 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cutremur Vrancea 15-12-2026 ora 12:59",
-      "link": "https://cutremurul.ro/cutremur-vrancea-15-12-2026-ora-1259",
-      "date": "Tue, 15 Dec 2026 10:59:32 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cutremur Vrancea 15-12-2026 ora 11:24",
-      "link": "https://cutremurul.ro/cutremur-vrancea-15-12-2026-ora-1124",
-      "date": "Tue, 15 Dec 2026 09:24:30 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cutremur Vrancea 14-12-2026 ora 03:10",
-      "link": "https://cutremurul.ro/cutremur-vrancea-14-12-2026-ora-0310",
-      "date": "Mon, 14 Dec 2026 01:10:31 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Cutremur Buzău 11-12-2026 ora 15:24",
-      "link": "https://cutremurul.ro/cutremur-buzau-11-12-2026-ora-1524",
-      "date": "Fri, 11 Dec 2026 13:24:12 GMT",
       "summary": ""
     }
   ],
