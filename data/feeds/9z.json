@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-24T19:59:39Z",
+  "updated_at": "2026-12-25T00:14:52Z",
   "site_posts": [
+    {
+      "title": "Ce se întâmplă cu mașina ta din momentul în care o lași la amanet?",
+      "link": "https://9z.ro/ce-se-intampla-cu-masina",
+      "date": "Thu, 24 Dec 2026 20:21:23 GMT",
+      "summary": "Afla ce se intampla cu masina ta la amanet: de la evaluare pana la ridicare, iti explicam pasii esentiali pentru a evita neintelegerile."
+    },
     {
       "title": "Poți obține rezidența în Bulgaria pentru toți membrii familiei?",
       "link": "https://9z.ro/rezidenta-in-bulgaria-familie",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/cat-costa-un-site-web-2026",
       "date": "Thu, 10 Dec 2026 09:04:00 GMT",
       "summary": "Cât costă un site web în 2026? Afli de ce variază prețurile, ce influențează bugetul și cum alegi corect între un site de prezentare și un magazin online."
-    },
-    {
-      "title": "Programări servicii auto online: cum funcționează Veix",
-      "link": "https://9z.ro/programari-servicii-auto-online-veix",
-      "date": "Wed, 09 Dec 2026 15:08:01 GMT",
-      "summary": "Programări servicii auto online la service, vulcanizare sau detailing: cu Veix vezi orele libere și prețurile și te programezi din telefon, gratuit."
     }
   ],
   "mastodon_posts": [
