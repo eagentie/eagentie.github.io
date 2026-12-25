@@ -4,8 +4,14 @@
   "site_feed": "https://solutii-constructii.ro/feed/",
   "mastodon": "https://social.5th.ro/@SolutiiConstructii",
   "mastodon_rss": "https://social.5th.ro/@SolutiiConstructii.rss",
-  "updated_at": "2026-12-25T05:56:41Z",
+  "updated_at": "2026-12-25T13:41:10Z",
   "site_posts": [
+    {
+      "title": "Închirieri utilaje construcții și servicii infrastructură",
+      "link": "https://solutii-constructii.ro/lfg-grup-inchirieri-utilaje-constructii/",
+      "date": "Fri, 25 Dec 2026 13:17:29 +0000",
+      "summary": "LFG GRUP SRL oferă servicii de închiriere utilaje de construcții și soluții pentru lucrări de infrastructură, terasamente, demolări și proiecte industriale. Articolul Închirieri utilaje construcții și servicii infrastructură apare prima dată în Solutii Constructii ."
+    },
     {
       "title": "Hărman, Bunești, Săcele, Cristian, Hălchiu, Voila și Ucea: candidații USR pentru primării",
       "link": "https://solutii-constructii.ro/candidati-usr-harman-bunesti-sacele-cristian/",
@@ -71,15 +77,15 @@
       "link": "https://solutii-constructii.ro/discuri-diamantate-beton-armat/",
       "date": "Fri, 23 Oct 2026 06:49:28 +0000",
       "summary": "Descopera cum sa alegi discul potrivit pentru beton armat, gresie porcelanata si piatra naturala. Evita ciobiturile si protejeaza echipamentul. Articolul Piatră, beton armat sau gresie: ce disc folosești pentru fiecare material? apare prima dată în Solutii Constructii ."
-    },
-    {
-      "title": "Care sunt cele mai rezistente balamale pentru ușile de intrare?",
-      "link": "https://solutii-constructii.ro/balamale-rezistente-usile-de-intrare/",
-      "date": "Mon, 19 Oct 2026 06:36:30 +0000",
-      "summary": "Descopera cum alegi balamalele potrivite in functie de greutatea si materialul usii. Informatii despre otel, rulmenti si sisteme de reglare pentru o functionare corecta. Articolul Care sunt cele mai rezistente balamale pentru ușile de intrare? apare prima dată în Solutii Constructii ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@SolutiiConstructii/117847139909765843",
+      "date": "Fri, 25 Dec 2026 13:17:29 +0000",
+      "content": "LFG GRUP SRL oferă servicii de închiriere utilaje de construcții și soluții pentru lucrări de infrastructură, terasamente, demolări și proiecte industriale. ... 🌐 Continuarea: https:// solutii-constructii.ro/lfg-gru p-inchirieri-utilaje-constructii/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@SolutiiConstructii/117829922132222241",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@SolutiiConstructii/117547383829135695",
       "date": "Mon, 02 Nov 2026 14:45:34 +0000",
       "content": "Alege Simplex, suntem un distribuitor de echipamente pentru încălzire și instalații sanitare, pornește de la o regulă simplă: centrala termică potrivită depinde de casa ta, nu de modă. Gazul, curentul electric și combustibilul solid pot încălzi la fel de bine o locuință, dar fiecare se potrivește altei situații. Mai jos sunt diferențele reale dintre ... 🌐 Continuarea: https:// solutii-constructii.ro/cum-ale gi-centrala-termica-potrivita-pentru-casa-ta-gaz-electrica-sau-pe-combustibil-solid/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@SolutiiConstructii/117488888609281657",
-      "date": "Fri, 23 Oct 2026 06:49:28 +0000",
-      "content": "Descopera cum sa alegi discul potrivit pentru beton armat, gresie porcelanata si piatra naturala. Evita ciobiturile si protejeaza echipamentul. ... 🌐 Continuarea: https:// solutii-constructii.ro/discuri -diamantate-beton-armat/"
     }
   ]
 }

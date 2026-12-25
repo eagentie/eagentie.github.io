@@ -4,7 +4,7 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-25T05:56:44Z",
+  "updated_at": "2026-12-25T13:41:12Z",
   "site_posts": [
     {
       "title": "VandAuto.Ro, site nou de anunțuri auto gratuite, din Arad",
@@ -17,6 +17,12 @@
       "link": "https://topantreprenor.ro/atelier-din-judetul-arad-produse",
       "date": "Thu, 24 Dec 2026 10:15:28 GMT",
       "summary": "Afla preturile si detaliile de livrare pentru un atelier din judetul Arad care face produse personalizate la comanda, chiar si de la o singura bucata."
+    },
+    {
+      "title": "Cei mai bogați români din perioada interbelică: Malaxa, Auschnitt și Mociorniță",
+      "link": "https://topantreprenor.ro/cei-mai-bogati-romani-din-perioada-interbelica",
+      "date": "Tue, 22 Dec 2026 12:30:00 GMT",
+      "summary": ""
     },
     {
       "title": "Rezalto: plan gratuit fără limită de timp pentru saloane",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/gazduire-web-pentru-magazin-online",
       "date": "Wed, 16 Dec 2026 19:14:39 GMT",
       "summary": "Află cum alegi un serviciu de găzduire web pentru magazinul tău online și care sunt diferențele dintre WordPress Hosting, WooCommerce și Managed VPS."
-    },
-    {
-      "title": "B-Cell implementează în 2027 patru proiecte fotovoltaice de 1,5 MW finanțate prin AFIR",
-      "link": "https://topantreprenor.ro/b-cell-proiecte-fotovoltaice-afir",
-      "date": "Tue, 15 Dec 2026 09:01:55 GMT",
-      "summary": "B-Cell începe în 2027 patru proiecte fotovoltaice finanțate prin AFIR, de 1,5 MWp cu stocare. Peste 700 de proiecte finalizate și 6 MWp instalați."
     }
   ],
   "mastodon_posts": [
