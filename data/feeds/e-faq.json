@@ -4,8 +4,14 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-26T05:48:46Z",
+  "updated_at": "2026-12-26T12:57:35Z",
   "site_posts": [
+    {
+      "title": "Doar Pentru Tine: cărți personalizate pentru copii",
+      "link": "https://e-faq.ro/carti-personalizate-doar-pentru-tine/",
+      "date": "Sat, 26 Dec 2026 07:50:07 +0000",
+      "summary": "Doar Pentru Tine propune o experiență de lectură în limba română, în care numele și fotografia copilului devin parte dintr-o poveste ilustrată. Articolul Doar Pentru Tine: cărți personalizate pentru copii apare prima dată în FAQ - Intrebari Frecvente ."
+    },
     {
       "title": "Cât te costă să lași mașina la amanet pentru 30 de zile?",
       "link": "https://e-faq.ro/amanet-auto-30-de-zile/",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/cat-costa-rca-2026/",
       "date": "Fri, 11 Dec 2026 12:21:00 +0000",
       "summary": "Un RCA pe 12 luni costă în jur de 2.021 de lei, arată ofertele reale primite pentru 474 de autoturisme în ultimele 90 de zile, publicate de platforma Asigra. Clasa bonus-malus face cea mai mare diferență: un șofer fără istoric primește o ofertă mediană de 4.023 de lei, față de 1.520 de lei pentru cei cu mulți ani fără daune. Pentru aceeași mașină, ofertele asiguratorilor diferă la jumătate dintre cereri cu peste 1.400 de lei. Articolul Cât costă RCA la final de 2026: preț median de 2.021 lei apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "Licență Windows 11 Pro: ghid de alegere în 2026",
-      "link": "https://e-faq.ro/licenta-windows-11-pro-ghid/",
-      "date": "Fri, 11 Dec 2026 05:57:50 +0000",
-      "summary": "OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice. Articolul Licență Windows 11 Pro: ghid de alegere în 2026 apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117851515118699499",
+      "date": "Sat, 26 Dec 2026 07:50:09 +0000",
+      "content": "🚀 &lt;p&gt;Doar Pentru Tine propune o experiență de lectură în limba română, în care numele și fotografia copilului devin parte dintr-o poveste ilustrată.&lt;/p&gt; 🔗 Complet aici: https:// e-faq.ro/carti-personalizate-d oar-pentru-tine/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117848809764429952",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117766139078024618",
       "date": "Fri, 11 Dec 2026 05:57:54 +0000",
       "content": "🚀 &lt;p&gt;OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/licenta-windows-11-pr o-ghid/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/117763341987335213",
-      "date": "Thu, 10 Dec 2026 18:06:34 +0000",
-      "content": "🚀 &lt;p&gt;O telecomandă defectă nu înseamnă că trebuie să înlocuiești televizorul sau sistemul audio. Descoperă avantajele telecomenzilor compatibile și înlocuitoare, soluții economice și practice pentru prelungirea duratei de utilizare a aparatelor electronice.&lt;/p&gt; 🔗 Complet aici: https:// e-faq.ro/telecomenzi-compatibi le-solutii-pentru-aparatele-electronice/"
     }
   ]
 }

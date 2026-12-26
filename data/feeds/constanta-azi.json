@@ -4,8 +4,14 @@
   "site_feed": "https://constanta-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@constanta",
   "mastodon_rss": "https://social.5th.ro/@constanta.rss",
-  "updated_at": "2026-12-26T05:48:21Z",
+  "updated_at": "2026-12-26T12:57:09Z",
   "site_posts": [
+    {
+      "title": "Loc de parcare rezidențial în Constanța: cum depui cererea online",
+      "link": "https://constanta-azi.ro/loc-de-parcare-rezidential-in-constanta-cum-depui-cererea",
+      "date": "Sat, 26 Dec 2026 07:51:00 GMT",
+      "summary": ""
+    },
     {
       "title": "Allen Coliban: „Mulți primari visează să ajungă în Parlament. Eu visez calea inversă”",
       "link": "https://constanta-azi.ro/allen-coliban-calea-inversa-primarie",
@@ -70,12 +76,6 @@
       "title": "Cazare Gura Portiței în Delta Dunării – escapadă pe cordonul de nisip",
       "link": "https://constanta-azi.ro/cazare-gura-portitei-in-delta-dunarii-escapada-pe-cordonul-de-nisip",
       "date": "Wed, 03 Sep 2025 23:19:36 GMT",
-      "summary": ""
-    },
-    {
-      "title": "WordPress rapid: caching corect și optimizarea imaginilor",
-      "link": "https://constanta-azi.ro/wordpress-rapid-caching-corect-si-optimizarea-imaginilor",
-      "date": "Wed, 03 Sep 2025 22:20:41 GMT",
       "summary": ""
     }
   ],

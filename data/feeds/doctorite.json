@@ -4,8 +4,14 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-26T05:49:07Z",
+  "updated_at": "2026-12-26T12:57:57Z",
   "site_posts": [
+    {
+      "title": "Tirzepatide și retatrutide: diferențe de structură, mecanism și statut medical",
+      "link": "https://doctorite.ro/tirzepatide-si-retatrutide",
+      "date": "Sat, 26 Dec 2026 08:03:00 GMT",
+      "summary": "Afla cum difera tirzepatide si retatrutide prin structura, mecanismul de actiune si statutul medical actual, conform datelor din noiembrie 2026."
+    },
     {
       "title": "Când ai 45+, corpul merită masaj la B.U. Blue Therapy",
       "link": "https://doctorite.ro/masaj-relaxare-dupa-45-ani",
@@ -71,12 +77,6 @@
       "link": "https://doctorite.ro/medic-oncolog-sau-oncoterapeut-diferente",
       "date": "Mon, 14 Dec 2026 07:35:00 GMT",
       "summary": "Cine este medicul oncolog, ce specialități tratează cancerul, ce înseamnă „oncoterapeut”, ce spune legea despre terapiile complementare, cum verifici."
-    },
-    {
-      "title": "Radioterapia: ce este, cum se face și ce urmează după tratament",
-      "link": "https://doctorite.ro/radioterapie-ce-este-ce-urmeaza-dupa-tratament",
-      "date": "Sat, 12 Dec 2026 08:05:00 GMT",
-      "summary": "Ce este radioterapia, cum se fac ședințele, ce efecte apar în timpul și după tratament, cum îngrijești pielea și ce controale urmează după ultima ședință."
     }
   ],
   "mastodon_posts": [
