@@ -4,7 +4,153 @@
   "site_feed": "https://cluj-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@cluj",
   "mastodon_rss": "https://social.5th.ro/@cluj.rss",
-  "updated_at": "2026-12-26T18:03:38Z",
-  "site_posts": [],
-  "mastodon_posts": []
+  "updated_at": "2026-12-26T21:46:17Z",
+  "site_posts": [
+    {
+      "title": "De ce contează unde se vopsește mașina după o reparație de caroserie",
+      "link": "https://cluj-azi.ro/vopsire-caroserie-reparatie",
+      "date": "Wed, 23 Dec 2026 12:19:08 GMT",
+      "summary": "Afla de ce mediul de lucru influenteaza rezistenta vopselei si uniformitatea culorii pe caroserie dupa o reparatie de caroserie."
+    },
+    {
+      "title": "Ucea: Lorinn Lazăr, locuitor al comunei de 16 ani, își asumă candidatura la primărie",
+      "link": "https://cluj-azi.ro/ucea-lorinn-lazar-usr",
+      "date": "Tue, 22 Dec 2026 08:58:00 GMT",
+      "summary": "Lorinn Lazar isi asuma candidatura din partea USR pentru Primaria Ucea, dupa ani de implicare civica si politica."
+    },
+    {
+      "title": "Cluj: ritualuri marine de sezon pentru saloane în 2027",
+      "link": "https://cluj-azi.ro/cluj-ritualuri-marine-saloane-2027",
+      "date": "Mon, 21 Dec 2026 13:18:08 GMT",
+      "summary": "Descoperă calendarul de ritualuri marine 2027 pentru saloanele din Cluj: confortul pielii iarna, îngrijire personalizată și organizarea consumului."
+    },
+    {
+      "title": "Când osul are nevoie de sprijin înainte de implant: ce presupune adiția osoasă și cum contribuie tehnologia laser la o vindecare mai blândă",
+      "link": "https://cluj-azi.ro/cand-osul-are-nevoie-de-sprijin-inainte-de-implant-ce-presupune-aditia-osoasa-si-cum-contribuie-tehnologia-laser-la-o-vindecare-mai-blanda",
+      "date": "Fri, 18 Dec 2026 09:29:32 GMT",
+      "summary": ""
+    },
+    {
+      "title": "De la aeroport la prima oprire în Cluj cu GCA Rent a Car",
+      "link": "https://cluj-azi.ro/aeroport-prima-oprire-cluj-gca-rent-a-car",
+      "date": "Wed, 16 Dec 2026 22:02:31 GMT",
+      "summary": "Pregătește preluarea mașinii la Cluj cu GCA Rent a Car: locul întâlnirii, bagajele, costul complet, actele și detaliile returului, stabilite înainte de zbor."
+    },
+    {
+      "title": "Taekwondisti de la ACS Delta MMA Cluj-Napoca ( Taekwon-do) castiga medalii la Cupa Europei 2026 , Porec -Croatia",
+      "link": "https://cluj-azi.ro/medalii-taekwon-do-cupa-europei",
+      "date": "Wed, 16 Dec 2026 07:17:42 GMT",
+      "summary": "Sportivii de taekwon do de la ACS Delta MMA Cluj-Napoca au cucerit 13 medalii la Cupa Europei 2026 din Porec, Croatia. Rus Jasmine a obtinut trei aur."
+    },
+    {
+      "title": "Ham motocoasă: 3 teste simple prin care verifici echilibrul utilajului înainte de pornire",
+      "link": "https://cluj-azi.ro/ham-motocoasa-3-teste-simple-prin-care-verifici-echilibrul-utilajului-inainte-de-pornire",
+      "date": "Wed, 16 Dec 2026 06:55:10 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Tinerii din Cluj care își doresc o carieră în fotografia comercială și-au construit portofolii cu produse de la nouă branduri românești",
+      "link": "https://cluj-azi.ro/tinerii-din-cluj-care-isi-doresc-cariera-in-fotografia-comerciala",
+      "date": "Wed, 09 Dec 2026 08:38:28 GMT",
+      "summary": "Asociația Kutumia a încheiat, în data de 24 noiembrie, seria de cursuri gratuite organizate în cadrul proiectului „Formare practică în fotografia comercială de"
+    },
+    {
+      "title": "ACS Delta MMA CLUJ-NAPOCA este Vicecampioana Balcanica 2026 la Taekwon-do !",
+      "link": "https://cluj-azi.ro/vicecampioana-balcanica-taekwon-do-cluj",
+      "date": "Tue, 24 Nov 2026 16:11:31 GMT",
+      "summary": "ACS Delta MMA Cluj-Napoca a fost vicecampioana balcanica la taekwon do in 2026. Sportivii au cucerit 22 de medalii la V Open Balkan Cup din Baia Mare."
+    },
+    {
+      "title": "O poveste de iarnă cu lumini și colinde: 4 Piețe de Crăciun în inima Europei",
+      "link": "https://cluj-azi.ro/o-poveste-de-iarna-cu-lumini-si-colinde-4-piete-de-craciun-in-inima-europei",
+      "date": "Tue, 27 Oct 2026 20:35:18 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Mocasini sau pantofi cu șiret: ce se potrivește stilului tău de toamnă",
+      "link": "https://cluj-azi.ro/mocasini-pantofi-cu-siret-toamna",
+      "date": "Fri, 25 Sep 2026 15:36:50 GMT",
+      "summary": "Compara mocasini si pantofi cu siret pentru a gasi varianta potrivita programului tau. Vezi cum ii asortezi cu denim, stofa sau tricotaje."
+    },
+    {
+      "title": "Ce verifici când cumperi un produs second-hand în Cluj-Napoca: ghid local CSV.RO",
+      "link": "https://cluj-azi.ro/ce-verifici-produs-second-hand-cluj-napoca",
+      "date": "Mon, 17 Aug 2026 07:01:05 GMT",
+      "summary": "Verifică zona, starea, modelul, testarea, prețul și predarea înainte să cumperi un produs second-hand în Cluj-Napoca."
+    }
+  ],
+  "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117672292600454064",
+      "date": "Tue, 24 Nov 2026 16:11:31 +0000",
+      "content": "Echipa de taekwon do a ACS Delta MMA Cluj-Napoca a obtinut locul II in clasamentul general la V Open Balkan Cup 2026, cu 22 de medalii castigate. https:// cluj-azi.ro/vicecampioana-balc anica-taekwon-do-cluj/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117621669442086380",
+      "date": "Sun, 15 Nov 2026 17:37:23 +0000",
+      "content": "Probă tehnică de integrare, nu un comunicat real. https:// cluj-azi.ro/proba-tehnica-de-i ntegrare/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117621139833426278",
+      "date": "Sun, 15 Nov 2026 15:22:42 +0000",
+      "content": "Verificam legatura cu integrarea externa si drumul unui material de test. Confirmam ca publicarea automata si aprobarea distribuitorilor functioneaza corect. https:// cluj-azi.ro/proba-tehnica-comu nicate-eu/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117514785181710647",
+      "date": "Tue, 27 Oct 2026 20:35:18 +0000",
+      "content": "Fiecare iarnă aduce cu sine o promisiune de magie, o invitație la căldură sufletească și momente de neuitat. Și ce poate fi mai încântător decât o călătorie prin orașe imperiale, transformate în veritabile tărâmuri de poveste de luminile feerice și aromele îmbietoare ale piețelor de Crăciun? Imaginați-vă străzile istorice din Budapesta, Praga, Karlovy Vary și… https:// cluj-azi.ro/o-poveste-de-iarna -cu-lumini-si-colinde-4-piete-de-craciun-in-inima-europei/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117332417621409841",
+      "date": "Fri, 25 Sep 2026 15:36:50 +0000",
+      "content": "Compara mocasini si pantofi cu siret pentru a gasi varianta potrivita programului tau. Vezi cum ii asortezi cu denim, stofa sau tricotaje. https:// cluj-azi.ro/mocasini-pantofi-c u-siret-toamna/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117112848040507887",
+      "date": "Mon, 17 Aug 2026 20:57:24 +0000",
+      "content": "📢 Despre Cluj-Azi.roCluj-Azi.ro este publicația ta locală pentru știri, evenimente și informații utile din județul Cluj.Publicăm rapid și corect, cu focus pe comunitate, business local și proiecte care contează.Oferim și soluții de promovare: advertoriale, comunicate și articole SEO optimizate. 📞 Informații de contact📍 Companie: SC ARC MEDIASOFT SRL📞 Telefon: +40 721 936 907📧 Email: redactie@cluj-azi.ro📍… https:// cluj-azi.ro/contact/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117112797632602019",
+      "date": "Mon, 17 Aug 2026 20:44:35 +0000",
+      "content": "Aici poți redeschide bara de consimțământ pentru Cluj AZI. Cookie-urile esențiale rămân active. Analiza și publicitatea pornesc doar dacă le accepți. Detalii: Politica de cookie-uri și Politica de confidențialitate. Deschide setările cookie Dacă bara nu apare, șterge cookie-urile pentru acest site și reîncarcă pagina, sau scrie redacției la redactie@cluj-azi.ro. https:// cluj-azi.ro/setari-cookie/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117112797614371311",
+      "date": "Mon, 17 Aug 2026 20:44:35 +0000",
+      "content": "Acești termeni reglementează folosirea publicației Cluj AZI, disponibilă la https:// cluj-azi.ro/ . Te rugăm să-i citești înainte de a folosi site-ul. Continuarea navigării înseamnă că i-ai citit. Operator Cluj AZI este editat de ARC Mediasoft SRL, sediul social Aleea Botorani, nr. 6, bl. V83, sc. 3, et. 5, ap. 79, Sector 5, 050815 București, România, CUI RO32431001,… https:// cluj-azi.ro/termeni-si-conditi i/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117112797594448463",
+      "date": "Mon, 17 Aug 2026 20:44:35 +0000",
+      "content": "Această politică descrie cookie-urile și stocarea locală folosite pe Cluj AZI. Completează Politica de confidențialitate. Ce sunt cookie-urile Cookie-urile sunt fișiere mici salvate pe dispozitivul tău. Folosim și stocare locală în browser pentru preferința de consimțământ. Cookie-urile esențiale țin site-ul în picioare. Cele de analiză și publicitate pornesc doar după acord. Tipuri Esențiale. Sesiune WordPress,… https:// cluj-azi.ro/politica-de-cookie -uri/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117112797569866715",
+      "date": "Mon, 17 Aug 2026 20:44:34 +0000",
+      "content": "Această politică explică ce date personale prelucrează Cluj AZI ( https:// cluj-azi.ro/ ), cine este operatorul, în ce scop și ce drepturi ai. Documentul respectă Regulamentul (UE) 2016/679 (GDPR) și Legea nr. 363/2018. Operatorul de date Operatorul este ARC Mediasoft SRL, sediul social Aleea Botorani, nr. 6, bl. V83, sc. 3, et. 5, ap. 79, Sector 5, 050815… https:// cluj-azi.ro/privacy-policy/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/117109559513180779",
+      "date": "Mon, 17 Aug 2026 07:01:05 +0000",
+      "content": "Un ghid practic pentru cumpărături locale în Cluj-Napoca: cum reduci drumurile inutile, ce întrebi înainte de întâlnire și ce verifici la predare. https:// cluj-azi.ro/ce-verifici-produs -second-hand-cluj-napoca/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@cluj/116616750780520176",
+      "date": "Fri, 22 May 2026 06:13:21 +0000",
+      "content": "https:// cluj-azi.ro/curele-poly-v-si-c urele-plate-cand-sunt-alegerea-corecta-si-ce-avantaje-ofera-in-transmisii-moderne/"
+    }
+  ]
 }

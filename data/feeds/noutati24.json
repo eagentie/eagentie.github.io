@@ -4,7 +4,153 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-26T18:03:40Z",
-  "site_posts": [],
-  "mastodon_posts": []
+  "updated_at": "2026-12-26T21:46:20Z",
+  "site_posts": [
+    {
+      "title": "Cum adaptăm preparatele cu carne de pui pentru copii? Ce recomandă medicul pediatru în funcție de vârstă",
+      "link": "https://noutati24.ro/carne-de-pui-copii-varsta",
+      "date": "Wed, 23 Dec 2026 16:11:29 GMT",
+      "summary": "Afla cum adaptezi carnea de pui pentru copii in functie de varsta, de la piureuri la preparate moi, cu sfaturi practice de la un medic pediatru."
+    },
+    {
+      "title": "Zgomote la suspensie: cum afli rapid piesa vinovată",
+      "link": "https://noutati24.ro/zgomote-la-suspensie-cauze-cosmo-motors-iasi",
+      "date": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "summary": "Zgomote la suspensie când treci peste gropi? Vezi 7 cauze frecvente, semnele de urgență și cum găsește simulatorul de drumuri piesa cu joc."
+    },
+    {
+      "title": "Recondiționare turbină prin curier la Turbine.ro: ghid",
+      "link": "https://noutati24.ro/reconditionare-turbina-prin-curier",
+      "date": "Tue, 22 Dec 2026 04:23:40 GMT",
+      "summary": "Recondiționare turbină prin curier în 5 pași: formular, ambalare, deviz și montaj. Vezi cum trimiți piesa în siguranță, din orice județ."
+    },
+    {
+      "title": "De la Parlament la primărie: deputatul Allen Coliban își anunță candidatura la Brașov",
+      "link": "https://noutati24.ro/deputatul-allen-coliban-candidatura-brasov",
+      "date": "Sun, 20 Dec 2026 06:42:00 GMT",
+      "summary": "Deputatul Allen Coliban vrea sa revina la Primaria Brasov in 2028 si explica de ce alege drumul invers fata de multi primari."
+    },
+    {
+      "title": "Ai rămas cu mașina în drum în București sau Ilfov? Ce faci în primele 10 minute",
+      "link": "https://noutati24.ro/tractare-auto-bucuresti-ilfov",
+      "date": "Sat, 19 Dec 2026 12:45:52 GMT",
+      "summary": "Afla cat costa tractarea in Bucuresti si Ilfov si cum primesti ajutor rapid. Tarifele pornesc de la 220 lei, iar interventia dureaza 20-30 de minute."
+    },
+    {
+      "title": "Calendarul IC Events 2027. Ce evenimente de business să-ți treci în agendă, de la retailArena la Future Banking Summit",
+      "link": "https://noutati24.ro/calendar-ic-events-2027",
+      "date": "Sat, 19 Dec 2026 08:41:01 GMT",
+      "summary": "Afla ce evenimente de business sunt programate in 2027 la ic events, de la retailArena la Future Banking Summit, si cum te poti pregati pentru ele."
+    },
+    {
+      "title": "Perchezițiile din 26 noiembrie. PSP spune că au fost vizate firme autorizate și că articolele pirotehnice au fost ridicate ca probe",
+      "link": "https://noutati24.ro/perchezitii-firme-pirotehnice-26-noiembrie",
+      "date": "Fri, 11 Dec 2026 12:04:30 GMT",
+      "summary": "Patronatul Sectorului Pirotehnic (PSP) precizează că perchezițiile din 26 noiembrie au vizat firme autorizate și că articolele pirotehnice au fost ridicate ca probe."
+    },
+    {
+      "title": "Cadourile de final de an pentru clienți: ce apreciază cu adevărat partenerii de afaceri",
+      "link": "https://noutati24.ro/cadourile-de-final-de-an-pentru-clienti-ce-apreciaza-cu-adevarat-partenerii-de-afaceri",
+      "date": "Fri, 11 Dec 2026 07:28:14 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Cel mai cremos colt din centrul Bucurestiului",
+      "link": "https://noutati24.ro/cheesecake-basque-cremos-bucuresti",
+      "date": "Tue, 08 Dec 2026 11:47:43 GMT",
+      "summary": "Descopera cheesecake-uri basque cremoase, coapte zilnic la pas de Ateneul Roman. Arome variate si texturi fondante te asteapta in centrul Bucurestiului."
+    },
+    {
+      "title": "Cumpărături inteligente pentru mașină: ce merită să ai la îndemână înainte să pleci la drum",
+      "link": "https://noutati24.ro/cumparaturi-inteligente-pentru-masina-ce-merita-sa-ai-la-indemana-inainte-sa-pleci-la-drum",
+      "date": "Fri, 27 Nov 2026 14:08:56 GMT",
+      "summary": ""
+    },
+    {
+      "title": "„Pecetea celor Fără de Frică”",
+      "link": "https://noutati24.ro/lansarea-pecetea-celor",
+      "date": "Tue, 24 Nov 2026 08:35:00 GMT",
+      "summary": "Află cum Arina Avram reinterpretează istoria lui Mihai Viteazul în noul volum, o carte care aduce eroii aproape de cititor prin povești secrete."
+    },
+    {
+      "title": "Anunț auto second-hand: verificări înainte de vizionare",
+      "link": "https://noutati24.ro/verificari-anunt-auto-second-hand",
+      "date": "Sat, 14 Nov 2026 13:59:18 GMT",
+      "summary": "Ce trebuie să conțină un anunț auto second-hand pentru a verifica oferta înainte de prima vizionare: fotografii, dotări, stare, dovezi și întrebări utile."
+    }
+  ],
+  "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117615149866352256",
+      "date": "Sat, 14 Nov 2026 13:59:22 +0000",
+      "content": "🆕Un anunț auto te poate ajuta să alegi ce mașini merită văzute. Află ce informații merită comparate înainte să programezi vizionarea. 🌐 https:// noutati24.ro/verificari-anunt- auto-second-hand/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117433300319330722",
+      "date": "Tue, 13 Oct 2026 11:12:38 +0000",
+      "content": "🆕 La 4 ani de la lansare, eEco.ro își mută eforturile de construcție a unui ecosistem de sustenabilitate de pe platforma online într-o clădire interbelică, în centrul Bucureștiului, printr-un parteneriat strategic cu Urban Hub. București, 13 octombrie 2026 - Începând din luna noiembrie 2026, întâlnirile periodice ale comunității de sustenabilitate eEco și unele activități ale celor… 🌐 https:// noutati24.ro/comunitatea-de-su stenabilitate-eeco-iese-din-online/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117398691738900307",
+      "date": "Wed, 07 Oct 2026 08:31:13 +0000",
+      "content": "🆕Un cetățean român, în vârstă de 30 de ani, urmărit internațional pentru săvârșirea infracțiunii de omor, a fost extrădat din Confederația Elvețiană și adus astăzi, 6 octombrie 2026, în România. Pe numele acestuia, Tribunalul Vâlcea a emis, la data de 23 septembrie 2026, un mandat de arestare preventivă, fiind ulterior dispusă urmărirea internațională. La 28… 🌐 https:// noutati24.ro/cetateanul-roman- urmarit-international-pentru-omor-extradat-din-confederatia-elvetiana-6-octombrie-2026/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117392991332013888",
+      "date": "Tue, 06 Oct 2026 08:21:32 +0000",
+      "content": "🆕Galerie foto COMUNICAT DE PRESĂ Întrevederea premierului Ilie Bolojan cu delegația Grupului OMV Prim-ministrul Ilie Bolojan a primit astăzi, la Palatul Victoria, delegația Grupului OMV, condusă de Emma Delaney, președinte al Directoratului, director general al OMV, membru interimar și președinte al Consiliului de Supraveghere al OMV Petrom. Premierul și noul CEO 🌐 https:// noutati24.ro/intrevederea-prem ierului-ilie-bolojan-cu-delegatia-omv-condusa-de-emma-delaney-chief-executive-officer-al-omv/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117375964562880206",
+      "date": "Sat, 03 Oct 2026 08:11:24 +0000",
+      "content": "🆕În data de 2 octombrie a.c., doamna Secretar de stat Teodora STOIAN a participat la reuniunea Consiliului Justiție și Afaceri Interne – sesiunea justiție, care s-a desfășurat la Luxemburg. Agenda a propus, în sesiunea dedicată punctelor legislative, o dezbatere politică cu privire la propunerea de Regulament privind Agenția 🌐 https:// noutati24.ro/participarea-doam nei-secretar-de-stat-teodora-stoian-la-consiliul-de-justitie-si-afaceri-interne-jai-sesiunea-justitie-luxemburg-2-octombrie-2026/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117370270891708505",
+      "date": "Fri, 02 Oct 2026 08:03:25 +0000",
+      "content": "🆕Guvernul României Guvernul este autoritatea publică a puterii executive, care funcționează în baza votului de încredere acordat de Parlament și care asigură realizarea politicii interne și externe a țării și exercită conducerea generală a administrației publice. Află mai multeArticol preluat de pe gov.ro 🌐 https:// noutati24.ro/sedinta-de-guvern -din-1-octombrie-2026/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117364601607205955",
+      "date": "Thu, 01 Oct 2026 08:01:39 +0000",
+      "content": "🆕Galerie foto [embedded content] [Check against delivery] Ilie Bolojan: Doamnelor și domnilor, suntem aici să găsim o soluție pentru încheierea crizei declanșate de PSD și AUR. Dar nu este totuna cum o închidem. O soluție politică este bună dacă rezolvă și problemele țării, nu doar instalarea unui guvern.Iar Guvernul Mureșan este o ieșire corectă din… 🌐 https:// noutati24.ro/alocutiunea-premi erului-ilie-bolojan-la-sedinta-comuna-a-camerei-deputatilor-si-senatului/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117347576854961065",
+      "date": "Mon, 28 Sep 2026 07:52:02 +0000",
+      "content": "🆕Dacă visezi la o nuntă pe plajă în străinătate în 2027, probabil te întrebi și tu: va fi recunoscută legal în România? Pe lângă asta, e normal să vrei să știi ce documente sunt necesare, cum decurge validarea și ce pași urmezi după ceremonie.O căsătorie pe plajă îți oferă un cadru cu totul special, dar… 🌐 https:// noutati24.ro/casatoria-facuta- pe-plaja-in-strainatate-recunoscuta-in-romaina/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117341833937231766",
+      "date": "Sun, 27 Sep 2026 07:31:32 +0000",
+      "content": "🆕Principalele mesaje: Viceprim-ministrul Cătălin Predoiu, ministrul interimar al Justiției și ministrul interimar al Afacerilor Interne, a participat în format online la cel de-al XV-lea Congres al Națiunilor Unite privind Prevenirea Criminalității și Justiția Penală, care se desfășoară la Abu Dhabi în perioada 26 septembrie–1 🌐 https:// noutati24.ro/catalin-predoiu-l a-congresul-onu-de-la-abu-dhabi-prevenirea-criminalitatii-reducerea-recidivei-si-accesul-la-justitie-prioritati-ale-romaniei/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117341833602497708",
+      "date": "Sun, 27 Sep 2026 07:31:27 +0000",
+      "content": "🆕 Scriptul în limba engleză: „Your excellencies, Distinguished colleagues, Ladies and gentlemen, It is an honor to participate in this high-level event and to reflect on a question that lies at the heart of modern criminal justice: how do we move from commitments to 🌐 https:// noutati24.ro/interventia-in-si stem-video-conferinta-a-viceprim-ministrului-catalin-predoiu-ministrul-interimar-al-justitiei-si-ministrul-interimar-al-afacerilor-interne-in-cadrul-evenimentului-la-nivel-inalt/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117336139692347228",
+      "date": "Sat, 26 Sep 2026 07:23:24 +0000",
+      "content": "🆕Ministerul Justiției urmărește dezvoltarea unei infrastructuri judiciare moderne, sigure și funcționale, capabile să răspundă atât nevoilor instanțelor, cât și așteptărilor legitime ale cetățenilor. Monitorizarea permanentă a lucrărilor, identificarea rapidă a soluțiilor administrative și financiare și susținerea 🌐 https:// noutati24.ro/ministerul-justit iei-continua-monitorizarea-investitiilor-in-infrastructura-instantelor-si-accelereaza-lucrarile-aflate-in-derulare-25-septembrie-2026/"
+    },
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@noutati24/117336139508086841",
+      "date": "Sat, 26 Sep 2026 07:23:22 +0000",
+      "content": "🆕În data de 24 septembrie a.c., Agenția Națională de Administrare a Bunurilor Indisponibilizate (ANABI) a organizat, la București, evenimentul public de diseminare a raportului de audit extern privind capacitatea de investigare a autorităților române în materia confiscării și 🌐 https:// noutati24.ro/participarea-secr etarului-de-stat-in-ministerul-justitiei-domnul-ioan-turc-la-evenimentul-de-diseminare-a-raportului-de-audit-privind-sistemul-national-de-recuperare-a-creantelor-provenite-din-infra/"
+    }
+  ]
 }
