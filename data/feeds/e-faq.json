@@ -4,8 +4,14 @@
   "site_feed": "https://e-faq.ro/feed/",
   "mastodon": "https://social.5th.ro/@efaq",
   "mastodon_rss": "https://social.5th.ro/@efaq.rss",
-  "updated_at": "2026-12-27T08:47:20Z",
+  "updated_at": "2026-12-27T16:08:01Z",
   "site_posts": [
+    {
+      "title": "Profesia ta si IA: Impactul asupra carierei tale",
+      "link": "https://e-faq.ro/profesia-ta-si-ia-impactul-asupra-carierei-ta/",
+      "date": "Sun, 27 Dec 2026 15:50:02 +0000",
+      "summary": "Proiectul „Profesia ta si inteligenta artificiala” aduce tineri din Ungaria si Romania impreuna pentru a explora impactul IA asupra pietei muncii si a dezvolta competente digitale esentiale. Articolul Profesia ta si IA: Impactul asupra carierei tale apare prima dată în FAQ - Intrebari Frecvente ."
+    },
     {
       "title": "Doar Pentru Tine: cărți personalizate pentru copii",
       "link": "https://e-faq.ro/carti-personalizate-doar-pentru-tine/",
@@ -53,15 +59,15 @@
       "link": "https://e-faq.ro/cat-timp-rezista-preparatele-gatite-in-frigider/",
       "date": "Mon, 14 Dec 2026 07:48:44 +0000",
       "summary": "Preparatele gătite acasă sunt adesea mai multe decât se pot mânca într-o singură zi, mai [&#8230;] Articolul Cât timp rezistă preparatele gătite în frigider? apare prima dată în FAQ - Intrebari Frecvente ."
-    },
-    {
-      "title": "Cât costă RCA la final de 2026: preț median de 2.021 lei",
-      "link": "https://e-faq.ro/cat-costa-rca-2026/",
-      "date": "Fri, 11 Dec 2026 12:21:00 +0000",
-      "summary": "Un RCA pe 12 luni costă în jur de 2.021 de lei, arată ofertele reale primite pentru 474 de autoturisme în ultimele 90 de zile, publicate de platforma Asigra. Clasa bonus-malus face cea mai mare diferență: un șofer fără istoric primește o ofertă mediană de 4.023 de lei, față de 1.520 de lei pentru cei cu mulți ani fără daune. Pentru aceeași mașină, ofertele asiguratorilor diferă la jumătate dintre cereri cu peste 1.400 de lei. Articolul Cât costă RCA la final de 2026: preț median de 2.021 lei apare prima dată în FAQ - Intrebari Frecvente ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@efaq/117859064535038796",
+      "date": "Sun, 27 Dec 2026 15:50:04 +0000",
+      "content": "🚀 &lt;p&gt;Proiectul „Profesia ta si inteligenta artificiala” aduce tineri din Ungaria si Romania impreuna pentru a explora impactul IA asupra pietei muncii si a dezvolta competente digitale esentiale.&lt;/p&gt; 🔗 Complet aici: https:// e-faq.ro/profesia-ta-si-ia-imp actul-asupra-carierei-ta/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@efaq/117851515118699499",
@@ -127,12 +133,6 @@
       "link": "https://social.5th.ro/@efaq/117767659635029822",
       "date": "Fri, 11 Dec 2026 12:24:36 +0000",
       "content": "🚀 &lt;p&gt;Un RCA pe 12 luni costă în jur de 2.021 de lei, arată ofertele reale primite pentru 474 de autoturisme în ultimele 90 de zile, publicate de platforma Asigra. Clasa bonus-malus face cea mai mare diferență: un șofer fără istoric primește o ofertă mediană de 4.023 de lei, față de 1.520 de lei pentru cei cu mulți ani fără daune. Pentru aceeași mașină, ofertele asiguratorilor diferă la jumătate dintre cereri cu peste 1.400 de lei.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/cat-costa-rca-2026/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@efaq/117766139078024618",
-      "date": "Fri, 11 Dec 2026 05:57:54 +0000",
-      "content": "🚀 &lt;p&gt;OEM sau Retail, Home sau Pro, cheie pe email sau stick USB: ghid practic pentru alegerea unei licențe Windows 11 Pro originale, cu semnele care te feresc de chei problematice.&lt;/p&gt; 🔗 Mai mult: https:// e-faq.ro/licenta-windows-11-pr o-ghid/"
     }
   ]
 }

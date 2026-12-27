@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-27T08:47:57Z",
+  "updated_at": "2026-12-27T16:08:40Z",
   "site_posts": [
+    {
+      "title": "Amendă sau permis reținut? Ce puteți face în primele 15 zile",
+      "link": "https://9z.ro/contestare-amenda-15-zile",
+      "date": "Sun, 27 Dec 2026 12:46:57 GMT",
+      "summary": "Contestare amendă rutieră: aveți 15 zile. Cum vă recuperați permisul, când alcoolul la volan înseamnă dosar penal și ce face avocatul pentru dumneavoastră."
+    },
     {
       "title": "Ce se întâmplă cu mașina ta din momentul în care o lași la amanet?",
       "link": "https://9z.ro/ce-se-intampla-cu-masina",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/apostila-traducere-legalizata-greseli",
       "date": "Thu, 10 Dec 2026 09:36:00 GMT",
       "summary": "Apostilă sau supralegalizare? Viza CNRED, ordinea corectă a pașilor și greșelile care duc la documente respinse în străinătate, explicate de Babylon Consult."
-    },
-    {
-      "title": "Cât costă un site web în 2026? Ghid de prețuri",
-      "link": "https://9z.ro/cat-costa-un-site-web-2026",
-      "date": "Thu, 10 Dec 2026 09:04:00 GMT",
-      "summary": "Cât costă un site web în 2026? Afli de ce variază prețurile, ce influențează bugetul și cum alegi corect între un site de prezentare și un magazin online."
     }
   ],
   "mastodon_posts": [
