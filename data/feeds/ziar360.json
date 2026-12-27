@@ -4,8 +4,14 @@
   "site_feed": "https://ziar360.ro/feed/",
   "mastodon": "https://social.5th.ro/@ziar360",
   "mastodon_rss": "https://social.5th.ro/@ziar360.rss",
-  "updated_at": "2026-12-27T01:28:57Z",
+  "updated_at": "2026-12-27T08:46:49Z",
   "site_posts": [
+    {
+      "title": "Vârsta de pensionare pe ani de naștere: tabelul din Legea 360/2023",
+      "link": "https://ziar360.ro/varsta-de-pensionare-pe-ani-de-nastere",
+      "date": "Sun, 27 Dec 2026 08:35:00 GMT",
+      "summary": "La ce vârstă ieși la pensie după anul nașterii: 65 de ani pentru bărbați, creștere treptată pentru femei până în 2035, stagii și reducerea pentru mame."
+    },
     {
       "title": "Ce criterii contează cu adevărat când alegi un software de salarizare",
       "link": "https://ziar360.ro/ce-criterii-conteaza-cu-adevarat-cand-alegi-un-software-de-salarizare",
@@ -71,12 +77,6 @@
       "link": "https://ziar360.ro/comunicate-eu-server-mcp-chatgpt-claude",
       "date": "Wed, 04 Nov 2026 07:00:00 GMT",
       "summary": "Asistentii AI pot cauta in peste 3.800 de publicatii si pot face un plan de advertoriale pe buget, prin serverul MCP Comunicate.eu."
-    },
-    {
-      "title": "Cum se completează Meta Ads și Google Ads în procesul de achiziție B2B?",
-      "link": "https://ziar360.ro/cum-se-completeaza-meta-ads-si-google-ads-in-procesul-de-achizitie-b2b",
-      "date": "Sun, 01 Nov 2026 22:31:00 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
