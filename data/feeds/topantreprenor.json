@@ -4,8 +4,20 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-27T16:08:11Z",
+  "updated_at": "2026-12-27T20:39:46Z",
   "site_posts": [
+    {
+      "title": "RoboMarketing a trecut 279 de facturi în formularele AFIR cu ajutorul AI, în mai puțin de o oră",
+      "link": "https://topantreprenor.ro/279-de-facturi-afir",
+      "date": "Sun, 27 Dec 2026 19:51:34 GMT",
+      "summary": "Cum au ajuns 279 de facturi în formularele unei cereri de plată AFIR: sub o oră de lucru efectiv, originale neatinse și fiecare total verificat."
+    },
+    {
+      "title": "YSB.Manager, asistent AI pentru firme, în șase variante",
+      "link": "https://topantreprenor.ro/ysb-manager-asistent",
+      "date": "Sun, 27 Dec 2026 18:49:26 GMT",
+      "summary": "Asistentul AI YSB.Manager are șase variante: pentru munca de birou a oricărei firme și pentru financiar, contabilitate, avocatură, arhitectură și proiectare."
+    },
     {
       "title": "XTF Group – Tehnologie românească pentru antreprenori",
       "link": "https://topantreprenor.ro/xtf-group-tehnologie-romaneasca-antreprenori",
@@ -65,18 +77,6 @@
       "link": "https://topantreprenor.ro/ore-pe-luna-depuneri-bancare",
       "date": "Sat, 19 Dec 2026 08:47:58 GMT",
       "summary": "Afla cat timp pierzi lunar la banca si cum o firma de paza poate reduce ore pe luna petrecute cu transportul valorilor din magazinul tau."
-    },
-    {
-      "title": "Case de marcat pentru PFA. Obligații fiscale și costuri de operare",
-      "link": "https://topantreprenor.ro/case-de-marcat-pfa",
-      "date": "Sat, 19 Dec 2026 08:40:42 GMT",
-      "summary": "Afla cum stabilesti daca PFA-ul tau are nevoie de case de marcat, ce activitati sunt exceptate si cum compari costurile de achizitie si service."
-    },
-    {
-      "title": "Cash & carry sau furnizor specializat? De unde te aprovizionezi pentru afacerea ta fast-food?",
-      "link": "https://topantreprenor.ro/aprovizionare-fast-food",
-      "date": "Sat, 19 Dec 2026 08:38:33 GMT",
-      "summary": "Afla de unde te aprovizionezi pentru afacerea ta de fast food. Compara avantajele magazinelor cash and carry cu cele ale furnizorilor specializati."
     }
   ],
   "mastodon_posts": [
