@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-27T20:39:46Z",
+  "updated_at": "2026-12-28T01:02:33Z",
   "site_posts": [
+    {
+      "title": "Cum alegi o agenție Google Ads: 4 criterii de verificat",
+      "link": "https://topantreprenor.ro/alegi-agentie-google-ads",
+      "date": "Mon, 28 Dec 2026 00:07:45 GMT",
+      "summary": "Află cum alegi o agenție Google Ads din România, cum separi bugetul de onorariu și ce verifici în GA4 ca să transformi clicurile în apeluri și comenzi."
+    },
     {
       "title": "RoboMarketing a trecut 279 de facturi în formularele AFIR cu ajutorul AI, în mai puțin de o oră",
       "link": "https://topantreprenor.ro/279-de-facturi-afir",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/legatura-e-transport-factura",
       "date": "Tue, 22 Dec 2026 08:53:41 GMT",
       "summary": "Aflati cum preluati datele din factura pentru e transport si evitati erorile de introducere manuala. Un ghid practic pentru un flux corect."
-    },
-    {
-      "title": "Ai un magazin? Câte ore pe lună îți ia să depui încasările la bancă?",
-      "link": "https://topantreprenor.ro/ore-pe-luna-depuneri-bancare",
-      "date": "Sat, 19 Dec 2026 08:47:58 GMT",
-      "summary": "Afla cat timp pierzi lunar la banca si cum o firma de paza poate reduce ore pe luna petrecute cu transportul valorilor din magazinul tau."
     }
   ],
   "mastodon_posts": [
