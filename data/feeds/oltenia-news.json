@@ -4,8 +4,14 @@
   "site_feed": "https://oltenia-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@oltenia",
   "mastodon_rss": "https://social.5th.ro/@oltenia.rss",
-  "updated_at": "2026-12-28T08:03:34Z",
+  "updated_at": "2026-12-28T18:59:36Z",
   "site_posts": [
+    {
+      "title": "Arivision: sisteme de securitate în Craiova și Oltenia",
+      "link": "https://oltenia-news.ro/arivision-sisteme-de-securitate-in-craiova-si-oltenia",
+      "date": "Mon, 28 Dec 2026 09:10:45 GMT",
+      "summary": "Arivision instalează sisteme de securitate în Craiova și Oltenia: camere video, alarme, control acces, videointerfonie, automatizări și mentenanță."
+    },
     {
       "title": "Voila: consiliera locală Simona Ciuban vrea să păstreze tradiționalul în zonă",
       "link": "https://oltenia-news.ro/voila-simona-ciuban-usr",
@@ -70,12 +76,6 @@
       "title": "Rotiri gratuite: tipuri de bonusuri la păcănele și cum le joci inteligent",
       "link": "https://oltenia-news.ro/rotiri-gratuite-tipuri-de-bonusuri-la-pacanele-si-cum-le-joci-inteligent",
       "date": "Sat, 15 Nov 2025 10:03:28 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Sit & Go vs MTT: ce format de turneu de poker e potrivit pentru tine",
-      "link": "https://oltenia-news.ro/sit-go-vs-mtt-ce-format-de-turneu-de-poker-e-potrivit-pentru-tine",
-      "date": "Fri, 14 Nov 2025 09:07:58 GMT",
       "summary": ""
     }
   ],

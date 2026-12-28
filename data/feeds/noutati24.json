@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-28T08:03:26Z",
+  "updated_at": "2026-12-28T18:59:13Z",
   "site_posts": [
+    {
+      "title": "ITP Craiova și Ghercești | INDOR AUTO DJ 044",
+      "link": "https://noutati24.ro/itp-craiova-ghercesti-indor-auto-dj044",
+      "date": "Mon, 28 Dec 2026 16:51:39 GMT",
+      "summary": "ITP Craiova și Ghercești la stația INDOR AUTO DJ 044. Inspecții tehnice periodice, experiență în domeniul auto și profesionalism."
+    },
     {
       "title": "Cum adaptăm preparatele cu carne de pui pentru copii? Ce recomandă medicul pediatru în funcție de vârstă",
       "link": "https://noutati24.ro/carne-de-pui-copii-varsta",
@@ -71,12 +77,6 @@
       "link": "https://noutati24.ro/lansarea-pecetea-celor",
       "date": "Tue, 24 Nov 2026 08:35:00 GMT",
       "summary": "Află cum Arina Avram reinterpretează istoria lui Mihai Viteazul în noul volum, o carte care aduce eroii aproape de cititor prin povești secrete."
-    },
-    {
-      "title": "Anunț auto second-hand: verificări înainte de vizionare",
-      "link": "https://noutati24.ro/verificari-anunt-auto-second-hand",
-      "date": "Sat, 14 Nov 2026 13:59:18 GMT",
-      "summary": "Ce trebuie să conțină un anunț auto second-hand pentru a verifica oferta înainte de prima vizionare: fotografii, dotări, stare, dovezi și întrebări utile."
     }
   ],
   "mastodon_posts": [

@@ -4,8 +4,14 @@
   "site_feed": "https://EraTehnologica.ro/feed/",
   "mastodon": "https://social.5th.ro/@eratehnologica",
   "mastodon_rss": "https://social.5th.ro/@eratehnologica.rss",
-  "updated_at": "2026-12-28T08:04:07Z",
+  "updated_at": "2026-12-28T19:00:13Z",
   "site_posts": [
+    {
+      "title": "Premieră în România: cyber_Folks aduce criptografia post-cuantică la îndemâna antreprenorilor",
+      "link": "https://eratehnologica.ro/premiera-in-romania-cyber_folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor/",
+      "date": "Mon, 28 Dec 2026 09:44:32 +0000",
+      "summary": "cyber_Folks, liderul pieței locale de web hosting după cifra de afaceri din 2025, este primul furnizor de găzduire web din&#8230; Articolul Premieră în România: cyber_Folks aduce criptografia post-cuantică la îndemâna antreprenorilor apare prima dată în Era Tehnologica ."
+    },
     {
       "title": "Hărman: consiliera locală Filofteia Matei, din nou în cursa pentru primărie",
       "link": "https://eratehnologica.ro/harman-filofteia-matei-usr/",
@@ -71,15 +77,15 @@
       "link": "https://eratehnologica.ro/cum-poate-ajuta-blocarea-de-la-distanta-daca-pierzi-telefonul/",
       "date": "Sat, 14 Feb 2026 09:42:00 +0000",
       "summary": "Cum poate ajuta blocarea de la distanță dacă pierzi telefonul Dacă îți pierzi telefonul, primele minute contează. Blocarea de la&#8230; Articolul Cum poate ajuta blocarea de la distanță dacă pierzi telefonul apare prima dată în Era Tehnologica ."
-    },
-    {
-      "title": "Cum îți personalizezi profilul Mastodon ca să pară profesionist",
-      "link": "https://eratehnologica.ro/cum-iti-personalizezi-profilul-mastodon-ca-sa-para-profesionist/",
-      "date": "Wed, 17 Dec 2025 16:58:54 +0000",
-      "summary": "V-ați săturat de algoritmii care decid ce văd cititorii dumneavoastră? Mastodon este soluția descentralizată care oferă control total asupra audienței.&#8230; Articolul Cum îți personalizezi profilul Mastodon ca să pară profesionist apare prima dată în Era Tehnologica ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@eratehnologica/117863289495862471",
+      "date": "Mon, 28 Dec 2026 09:44:32 +0000",
+      "content": "cyber_Folks, liderul pieței locale de web hosting după cifra de afaceri din 2025, este primul furnizor de găzduire web din România care lansează o gamă comercială de servicii de hosting cu criptografie post-cuantică (PQC). Compania face astfel accesibilă antreprenorilor români următoarea generație de securitate digitală, înainte ca tranziția către noile standarde .... https:// eratehnologica.ro/premiera-in- romania-cyber_folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@eratehnologica/117829906521473536",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@eratehnologica/116136281113439274",
       "date": "Thu, 26 Feb 2026 09:43:36 +0000",
       "content": "Cum poate ajuta blocarea de la distanță dacă pierzi telefonulDacă îți pierzi telefonul, primele minute contează. Blocarea de la distanță te ajută să reduci riscul ca altcineva să acceseze datele și conturile tale.Funcția este utilă și când nu știi sigur dacă telefonul este pierdut sau doar uitat.Ce este blocarea de la distanțăBlocarea de la distanță… .... https:// eratehnologica.ro/cum-poate-aj uta-blocarea-de-la-distanta-daca-pierzi-telefonul/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@eratehnologica/115798177053954627",
-      "date": "Sun, 28 Dec 2025 16:39:17 +0000",
-      "content": "/tmp/tmp5quj7dgg.html .... https:// eratehnologica.ro/sarcina-si-b olile-de-inima/"
     }
   ]
 }

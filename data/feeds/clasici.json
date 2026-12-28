@@ -4,8 +4,14 @@
   "site_feed": "https://clasici.ro/feed/",
   "mastodon": "https://social.5th.ro/@clasici",
   "mastodon_rss": "https://social.5th.ro/@clasici.rss",
-  "updated_at": "2026-12-28T08:03:36Z",
+  "updated_at": "2026-12-28T18:59:39Z",
   "site_posts": [
+    {
+      "title": "Portret de Călătorie – povești și ghiduri de călătorie",
+      "link": "https://clasici.ro/portret-de-calatorie-blog-de-turism",
+      "date": "Mon, 28 Dec 2026 11:35:46 GMT",
+      "summary": "Descoperă Portret de Călătorie, un blog personal cu destinații din România și Europa, experiențe autentice, povești și ghiduri practice de călătorie."
+    },
     {
       "title": "„Schimbarea nu vine într-o zi”: USR Brașov și-a marcat cei zece ani de la înființare",
       "link": "https://clasici.ro/usr-brasov-zece-ani-schimbarea",
@@ -70,12 +76,6 @@
       "title": "Laparoscopia: când este recomandată și ce avantaje oferă",
       "link": "https://clasici.ro/laparoscopia-cand-este-recomandata-si-ce-avantaje-ofera",
       "date": "Fri, 31 Jul 2026 08:32:01 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Ce deserturi tradiționale merită încercate în Roma",
-      "link": "https://clasici.ro/ce-deserturi-traditionale-merita-incercate-in-roma",
-      "date": "Fri, 12 Jun 2026 10:45:00 GMT",
       "summary": ""
     }
   ],

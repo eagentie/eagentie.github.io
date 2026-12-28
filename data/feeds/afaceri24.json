@@ -4,8 +4,14 @@
   "site_feed": "https://afaceri24.ro/feed/",
   "mastodon": "https://social.5th.ro/@afaceri24",
   "mastodon_rss": "https://social.5th.ro/@afaceri24.rss",
-  "updated_at": "2026-12-28T08:03:38Z",
+  "updated_at": "2026-12-28T18:59:41Z",
   "site_posts": [
+    {
+      "title": "Brainstorming: reguli și tehnici pentru o ședință cu idei bune",
+      "link": "https://afaceri24.ro/brainstorming-reguli-si-tehnici",
+      "date": "Mon, 28 Dec 2026 08:40:00 GMT",
+      "summary": "De ce eșuează ședințele de brainstorming, regulile de bază, patru tehnici potrivite unei firme mici și cum organizezi ședința de la întrebare la pașii concreți."
+    },
     {
       "title": "Analiza SWOT pentru o firmă mică: pași și exemplu",
       "link": "https://afaceri24.ro/analiza-swot-pentru-o-firma-mica",
@@ -71,12 +77,6 @@
       "link": "https://afaceri24.ro/otto-broker-selfpay-asigurari-app",
       "date": "Thu, 12 Nov 2026 11:18:25 GMT",
       "summary": "Otto Broker si SelfPay integreaza asigurari RCA si PAD in SelfPay Now. Poti compara si cumpara online, cu plata rapida prin Apple Pay sau Google Pay."
-    },
-    {
-      "title": "Huawei și Honor: Istoria unei moșteniri comune și de ce ecranele lor au nevoie de aceeași protecție premium",
-      "link": "https://afaceri24.ro/huawei-si-honor-istoria-unei-mosteniri-comune-si-de-ce-ecranele-lor-au-nevoie-de-aceeasi-protectie-premium",
-      "date": "Mon, 09 Nov 2026 12:14:22 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

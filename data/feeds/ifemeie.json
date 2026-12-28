@@ -4,8 +4,26 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-28T08:04:15Z",
+  "updated_at": "2026-12-28T19:00:22Z",
   "site_posts": [
+    {
+      "title": "Parfumuri de rufe pentru haine parfumate",
+      "link": "https://ifemeie.ro/criscent-parfumuri-de-rufe",
+      "date": "Mon, 28 Dec 2026 13:39:38 GMT",
+      "summary": "Descoperă parfumurile de rufe CriScent, cu formule vegane, fără parabeni și cinci arome elegante. Alege parfumul preferat!"
+    },
+    {
+      "title": "Perfume Bar Miraj: mărturii de nuntă care se poartă",
+      "link": "https://ifemeie.ro/perfume-bar-miraj",
+      "date": "Mon, 28 Dec 2026 11:34:28 GMT",
+      "summary": "Descoperă Perfume Bar Miraj, o experiență olfactivă pentru nunți și evenimente corporate, cu parfumuri alese de invitați și mărturii personalizate."
+    },
+    {
+      "title": "DJ pentru nuntă: 7 întrebări înainte de contract",
+      "link": "https://ifemeie.ro/dj-pentru-nunta-7-intrebari",
+      "date": "Mon, 28 Dec 2026 08:27:38 GMT",
+      "summary": "Ce să întrebi un DJ pentru nuntă înainte de contract: cine vine, ce echipament are, ce include prețul și cum pregătiți programul."
+    },
     {
       "title": "Florărie și decor tematic, în același loc, în Băneasa: buchete gata de ridicat sau pe comandă, evenimente făcute pe tema clientului",
       "link": "https://ifemeie.ro/florarie-si-decor-banesa",
@@ -59,24 +77,6 @@
       "link": "https://ifemeie.ro/asortare-lenjerie-de-pat-cu-dormitorul-culori-modele-texturi",
       "date": "Thu, 10 Dec 2026 10:16:27 GMT",
       "summary": "Află cum alegi lenjeria de pat în funcție de pereți, mobilier și lumină: culori, modele și texturi care se potrivesc, plus greșelile de evitat în dormitor."
-    },
-    {
-      "title": "Ghidul viitoarei mirese: ce să urmărești atunci când îți alegi rochia de mireasă",
-      "link": "https://ifemeie.ro/ghidul-viitoarei-mirese-ce-sa-urmaresti-atunci-cand-iti-alegi-rochia-de-mireasa",
-      "date": "Mon, 07 Dec 2026 11:52:42 GMT",
-      "summary": ""
-    },
-    {
-      "title": "„Pecetea celor Fara de Frica”",
-      "link": "https://ifemeie.ro/lansarea-pecetea-celor",
-      "date": "Tue, 24 Nov 2026 08:35:00 GMT",
-      "summary": "Afla cum Arina Avram reinterpreteaza istoria lui Mihai Viteazul in noul volum, o carte care aduce eroii aproape de cititor prin povesti secrete."
-    },
-    {
-      "title": "Oferte pentru curățenie și reparații: cum le compari",
-      "link": "https://ifemeie.ro/oferte-pentru-curatenie-reparatii",
-      "date": "Sat, 14 Nov 2026 13:59:20 GMT",
-      "summary": "Compară corect trei oferte pentru curățenie și reparații la domiciliu: activități incluse, materiale, deplasare, preț, termene și condiții."
     }
   ],
   "mastodon_posts": [

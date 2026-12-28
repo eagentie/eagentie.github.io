@@ -4,8 +4,20 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2026-12-28T08:04:10Z",
+  "updated_at": "2026-12-28T19:00:16Z",
   "site_posts": [
+    {
+      "title": "Unde găsești cele mai bune prețuri la agregate în Iași?",
+      "link": "https://arta-constructiilor.ro/preturi-agregate-in-iasi",
+      "date": "Mon, 28 Dec 2026 09:17:28 GMT",
+      "summary": "Atunci când începi un proiect de construcție sau renovare, alegerea materialelor potrivite și găsirea unor prețuri avantajoase sunt două aspecte esențiale. Fie"
+    },
+    {
+      "title": "Proiectare instalatii electrice cu ElectroSchema si normativ",
+      "link": "https://arta-constructiilor.ro/proiectare-instalatii-electrice-electroschema",
+      "date": "Mon, 28 Dec 2026 08:57:00 GMT",
+      "summary": "Proiectare instalații electrice cu ElectroSchema: planul casei, tabloul, lista de materiale și verificarea după normativul I7-2011."
+    },
     {
       "title": "Comara Product SRL: servicii de construcții în București, Ilfov și Ialomița",
       "link": "https://arta-constructiilor.ro/comara-product-srl-constructii",
@@ -65,18 +77,6 @@
       "link": "https://arta-constructiilor.ro/cum-alegi-un-telefon-pentru-creatorii-de-continut-7-pasi-practici-pentru-foto-video-si-editare",
       "date": "Mon, 14 Dec 2026 07:38:36 GMT",
       "summary": ""
-    },
-    {
-      "title": "Termopane Salamander - acces Programul Rabla Termopane 2027",
-      "link": "https://arta-constructiilor.ro/termopane-salamander-rabla-termopane-2027",
-      "date": "Sat, 12 Dec 2026 18:05:00 GMT",
-      "summary": "Termopane Salamander și Rabla pentru Termopane 2027: ce știm despre finanțare, înlocuirea ferestrelor vechi și alegerea profilelor PVC."
-    },
-    {
-      "title": "UrbanProExpert: analiză urbanistică înainte de cumpărare",
-      "link": "https://arta-constructiilor.ro/urbanproexpert-analiza-urbanistica-terenuri",
-      "date": "Sat, 12 Dec 2026 09:50:38 GMT",
-      "summary": "Analiză urbanistică pentru terenuri înainte de cumpărare, vânzare, dezmembrare sau comasare. Consultanță UrbanProExpert, disponibilă online la nivel național."
     }
   ],
   "mastodon_posts": [
