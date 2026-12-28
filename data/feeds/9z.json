@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-28T01:03:02Z",
+  "updated_at": "2026-12-28T08:04:22Z",
   "site_posts": [
+    {
+      "title": "Drona care îți păzește curtea: ce a construit un tânăr din Ilfov, începând de la 16 ani",
+      "link": "https://9z.ro/drona-paza-16-ani",
+      "date": "Mon, 28 Dec 2026 07:37:42 GMT",
+      "summary": "Flyby este o dronă de pază pentru case și firme, construită în România de un tânăr care a început la 16 ani. Vezi cum patrulează curtea."
+    },
     {
       "title": "Amendă sau permis reținut? Ce puteți face în primele 15 zile",
       "link": "https://9z.ro/contestare-amenda-15-zile",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/stender-metalic-auriu-pliabil-cu-extensie-2-niveluri",
       "date": "Thu, 10 Dec 2026 10:16:33 GMT",
       "summary": "Stenderul auriu cu două niveluri – o soluție elegantă și practică pentru expunerea hainelor în magazine Oferim soluții pentru amenajarea și echiparea spațiilor"
-    },
-    {
-      "title": "Apostilă și traducere legalizată: greșelile care costă",
-      "link": "https://9z.ro/apostila-traducere-legalizata-greseli",
-      "date": "Thu, 10 Dec 2026 09:36:00 GMT",
-      "summary": "Apostilă sau supralegalizare? Viza CNRED, ordinea corectă a pașilor și greșelile care duc la documente respinse în străinătate, explicate de Babylon Consult."
     }
   ],
   "mastodon_posts": [
