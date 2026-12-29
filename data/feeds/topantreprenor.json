@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-28T18:59:57Z",
+  "updated_at": "2026-12-29T02:23:34Z",
   "site_posts": [
+    {
+      "title": "Raluca Ioana Știrbu, Managing Partner și fondator White Nexus, despre guvernanța și integritatea organizațională",
+      "link": "https://topantreprenor.ro/white-nexus-guvernantza-integritate",
+      "date": "Mon, 28 Dec 2026 19:14:12 GMT",
+      "summary": "Afla cum White Nexus abordeaza guvernanta si integritatea. Vezi rolul controlului intern in protectia valorii companiei."
+    },
     {
       "title": "Lysso Group: curățenie premium pentru companii din București–Ilfov",
       "link": "https://topantreprenor.ro/lysso-group-curatenie-premium",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/vandauto-ro-anunturi-auto-gratuite-fara-comision",
       "date": "Thu, 24 Dec 2026 19:48:27 GMT",
       "summary": "VandAuto.ro este un site românesc de anunțuri auto. Persoanele fizice publică gratuit, fără limită de anunțuri și fără comision la vânzare."
-    },
-    {
-      "title": "PrintOnDreams, atelier din județul Arad: produse personalizate la comandă, de la o singură bucată",
-      "link": "https://topantreprenor.ro/atelier-din-judetul-arad-produse",
-      "date": "Thu, 24 Dec 2026 10:15:28 GMT",
-      "summary": "Afla preturile si detaliile de livrare pentru un atelier din judetul Arad care face produse personalizate la comanda, chiar si de la o singura bucata."
     }
   ],
   "mastodon_posts": [

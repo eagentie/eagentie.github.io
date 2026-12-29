@@ -4,8 +4,14 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-28T19:00:33Z",
+  "updated_at": "2026-12-29T02:24:04Z",
   "site_posts": [
+    {
+      "title": "Cabana KayLuna și un weekend în Apuseni cu prietenii",
+      "link": "https://top15.ro/weekend-in-apuseni",
+      "date": "Mon, 28 Dec 2026 23:23:31 GMT",
+      "summary": "Planifică un weekend în Apuseni cu prietenii, cu două nopți la Cabana KayLuna din Mătișești, o vizită la Ghețarul Scărișoara și o oprire în Fericet."
+    },
     {
       "title": "5 trasee spectaculoase prin România cu plecare din Otopeni",
       "link": "https://top15.ro/trasee-spectaculoase-prin-romania-din-otopeni",
@@ -71,12 +77,6 @@
       "link": "https://top15.ro/cazare-in-marginimea-sibiului",
       "date": "Mon, 14 Dec 2026 19:26:51 GMT",
       "summary": "Dragi oaspeti, Pensiunea, Destinata Exclusiv Adultilor, este situata in comuna Gura Raului, comuna care face parte din salba celor mai vechi, frumoase si"
-    },
-    {
-      "title": "Ținute masculine pentru o vacanță de iarnă la oraș",
-      "link": "https://top15.ro/tinute-masculine-pentru-o-vacanta-de-iarna-la-oras",
-      "date": "Mon, 14 Dec 2026 07:55:52 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [

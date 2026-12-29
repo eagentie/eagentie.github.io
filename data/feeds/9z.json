@@ -4,8 +4,20 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-28T19:00:30Z",
+  "updated_at": "2026-12-29T02:24:02Z",
   "site_posts": [
+    {
+      "title": "Cine gătește duminica? RITM, catering pe abonament în Cluj",
+      "link": "https://9z.ro/catering-pe-abonament-in-cluj-ritm",
+      "date": "Mon, 28 Dec 2026 20:07:33 GMT",
+      "summary": "Cauți catering pe abonament în Cluj? Descoperă cele 5 pachete RITM pentru sportivi și oameni ocupați, cu livrare zilnică, inclusiv în weekend."
+    },
+    {
+      "title": "AutoMeu – aplicatie gratuita pentru administrare masina",
+      "link": "https://9z.ro/automeu-aplicatie-administrare-masina",
+      "date": "Mon, 28 Dec 2026 19:14:01 GMT",
+      "summary": "AutoMeu Programari ITP online, verificare RCA si rovinieta, jurnal auto cu inteligenta artificiala, notificari de expirare si administrarea flotelor auto,"
+    },
     {
       "title": "Drona care îți păzește curtea: ce a construit un tânăr din Ilfov, începând de la 16 ani",
       "link": "https://9z.ro/drona-paza-16-ani",
@@ -65,18 +77,6 @@
       "link": "https://9z.ro/bestpower-solution-srl-si-scharfer",
       "date": "Fri, 11 Dec 2026 12:28:22 GMT",
       "summary": "Descopera sursele SCHARFER cu garantie de 7 ani si grad IP67. BESTPOWER SOLUTION ofera parteneriate pe termen lung pentru instalatorii din Romania."
-    },
-    {
-      "title": "Închirieri autoutilitare fără șofer în București: soluția flexibilă pentru transport de marfă și mutări",
-      "link": "https://9z.ro/inchirieri-autoutilitare-fara-sofer-bucuresti",
-      "date": "Fri, 11 Dec 2026 07:25:32 GMT",
-      "summary": "Ai nevoie de transport rapid ?Descoperă flota de autoutilitare de 3,5 tone de pe www.inchirieri-autoutilitare.ro, disponibile fără șofer, cu permis categoria B."
-    },
-    {
-      "title": "Stender din metal nuanta AURIU cu inaltime reglabila",
-      "link": "https://9z.ro/stender-metalic-auriu-pliabil-cu-extensie-2-niveluri",
-      "date": "Thu, 10 Dec 2026 10:16:33 GMT",
-      "summary": "Stenderul auriu cu două niveluri – o soluție elegantă și practică pentru expunerea hainelor în magazine Oferim soluții pentru amenajarea și echiparea spațiilor"
     }
   ],
   "mastodon_posts": [
