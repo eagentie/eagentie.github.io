@@ -4,8 +4,14 @@
   "site_feed": "https://brasov-azi.ro/feed/",
   "mastodon": "https://social.5th.ro/@brasov",
   "mastodon_rss": "https://social.5th.ro/@brasov.rss",
-  "updated_at": "2026-12-29T02:23:03Z",
+  "updated_at": "2026-12-29T10:53:42Z",
   "site_posts": [
+    {
+      "title": "Un curier din Brașov și-a făcut propria platformă de livrare",
+      "link": "https://brasov-azi.ro/lexina-delivery-o-firma-brasoveana-de-curierat-a-lansat-livrare",
+      "date": "Tue, 29 Dec 2026 09:47:52 GMT",
+      "summary": "Alexandru Sandu a livrat mâncare ani la rând pe platformele mari. Din 2020 lucrează cu flote de curieri, iar în 2023 a înființat Lexina Delivery S.R.L., firma"
+    },
     {
       "title": "Containere Brasov: soluții rapide pentru firme și teren",
       "link": "https://brasov-azi.ro/containere-brasov-solutii-rapide-pentru-firme-si-teren",
@@ -71,12 +77,6 @@
       "link": "https://brasov-azi.ro/echipamente-sportive-second-ce-verifici",
       "date": "Thu, 19 Nov 2026 21:31:49 GMT",
       "summary": "Echipamente sportive second-hand: cum verifici mărimea, uzura, compatibilitatea, accesoriile și riscurile înainte de cumpărare."
-    },
-    {
-      "title": "Andrei, Andreea, Andra: cum sărbătorești onomastica atunci când toată lumea pleacă în minivacanță",
-      "link": "https://brasov-azi.ro/onomastica-andrei-minivacanta",
-      "date": "Wed, 28 Oct 2026 17:26:08 GMT",
-      "summary": "Afla cum sa organizezi onomastica pentru Andrei atunci cand minivacanta complica planurile. Sfaturi practice pentru cadouri si urari."
     }
   ],
   "mastodon_posts": [

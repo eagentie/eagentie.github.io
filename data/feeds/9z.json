@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-29T02:24:02Z",
+  "updated_at": "2026-12-29T10:54:47Z",
   "site_posts": [
+    {
+      "title": "Webdesign Argeș: site-uri și SEO pentru firme locale",
+      "link": "https://9z.ro/webdesign-arges",
+      "date": "Tue, 29 Dec 2026 09:25:57 GMT",
+      "summary": "Webdesign Argeș creează site-uri, magazine online și identități vizuale și oferă servicii de SEO pentru firme din Pitești, Argeș și din toată România."
+    },
     {
       "title": "Cine gătește duminica? RITM, catering pe abonament în Cluj",
       "link": "https://9z.ro/catering-pe-abonament-in-cluj-ritm",
@@ -71,12 +77,6 @@
       "link": "https://9z.ro/inchirieri-dube-bucuresti-fara-sofer",
       "date": "Sat, 12 Dec 2026 09:50:43 GMT",
       "summary": "Cauți servicii de închirieri dube București fără șofer? Alege o dubă de 3,5 tone pe www.inchirieri-dube.ro, disponibilă cu permis categoria B și km nelimitați."
-    },
-    {
-      "title": "scharfer-romania.ro - Soluții profesionale de alimentare, fiabilitate și parteneriate pe termen lung",
-      "link": "https://9z.ro/bestpower-solution-srl-si-scharfer",
-      "date": "Fri, 11 Dec 2026 12:28:22 GMT",
-      "summary": "Descopera sursele SCHARFER cu garantie de 7 ani si grad IP67. BESTPOWER SOLUTION ofera parteneriate pe termen lung pentru instalatorii din Romania."
     }
   ],
   "mastodon_posts": [
