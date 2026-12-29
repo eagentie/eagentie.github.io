@@ -4,8 +4,14 @@
   "site_feed": "https://doctorite.ro/feed/",
   "mastodon": "https://social.5th.ro/@DoctoriteBlog",
   "mastodon_rss": "https://social.5th.ro/@DoctoriteBlog.rss",
-  "updated_at": "2026-12-29T10:54:27Z",
+  "updated_at": "2026-12-29T18:49:21Z",
   "site_posts": [
+    {
+      "title": "De ce o cutie „ieftină” de Magneziu sau Omega-3 te poate costa dublu: 5 capcane de pe etichetele suplimentelor",
+      "link": "https://doctorite.ro/capcane-etichete-omega-3",
+      "date": "Tue, 29 Dec 2026 11:52:34 GMT",
+      "summary": "Audit pe 747 de suplimente din România: diferențe de 21× la costul pe gram activ de Omega-3 sau Magneziu și 5 capcane de etichetă de evitat înainte să cumperi."
+    },
     {
       "title": "Tirzepatide și retatrutide: diferențe de structură, mecanism și statut medical",
       "link": "https://doctorite.ro/tirzepatide-si-retatrutide",
@@ -71,12 +77,6 @@
       "link": "https://doctorite.ro/sanatatea-digestiva-incepe-cu-obiceiurile-zilnice-ce-rol-au-alimentatia-si-rutina",
       "date": "Tue, 15 Dec 2026 17:38:32 GMT",
       "summary": ""
-    },
-    {
-      "title": "Oncolog sau „oncoterapeut”: cine poate trata cancerul în România",
-      "link": "https://doctorite.ro/medic-oncolog-sau-oncoterapeut-diferente",
-      "date": "Mon, 14 Dec 2026 07:35:00 GMT",
-      "summary": "Cine este medicul oncolog, ce specialități tratează cancerul, ce înseamnă „oncoterapeut”, ce spune legea despre terapiile complementare, cum verifici."
     }
   ],
   "mastodon_posts": [

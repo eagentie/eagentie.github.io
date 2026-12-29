@@ -4,8 +4,20 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2026-12-29T10:54:35Z",
+  "updated_at": "2026-12-29T18:49:28Z",
   "site_posts": [
+    {
+      "title": "Renovări apartamente în București: ghidul UrbanRenova",
+      "link": "https://arta-constructiilor.ro/renovari-apartamente-in-bucuresti-urbanrenova",
+      "date": "Tue, 29 Dec 2026 12:35:52 GMT",
+      "summary": "Renovări apartamente în București și Ilfov: renovare baie, renovare bucătărie, montaj gresie și faianță, zugrăveli, parchet și instalații. UrbanRenova."
+    },
+    {
+      "title": "Certificat de sarcini: ce este, când ai nevoie de el și cum verifici o casă care nu are carte funciară",
+      "link": "https://arta-constructiilor.ro/verifici-casa-fara-carte-funciara",
+      "date": "Tue, 29 Dec 2026 12:23:39 GMT",
+      "summary": "Afla cum verifici o casa fara carte funciara prin certificatul de sarcini. Pasii pentru a obtine documentul si a evita surprizele la notar."
+    },
     {
       "title": "Unde găsești cele mai bune prețuri la agregate în Iași?",
       "link": "https://arta-constructiilor.ro/preturi-agregate-in-iasi",
@@ -65,18 +77,6 @@
       "link": "https://arta-constructiilor.ro/3-semne-fatada-are-nevoie-de-reparatii",
       "date": "Mon, 14 Dec 2026 13:22:00 GMT",
       "summary": "Tencuială umflată, fisuri sau infiltrații? Află ce semne merită verificate și cum pregătești o cerere de ofertă pentru reparații de fațade."
-    },
-    {
-      "title": "Vânzări sub plan într-un proiect rezidențial? Cum afli unde se blochează decizia cumpărătorilor",
-      "link": "https://arta-constructiilor.ro/marketing-imobiliar-vanzari-proiect-rezidential",
-      "date": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "summary": "Cum afli unde se oprește decizia cumpărătorilor, între anunț, vizionare și contract, și ce schimbi în strategia de marketing imobiliar a unui proiect."
-    },
-    {
-      "title": "Cum alegi un telefon pentru creatorii de conținut: 7 pași practici pentru foto, video și editare",
-      "link": "https://arta-constructiilor.ro/cum-alegi-un-telefon-pentru-creatorii-de-continut-7-pasi-practici-pentru-foto-video-si-editare",
-      "date": "Mon, 14 Dec 2026 07:38:36 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
