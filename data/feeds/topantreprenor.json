@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-30T16:03:54Z",
+  "updated_at": "2026-12-30T22:03:47Z",
   "site_posts": [
+    {
+      "title": "Telinfinity accelerează transformarea tehnologică a marilor companii din România",
+      "link": "https://topantreprenor.ro/telinfinity-accelereaza-transformarea-tech-romania",
+      "date": "Wed, 30 Dec 2026 16:55:06 GMT",
+      "summary": "Peste 2.500 de locații echipate și Locul I CCIR 2026. Descoperă cum personalizează Telinfinity tehnologia pentru eficiența companiilor din România."
+    },
     {
       "title": "Steaguri pentru evenimente: cinci lucruri de stabilit din timp",
       "link": "https://topantreprenor.ro/steaguri-pentru-evenimente-cinci-lucruri",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/dulapuri-pentru-dormitor-cum-alegi-dimensiunea-usile-si-compartimentarea",
       "date": "Mon, 28 Dec 2026 08:08:05 GMT",
       "summary": ""
-    },
-    {
-      "title": "Cum alegi o agenție Google Ads: 4 criterii de verificat",
-      "link": "https://topantreprenor.ro/alegi-agentie-google-ads",
-      "date": "Mon, 28 Dec 2026 00:07:45 GMT",
-      "summary": "Află cum alegi o agenție Google Ads din România, cum separi bugetul de onorariu și ce verifici în GA4 ca să transformi clicurile în apeluri și comenzi."
     }
   ],
   "mastodon_posts": [
