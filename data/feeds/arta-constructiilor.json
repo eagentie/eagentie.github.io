@@ -4,8 +4,14 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2026-12-30T00:36:21Z",
+  "updated_at": "2026-12-30T07:54:14Z",
   "site_posts": [
+    {
+      "title": "Planul dormitorului: cât spațiu lași la pat, dulap și prize",
+      "link": "https://arta-constructiilor.ro/planul-dormitorului-dimensiuni-pat-dulap-prize",
+      "date": "Wed, 30 Dec 2026 06:19:41 GMT",
+      "summary": "Ce lățime trebuie să aibă dormitorul pentru un pat de 160 sau 180 cm, cât spațiu lași la dulap și unde pui prizele. Tabel cu cote și listă de verificare."
+    },
     {
       "title": "Renovări apartamente în București: ghidul UrbanRenova",
       "link": "https://arta-constructiilor.ro/renovari-apartamente-in-bucuresti-urbanrenova",
@@ -71,12 +77,6 @@
       "link": "https://arta-constructiilor.ro/optimum-hvac-consultanta-echipamente",
       "date": "Wed, 16 Dec 2026 16:45:00 GMT",
       "summary": "Optimum HVAC ofera consultanta si echipamente HVAC/R. Afla cum alegi aerul conditionat sau sculele de service pentru acasa sau firma."
-    },
-    {
-      "title": "Reparații de fațade: 3 semne că e nevoie de intervenție",
-      "link": "https://arta-constructiilor.ro/3-semne-fatada-are-nevoie-de-reparatii",
-      "date": "Mon, 14 Dec 2026 13:22:00 GMT",
-      "summary": "Tencuială umflată, fisuri sau infiltrații? Află ce semne merită verificate și cum pregătești o cerere de ofertă pentru reparații de fațade."
     }
   ],
   "mastodon_posts": [

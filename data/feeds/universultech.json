@@ -4,8 +4,14 @@
   "site_feed": "https://UniversulTech.ro/feed/",
   "mastodon": "https://social.5th.ro/@UniversulTech",
   "mastodon_rss": "https://social.5th.ro/@UniversulTech.rss",
-  "updated_at": "2026-12-30T00:36:30Z",
+  "updated_at": "2026-12-30T07:54:21Z",
   "site_posts": [
+    {
+      "title": "ALO IT-NETWORK – Solutii profesionale Ubiquiti UniFi",
+      "link": "https://universultech.ro/alo-it-network-solutii-ubiquiti-unifi",
+      "date": "Wed, 30 Dec 2026 05:49:06 GMT",
+      "summary": "ALO IT-NETWORK, UniFi Certified Partner, ofera solutii Ubiquiti UniFi pentru networking, securitate, supraveghere video si control acces."
+    },
     {
       "title": "Premieră în România: cyber_Folks aduce criptografia post-cuantică la îndemâna antreprenorilor",
       "link": "https://universultech.ro/premiera-in-romania-cyber-folks-aduce-criptografia-post-cuantica-la-indemana-antreprenorilor",
@@ -70,12 +76,6 @@
       "title": "Evoluția jocurilor în browser: Cum tehnologia modernă a transformat divertismentul rapid",
       "link": "https://universultech.ro/evolutia-jocurilor-in-browser-cum-tehnologia-moderna-a-transformat-divertismentul-rapid",
       "date": "Fri, 28 Aug 2026 06:03:34 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Diseminarea rezultatelor de cercetare-dezvoltare: asistent conversațional bazat pe inteligență artificială, dezvoltat prin PNRR „PNRR: Fonduri pentru România modernă și reformată!\"",
-      "link": "https://universultech.ro/diseminarea-rezultatelor-de-cercetare-dezvoltare-asistent-conversational-bazat-pe-inteligenta-artificiala-dezvoltat-prin-pnrr-pnrr-fonduri-pentru-romania-moderna-si-reformata",
-      "date": "Thu, 27 Aug 2026 12:03:41 GMT",
       "summary": ""
     }
   ],
