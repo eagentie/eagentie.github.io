@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-29T18:49:10Z",
+  "updated_at": "2026-12-30T00:36:01Z",
   "site_posts": [
+    {
+      "title": "Două mașini din același an, cu același motor. De ce primești sume diferite la amanet?",
+      "link": "https://topantreprenor.ro/doua-masini-amanet-evaluare",
+      "date": "Tue, 29 Dec 2026 20:21:23 GMT",
+      "summary": "Afla de ce doua masini identice pot avea valori diferite la amanet. Verifica facturile si starea tehnica pentru o evaluare corecta a vehiculului."
+    },
     {
       "title": "Economie circulară pe roți: SecondCycle caută investitor",
       "link": "https://topantreprenor.ro/secondcycle-biciclete-second-hand-angel-investor",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/xtf-group-tehnologie-romaneasca-antreprenori",
       "date": "Sun, 27 Dec 2026 15:56:25 GMT",
       "summary": "XTF Group dezvoltă soluții digitale pentru antreprenorii din România prin VOKO.ro, XLEEN.ro, WAYGO.ro și DropSmart.ro. Tehnologie și inovație."
-    },
-    {
-      "title": "Raportul de inspecție nu e pentru sertar. Ce faci cu el, explicat de ImoCheck",
-      "link": "https://topantreprenor.ro/folosirea-raportului-inspectie",
-      "date": "Sun, 27 Dec 2026 11:53:54 GMT",
-      "summary": "Ce faci cu raportul de inspecție după ce îl primești: negociezi prețul, ceri remedieri dezvoltatorului, îți planifici reparațiile și îl arăți notarului."
     }
   ],
   "mastodon_posts": [
