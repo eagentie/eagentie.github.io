@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-30T07:54:18Z",
+  "updated_at": "2026-12-30T16:04:20Z",
   "site_posts": [
+    {
+      "title": "Cum organizezi o petrecere fără tabele și sute de telefoane",
+      "link": "https://ifemeie.ro/organizezi-petrecere-fara-tabele",
+      "date": "Wed, 30 Dec 2026 08:21:32 GMT",
+      "summary": "Cinci sfaturi simple pentru nuntă, botez sau petrecerea firmei: buget, invitați, mese, furnizori și program, plus unelte gratuite de planificare."
+    },
     {
       "title": "Parfumuri de rufe pentru haine parfumate",
       "link": "https://ifemeie.ro/criscent-parfumuri-de-rufe",
@@ -71,12 +77,6 @@
       "link": "https://ifemeie.ro/parfumul-de-seara-cum-il-alegi-si-cum-il-aplici",
       "date": "Fri, 11 Dec 2026 08:06:54 GMT",
       "summary": ""
-    },
-    {
-      "title": "Cum asortezi lenjeria de pat cu restul dormitorului: culori, modele și texturi",
-      "link": "https://ifemeie.ro/asortare-lenjerie-de-pat-cu-dormitorul-culori-modele-texturi",
-      "date": "Thu, 10 Dec 2026 10:16:27 GMT",
-      "summary": "Află cum alegi lenjeria de pat în funcție de pereți, mobilier și lumină: culori, modele și texturi care se potrivesc, plus greșelile de evitat în dormitor."
     }
   ],
   "mastodon_posts": [

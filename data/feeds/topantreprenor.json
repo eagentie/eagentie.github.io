@@ -4,8 +4,20 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-30T07:53:58Z",
+  "updated_at": "2026-12-30T16:03:54Z",
   "site_posts": [
+    {
+      "title": "Steaguri pentru evenimente: cinci lucruri de stabilit din timp",
+      "link": "https://topantreprenor.ro/steaguri-pentru-evenimente-cinci-lucruri",
+      "date": "Wed, 30 Dec 2026 13:32:13 GMT",
+      "summary": "Ce stabiliți din timp când comandați steaguri pentru evenimente: forma, mărimea, baza, grafica și termenul de livrare, cu cifre concrete."
+    },
+    {
+      "title": "eCabinet: programări, registre și taxe pentru psihologi",
+      "link": "https://topantreprenor.ro/ecabinet-programari-registre-taxe",
+      "date": "Wed, 30 Dec 2026 13:23:40 GMT",
+      "summary": "eCabinet este o aplicație pentru cabinetele individuale de psihologie: programări online, registre COPSI, e-Factura și taxe calculate. 30 de zile gratuit."
+    },
     {
       "title": "Cum își pot proteja IMM-urile afacerea în 2027: mentenanță IT, securitate cibernetică și GDPR",
       "link": "https://topantreprenor.ro/mentenanta-it-imhuri-2027",
@@ -65,18 +77,6 @@
       "link": "https://topantreprenor.ro/alegi-agentie-google-ads",
       "date": "Mon, 28 Dec 2026 00:07:45 GMT",
       "summary": "Află cum alegi o agenție Google Ads din România, cum separi bugetul de onorariu și ce verifici în GA4 ca să transformi clicurile în apeluri și comenzi."
-    },
-    {
-      "title": "RoboMarketing a trecut 279 de facturi în formularele AFIR cu ajutorul AI, în mai puțin de o oră",
-      "link": "https://topantreprenor.ro/279-de-facturi-afir",
-      "date": "Sun, 27 Dec 2026 19:51:34 GMT",
-      "summary": "Cum au ajuns 279 de facturi în formularele unei cereri de plată AFIR: sub o oră de lucru efectiv, originale neatinse și fiecare total verificat."
-    },
-    {
-      "title": "YSB.Manager, asistent AI pentru firme, în șase variante",
-      "link": "https://topantreprenor.ro/ysb-manager-asistent",
-      "date": "Sun, 27 Dec 2026 18:49:26 GMT",
-      "summary": "Asistentul AI YSB.Manager are șase variante: pentru munca de birou a oricărei firme și pentru financiar, contabilitate, avocatură, arhitectură și proiectare."
     }
   ],
   "mastodon_posts": [
