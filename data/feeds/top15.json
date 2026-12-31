@@ -4,14 +4,8 @@
   "site_feed": "https://top15.ro/feed/",
   "mastodon": "https://social.5th.ro/@top",
   "mastodon_rss": "https://social.5th.ro/@top.rss",
-  "updated_at": "2026-12-31T02:39:36Z",
+  "updated_at": "2026-12-31T10:48:06Z",
   "site_posts": [
-    {
-      "title": "StreamerRoman.ro: Hub educațional și ghiduri pentru comunitatea de streaming din România",
-      "link": "https://top15.ro/streamerroman-ro-hub-educational-ghiduri-comunitatea-streaming-romania",
-      "date": "Wed, 30 Dec 2026 09:50:00 GMT",
-      "summary": "Afla cum functioneaza comunitatile de streaming din romania, de la moderare la retentia audientei, prin ghiduri practice si analize de nisa."
-    },
     {
       "title": "Cazare Călimănești – Ce vizitezi într-un weekend",
       "link": "https://top15.ro/cazare-calimanesti-obiective-turistice-weekend",
@@ -77,6 +71,12 @@
       "link": "https://top15.ro/evenimente-private-sibiu-pensiunea-amonte",
       "date": "Wed, 16 Dec 2026 09:09:09 GMT",
       "summary": "Botez, cununie civilă, nuntă mică sau aniversare lângă Sibiu: Pensiunea Amonte închiriază întreaga casă pentru un weekend, cu masa gătită la fața locului."
+    },
+    {
+      "title": "Cele mai frumoase 15 colinde de Crăciun",
+      "link": "https://top15.ro/cele-mai-frumoase-15-colinde-de-craciun",
+      "date": "Wed, 16 Dec 2026 08:35:00 GMT",
+      "summary": "15 colinde de Crăciun pe care le știu copiii și bunicii: ce spune fiecare, care au autor cunoscut și pe care le alegi pentru colindat sau pentru o serbare."
     }
   ],
   "mastodon_posts": [

@@ -4,67 +4,79 @@
   "site_feed": "https://recent-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@recent_news",
   "mastodon_rss": "https://social.5th.ro/@recent_news.rss",
-  "updated_at": "2026-12-31T02:37:59Z",
+  "updated_at": "2026-12-31T10:46:31Z",
   "site_posts": [
     {
       "title": "Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu",
-      "link": "https://recent-news.ro/cristian-mihail-cojocaru-primaria-halchiu/",
-      "date": "Sun, 20 Dec 2026 13:12:00 +0000",
-      "summary": "Cristian Mihail Cojocaru, consilier local din 2024, candideaza din partea USR la Primaria Halchiu la alegerile locale din 2028. Articolul Cristian Mihail Cojocaru, candidatul USR la Primăria Hălchiu apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/cristian-mihail-cojocaru-primaria-halchiu",
+      "date": "Sun, 20 Dec 2026 13:12:00 GMT",
+      "summary": "Cristian Mihail Cojocaru, consilier local din 2024, candideaza din partea USR la Primaria Halchiu la alegerile locale din 2028."
     },
     {
       "title": "„Pecetea celor Fara de Frica”",
-      "link": "https://recent-news.ro/lansarea-pecetea-celor/",
-      "date": "Tue, 24 Nov 2026 08:35:00 +0000",
-      "summary": "Lansarea cartii „Pecetea celor Fara de Frica” are loc pe 5 decembrie la Gaudeamus. Autoarea Arina Avram dezvaluie povesti secrete ale marilor eroi romani. Articolul „Pecetea celor Fara de Frica” apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/lansarea-pecetea-celor",
+      "date": "Tue, 24 Nov 2026 08:35:00 GMT",
+      "summary": "Afla cum Arina Avram reinterpreteaza istoria lui Mihai Viteazul in noul volum, o carte care aduce eroii aproape de cititor prin povesti secrete."
     },
     {
       "title": "Plata în rate la încălțăminte: când are sens și ce verifici înainte să alegi opțiunea",
-      "link": "https://recent-news.ro/plata-in-rate-la-incaltaminte/",
-      "date": "Mon, 28 Sep 2026 17:03:20 +0000",
-      "summary": "Descopera cum sa compari costul total al ratelor cu pretul integral si ce verifici la DAE si comisioane inainte sa alegi aceasta optiune de plata. Articolul Plata în rate la încălțăminte: când are sens și ce verifici înainte să alegi opțiunea apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/plata-in-rate-la-incaltaminte",
+      "date": "Mon, 28 Sep 2026 17:03:20 GMT",
+      "summary": "Descopera cum sa compari costul total al ratelor cu pretul integral si ce verifici la DAE si comisioane inainte sa alegi aceasta optiune de plata."
     },
     {
       "title": "Premieră în România: primul hackathon multidisciplinar dedicat soluțiilor pentru siguranța elevilor",
-      "link": "https://recent-news.ro/premiera-in-romania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor/",
-      "date": "Thu, 24 Sep 2026 10:29:17 +0000",
-      "summary": "Pe 10 octombrie, la București, elevi, profesori, specialiști și mentori vor lucra &#238;mpreună pornind de la experiențe reale, colectate anonim,&#8230; Articolul Premieră în România: primul hackathon multidisciplinar dedicat soluțiilor pentru siguranța elevilor apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/premiera-in-romania-primul-hackathon-multidisciplinar-dedicat-solutiilor-pentru-siguranta-elevilor",
+      "date": "Thu, 24 Sep 2026 10:29:17 GMT",
+      "summary": ""
     },
     {
       "title": "Scule profesionale pentru service auto: ce merită să ai în atelier",
-      "link": "https://recent-news.ro/scule-profesionale-pentru-service-auto-ce-merita-sa-ai-in-atelier/",
-      "date": "Wed, 23 Sep 2026 08:09:51 +0000",
-      "summary": "Într-un service auto, sculele sunt folosite zilnic, adesea de mai mulți mecanici și pentru lucrări foarte diferite. De aceea, alegerea&#8230; Articolul Scule profesionale pentru service auto: ce merită să ai în atelier apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/scule-profesionale-pentru-service-auto-ce-merita-sa-ai-in-atelier",
+      "date": "Wed, 23 Sep 2026 08:09:51 GMT",
+      "summary": ""
     },
     {
       "title": "Patru arii de lucru, cu ochii pe relația pe termen lung",
-      "link": "https://recent-news.ro/patru-arii-de-lucru-cu-ochii-pe-relatia-pe-termen-lung/",
-      "date": "Sat, 12 Sep 2026 05:57:23 +0000",
-      "summary": "COMUNICAT DE PRESĂ Matricea Succesului Timișoara: consultanții în asigurări descoperă pe 29 septembrie cum își construiesc un portofoliu stabil Evenimentul&#8230; Articolul Patru arii de lucru, cu ochii pe relația pe termen lung apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/patru-arii-de-lucru-cu-ochii-pe-relatia-pe-termen-lung",
+      "date": "Sat, 12 Sep 2026 05:57:23 GMT",
+      "summary": ""
     },
     {
       "title": "Piața rezidențială încetinește dar prețurile nu coboară. De ce?",
-      "link": "https://recent-news.ro/piata-rezidentiala-incetineste-dar-preturile-nu-coboara-de-ce/",
-      "date": "Fri, 11 Sep 2026 21:31:00 +0000",
-      "summary": "În primele luni din 2026, numărul tranzacțiilor rezidențiale a scăzut, dar prețurile apartamentelor noi din București au rămas ridicate. Situația&#8230; Articolul Piața rezidențială încetinește dar prețurile nu coboară. De ce? apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/piata-rezidentiala-incetineste-dar-preturile-nu-coboara-de-ce",
+      "date": "Fri, 11 Sep 2026 21:31:00 GMT",
+      "summary": ""
     },
     {
       "title": "Camping și locații izolate: cum se rezolvă problema apei și a canalizării",
-      "link": "https://recent-news.ro/camping-si-locatii-izolate-cum-se-rezolva-problema-apei-si-a-canalizarii/",
-      "date": "Mon, 31 Aug 2026 14:12:50 +0000",
-      "summary": "Tot mai mulți români aleg, în ultimii ani, vacanțe petrecute departe de aglomerările urbane, în locații care oferă liniște și&#8230; Articolul Camping și locații izolate: cum se rezolvă problema apei și a canalizării apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/camping-si-locatii-izolate-cum-se-rezolva-problema-apei-si-a-canalizarii",
+      "date": "Mon, 31 Aug 2026 14:12:50 GMT",
+      "summary": ""
     },
     {
       "title": "Echipamente si scule profesionale pentru un service auto modern",
-      "link": "https://recent-news.ro/echipamente-si-scule-profesionale-pentru-un-service-auto-modern/",
-      "date": "Mon, 31 Aug 2026 14:07:52 +0000",
-      "summary": "Industria auto evolueaza constant, iar odata cu aparitia vehiculelor tot mai complexe, cerintele pentru ateliere si service-uri auto sunt din&#8230; Articolul Echipamente si scule profesionale pentru un service auto modern apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/echipamente-si-scule-profesionale-pentru-un-service-auto-modern",
+      "date": "Mon, 31 Aug 2026 14:07:52 GMT",
+      "summary": ""
     },
     {
       "title": "Solicitare privind adoptarea de urgență a unor măsuri pentru protejarea cumpărătorilor de locuințe afectați de indisponibilitatea sistemelor ANCPI",
-      "link": "https://recent-news.ro/solicitare-privind-adoptarea-de-urgenta-a-unor-masuri-pentru-protejarea-cumparatorilor-de-locuinte-afectati-de-indisponibilitatea-sistemelor-ancpi/",
-      "date": "Mon, 20 Jul 2026 08:38:12 +0000",
-      "summary": "Către, Parlamentul Rom&#226;niei &#206;n atenția: Domnului Președinte al Senatului Rom&#226;niei Domnului Președinte al Camerei Deputaților Liderilor Grupurilor Parlamentare Membrilor Comisiilor&#8230; Articolul Solicitare privind adoptarea de urgență a unor măsuri pentru protejarea cumpărătorilor de locuințe afectați de indisponibilitatea sistemelor ANCPI apare prima dată în Recent News ."
+      "link": "https://recent-news.ro/solicitare-privind-adoptarea-de-urgenta-a-unor-masuri-pentru-protejarea-cumparatorilor-de-locuinte-afectati-de-indisponibilitatea-sistemelor-ancpi",
+      "date": "Mon, 20 Jul 2026 08:38:12 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Imobiliare, credite și asigurări: ecosistemul câștigător în 2026. Acceleratorul revine la Iași",
+      "link": "https://recent-news.ro/imobiliare-credite-si-asigurari-ecosistemul-castigator-in-2026-acceleratorul-revine-la-iasi",
+      "date": "Wed, 24 Jun 2026 08:49:35 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Diverticulita complicată: când poate fi nevoie de tratament chirurgical",
+      "link": "https://recent-news.ro/diverticulita-complicata-cand-poate-fi-nevoie-de-tratament-chirurgical",
+      "date": "Tue, 23 Jun 2026 08:05:55 GMT",
+      "summary": "Articol informativ pentru pacienți din București despre diverticulita complicată și momentele în care este necesară consultarea unui specialist."
     }
   ],
   "mastodon_posts": [

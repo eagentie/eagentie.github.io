@@ -4,8 +4,14 @@
   "site_feed": "https://pentruoameni.ro/feed/",
   "mastodon": "https://social.5th.ro/@pentruoameni",
   "mastodon_rss": "https://social.5th.ro/@pentruoameni.rss",
-  "updated_at": "2026-12-31T02:37:56Z",
+  "updated_at": "2026-12-31T10:46:28Z",
   "site_posts": [
+    {
+      "title": "Pregatirea pentru scris, abilitatile de care are nevoie copilul",
+      "link": "https://pentruoameni.ro/pregatirea-pentru-scris-abilitatile-de-care-are-nevoie-copilul/",
+      "date": "Thu, 31 Dec 2026 08:41:10 +0000",
+      "summary": "Multi parinti intra putin in panica atunci cand cel mic se apropie de varsta scolii si inca nu stie sa tina corect creionul in mana. Ne uitam la caietele altor copii, ne gandim la clasa pregatitoare si ne intrebam daca nu cumva am pierdut startul. Adevarul este ca scrisul nu incepe cu fise de bastonase, [&#8230;] Articolul Pregatirea pentru scris, abilitatile de care are nevoie copilul apare prima dată în Pentru Oameni ."
+    },
     {
       "title": "Vacanță cu mașina sau cu avionul? Avantaje, dezavantaje și costuri",
       "link": "https://pentruoameni.ro/vacanta-cu-masina-avion-costuri/",
@@ -71,15 +77,15 @@
       "link": "https://pentruoameni.ro/anvelope-pirelli-ce-le-face-speciale-si-de-ce-sunt-atat-de-populare/",
       "date": "Fri, 16 Oct 2026 11:15:48 +0000",
       "summary": "Numele Pirelli apare pe mașini sport, SUV-uri premium, modele de serie și monoposturi de Formula 1. Pentru un șofer care caută un set nou, imaginea mărcii poate crea rapid impresia că vorbim automat despre o anvelopă orientată spre performanță. Realitatea este ceva mai nuanțată. Pirelli produce familii de anvelope cu obiective diferite, de la P [&#8230;] Articolul Anvelope Pirelli: ce le face speciale și de ce sunt atât de populare apare prima dată în Pentru Oameni ."
-    },
-    {
-      "title": "Omaly, un nou brand românesc și o nouă perspectivă asupra comerțului online",
-      "link": "https://pentruoameni.ro/omaly-un-nou-brand-romanesc-si-o-noua-perspectiva-asupra-comertului-online/",
-      "date": "Wed, 30 Sep 2026 18:09:22 +0000",
-      "summary": "Cumpărăturile online au devenit atât de firești, încât pentru mulți consumatori procesul începe înainte de a ști exact ce vor cumpăra. O căutare pe Google, o ofertă care atrage atenția sau un produs întâlnit întâmplător pot fi suficiente pentru a porni o sesiune de shopping. Într-un spațiu digital în care oferta este aproape nelimitată, diferența [&#8230;] Articolul Omaly, un nou brand românesc și o nouă perspectivă asupra comerțului online apare prima dată în Pentru Oameni ."
     }
   ],
   "mastodon_posts": [
+    {
+      "title": "",
+      "link": "https://social.5th.ro/@pentruoameni/117880027428569861",
+      "date": "Thu, 31 Dec 2026 08:41:13 +0000",
+      "content": "Multi parinti intra putin in panica atunci cand cel mic se apropie de varsta scolii si inca nu stie sa tina corect creionul in mana. Ne uitam la caietele altor copii, ne gandim la clasa pregatitoare si ne intrebam daca nu cumva am pierdut startul. Adevarul este ca scrisul nu incepe cu fise de bastonase,… .... https:// pentruoameni.ro/pregatirea-pen tru-scris-abilitatile-de-care-are-nevoie-copilul/"
+    },
     {
       "title": "",
       "link": "https://social.5th.ro/@pentruoameni/117836381410030745",
@@ -145,12 +151,6 @@
       "link": "https://social.5th.ro/@pentruoameni/117450299885974801",
       "date": "Fri, 16 Oct 2026 11:15:51 +0000",
       "content": "Numele Pirelli apare pe mașini sport, SUV-uri premium, modele de serie și monoposturi de Formula 1. Pentru un șofer care caută un set nou, imaginea mărcii poate crea rapid impresia că vorbim automat despre o anvelopă orientată spre performanță. Realitatea este ceva mai nuanțată. Pirelli produce familii de anvelope cu obiective diferite, de la P… .... https:// pentruoameni.ro/anvelope-pirel li-ce-le-face-speciale-si-de-ce-sunt-atat-de-populare/"
-    },
-    {
-      "title": "",
-      "link": "https://social.5th.ro/@pentruoameni/117361329167349017",
-      "date": "Wed, 30 Sep 2026 18:09:25 +0000",
-      "content": "Cumpărăturile online au devenit atât de firești, încât pentru mulți consumatori procesul începe înainte de a ști exact ce vor cumpăra. O căutare pe Google, o ofertă care atrage atenția sau un produs întâlnit întâmplător pot fi suficiente pentru a porni o sesiune de shopping. Într-un spațiu digital în care oferta este aproape nelimitată, diferența… .... https:// pentruoameni.ro/omaly-un-nou-b rand-romanesc-si-o-noua-perspectiva-asupra-comertului-online/"
     }
   ]
 }

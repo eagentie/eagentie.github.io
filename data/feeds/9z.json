@@ -4,8 +4,14 @@
   "site_feed": "https://9z.ro/feed/",
   "mastodon": "https://social.5th.ro/@9z",
   "mastodon_rss": "https://social.5th.ro/@9z.rss",
-  "updated_at": "2026-12-31T02:39:34Z",
+  "updated_at": "2026-12-31T10:48:04Z",
   "site_posts": [
+    {
+      "title": "MotoCarpatica: piese moto, consumabile și echipamente",
+      "link": "https://9z.ro/magazin-online-piese-moto-consumabile",
+      "date": "Thu, 31 Dec 2026 07:26:00 GMT",
+      "summary": "Piese moto, consumabile, echipamente și accesorii online pe MotoCarpatica.ro. Piese la comandă după seria de șasiu (VIN). WhatsApp: 0774 973 451."
+    },
     {
       "title": "Ora de vară și ora de iarnă în România: când se schimbă ceasul",
       "link": "https://9z.ro/ora-de-vara-si-ora-de-iarna-in-romania",
@@ -17,12 +23,6 @@
       "link": "https://9z.ro/webdesign-arges",
       "date": "Tue, 29 Dec 2026 09:25:57 GMT",
       "summary": "Webdesign Argeș creează site-uri, magazine online și identități vizuale și oferă servicii de SEO pentru firme din Pitești, Argeș și din toată România."
-    },
-    {
-      "title": "Cine gătește duminica? RITM, catering pe abonament în Cluj",
-      "link": "https://9z.ro/catering-pe-abonament-in-cluj-ritm",
-      "date": "Mon, 28 Dec 2026 20:07:33 GMT",
-      "summary": "Cauți catering pe abonament în Cluj? Descoperă cele 5 pachete RITM pentru sportivi și oameni ocupați, cu livrare zilnică, inclusiv în weekend."
     },
     {
       "title": "AutoMeu – aplicatie gratuita pentru administrare masina",

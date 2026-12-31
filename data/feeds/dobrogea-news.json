@@ -4,8 +4,20 @@
   "site_feed": "https://dobrogea-news.ro/feed/",
   "mastodon": "https://social.5th.ro/@dobrogea",
   "mastodon_rss": "https://social.5th.ro/@dobrogea.rss",
-  "updated_at": "2026-12-31T02:38:26Z",
+  "updated_at": "2026-12-31T10:46:57Z",
   "site_posts": [
+    {
+      "title": "Crăciunul anilor ’90 vs Crăciunul de astăzi - ce s-a schimbat și ce obiceiuri păstrăm și anul acesta",
+      "link": "https://dobrogea-news.ro/craciunul-anilor-90-vs-craciunul-de-astazi-ce-s-a-schimbat-si-ce-obiceiuri-pastram-si-anul-acesta",
+      "date": "Thu, 31 Dec 2026 10:05:11 GMT",
+      "summary": ""
+    },
+    {
+      "title": "Un obiect în esență banal poate să devină parte din stilul personal",
+      "link": "https://dobrogea-news.ro/un-obiect-in-esenta-banal-poate-sa-devina-parte-din-stilul-personal",
+      "date": "Thu, 31 Dec 2026 10:02:54 GMT",
+      "summary": ""
+    },
     {
       "title": "USR Brașov la 10 ani: primii candidați pentru alegerile locale din 2028, anunțați la Hotel Aro",
       "link": "https://dobrogea-news.ro/usr-brasov-10-ani-hotel-aro",
@@ -64,18 +76,6 @@
       "title": "ARC MEDIASOFT SRL - Anunț public privind decizia etapei de încadrare",
       "link": "https://dobrogea-news.ro/arc-mediasoft-srl-anunt-public-privind-decizia-etapei-de-incadrare",
       "date": "Thu, 14 May 2026 11:20:51 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Ce înseamnă, de fapt, o curte bine gândită pentru o casă de familie",
-      "link": "https://dobrogea-news.ro/ce-inseamna-de-fapt-o-curte-bine-gandita-pentru-o-casa-de-familie",
-      "date": "Sat, 11 Apr 2026 02:53:21 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Curele, rulmenți și motoare electrice într-un singur loc: de ce merită să comanzi de la curea.ro",
-      "link": "https://dobrogea-news.ro/curele-rulmenti-si-motoare-electrice-intr-un-singur-loc-de-ce-merita-sa-comanzi-de-la-curea-ro",
-      "date": "Fri, 10 Apr 2026 09:12:45 GMT",
       "summary": ""
     }
   ],

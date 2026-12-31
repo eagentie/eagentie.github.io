@@ -4,8 +4,14 @@
   "site_feed": "https://pr360.ro/feed/",
   "mastodon": "https://social.5th.ro/@pr360",
   "mastodon_rss": "https://social.5th.ro/@pr360.rss",
-  "updated_at": "2026-12-31T02:38:05Z",
+  "updated_at": "2026-12-31T10:46:37Z",
   "site_posts": [
+    {
+      "title": "Acreditarea de presă la Guvern: permanentă sau temporară, ce documente trimiți",
+      "link": "https://pr360.ro/acreditarea-de-presa-la-guvern-ce-documente-trimiti",
+      "date": "Thu, 31 Dec 2026 09:11:00 GMT",
+      "summary": ""
+    },
     {
       "title": "Bunești: Cristian Radu, candidatul USR la primărie, pune accent pe majorități și colaborare",
       "link": "https://pr360.ro/bunesti-cristian-radu-usr",
@@ -70,12 +76,6 @@
       "title": "Cum calculezi bugetul real pentru mutarea într-o locuință nouă?",
       "link": "https://pr360.ro/cum-calculezi-bugetul-real-pentru-mutarea-intr-o-locuinta-noua",
       "date": "Wed, 13 May 2026 08:22:00 GMT",
-      "summary": ""
-    },
-    {
-      "title": "Citește și tu recenzii Viva Diva Iași pe Forumvideochat.com! Îți dai seama ce studio merită cu adevărat",
-      "link": "https://pr360.ro/citeste-si-tu-recenzii-viva-diva-iasi-pe-forumvideochat-com-iti-dai-seama-ce-studio-merita-cu-adevarat",
-      "date": "Sat, 04 Apr 2026 01:53:28 GMT",
       "summary": ""
     }
   ],

@@ -4,8 +4,14 @@
   "site_feed": "https://topantreprenor.ro/feed/",
   "mastodon": "https://social.5th.ro/@topantreprenor",
   "mastodon_rss": "https://social.5th.ro/@topantreprenor.rss",
-  "updated_at": "2026-12-31T02:39:04Z",
+  "updated_at": "2026-12-31T10:47:35Z",
   "site_posts": [
+    {
+      "title": "Notifly, software complet pentru firme de servicii",
+      "link": "https://topantreprenor.ro/notifly-software-firme-de-servicii",
+      "date": "Thu, 31 Dec 2026 07:09:19 GMT",
+      "summary": "Programări, clienți, stoc, facturi și remindere prin SMS, email și WhatsApp, pentru firme de servicii: service auto, ITP, saloane, clinici. Plan gratuit."
+    },
     {
       "title": "Telinfinity accelerează transformarea tehnologică a marilor companii din România",
       "link": "https://topantreprenor.ro/telinfinity-accelereaza-transformarea-tech-romania",
@@ -71,12 +77,6 @@
       "link": "https://topantreprenor.ro/apartinvest-administrare-proprietati-regim-hotelier-mai-multe-tari",
       "date": "Mon, 28 Dec 2026 08:21:07 GMT",
       "summary": "ApartInvest ofera administrare in regim hotelier in mai multe tari, cu listare in 30 de minute, incasari directe si transparenta in timp real."
-    },
-    {
-      "title": "Dulapuri pentru dormitor: cum alegi dimensiunea, ușile și compartimentarea",
-      "link": "https://topantreprenor.ro/dulapuri-pentru-dormitor-cum-alegi-dimensiunea-usile-si-compartimentarea",
-      "date": "Mon, 28 Dec 2026 08:08:05 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
