@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2026-12-30T22:04:08Z",
+  "updated_at": "2026-12-31T02:39:26Z",
   "site_posts": [
+    {
+      "title": "Pilates Reformer în București: cum să începi în 2027",
+      "link": "https://ifemeie.ro/pilates-reformer-bucuresti-2027",
+      "date": "Wed, 30 Dec 2026 22:47:44 GMT",
+      "summary": "Descoperă Pilates Reformer în București, beneficiile mișcării controlate și cum să alegi clasele potrivite nivelului tău de experiență în 2027."
+    },
     {
       "title": "Cum organizezi o petrecere fără tabele și sute de telefoane",
       "link": "https://ifemeie.ro/organizezi-petrecere-fara-tabele",
@@ -71,12 +77,6 @@
       "link": "https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online",
       "date": "Sun, 13 Dec 2026 11:40:00 GMT",
       "summary": "Descoperă pe TwinStore.ro parfumuri originale, cosmetice, machiaj și produse de îngrijire personală de la branduri internaționale."
-    },
-    {
-      "title": "Parfumul de seară: cum îl alegi și cum îl aplici",
-      "link": "https://ifemeie.ro/parfumul-de-seara-cum-il-alegi-si-cum-il-aplici",
-      "date": "Fri, 11 Dec 2026 08:06:54 GMT",
-      "summary": ""
     }
   ],
   "mastodon_posts": [
