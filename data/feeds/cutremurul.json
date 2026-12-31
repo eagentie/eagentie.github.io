@@ -4,8 +4,14 @@
   "site_feed": "https://cutremurul.ro/feed/",
   "mastodon": "https://social.5th.ro/@cutremur",
   "mastodon_rss": "https://social.5th.ro/@cutremur.rss",
-  "updated_at": "2026-12-31T10:46:55Z",
+  "updated_at": "2026-12-31T18:41:50Z",
   "site_posts": [
+    {
+      "title": "Cutremur Vrancea 31-12-2026 ora 16:59",
+      "link": "https://cutremurul.ro/cutremur-vrancea-31-12-2026-ora-1659",
+      "date": "Thu, 31 Dec 2026 14:59:43 GMT",
+      "summary": ""
+    },
     {
       "title": "Cutremur Brăila 31-12-2026 ora 12:30",
       "link": "https://cutremurul.ro/cutremur-braila-31-12-2026-ora-1230",
@@ -71,12 +77,6 @@
       "link": "https://cutremurul.ro/cutremur-buzau-21-12-2026-ora-1318",
       "date": "Mon, 21 Dec 2026 11:18:09 GMT",
       "summary": ""
-    },
-    {
-      "title": "Bunești: Cristian Radu, candidatul USR la primărie, pune accent pe majorități și colaborare",
-      "link": "https://cutremurul.ro/bunesti-cristian-radu-usr",
-      "date": "Sun, 20 Dec 2026 09:51:00 GMT",
-      "summary": "Cristian Radu, viceprimar si candidat USR la Primaria Bunesti, vorbeste despre majoritati construite in jurul intereselor comunitatii."
     }
   ],
   "mastodon_posts": [
