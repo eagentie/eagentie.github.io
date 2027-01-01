@@ -4,8 +4,14 @@
   "site_feed": "https://afaceri24.ro/feed/",
   "mastodon": "https://social.5th.ro/@afaceri24",
   "mastodon_rss": "https://social.5th.ro/@afaceri24.rss",
-  "updated_at": "2027-01-01T16:39:45Z",
+  "updated_at": "2027-01-01T22:43:39Z",
   "site_posts": [
+    {
+      "title": "Ce fotografii te pot ajuta la dosarul de daună după o tamponare?",
+      "link": "https://afaceri24.ro/fotografii-dosar-dauna-tamponare",
+      "date": "Fri, 01 Jan 2027 20:21:23 GMT",
+      "summary": "Afla ce fotografii sa faci la locul accidentului pentru a sustine dosarul de dauna. Ghid practic pentru a surprinde corect urmele si contextul."
+    },
     {
       "title": "Brainstorming: reguli și tehnici pentru o ședință cu idei bune",
       "link": "https://afaceri24.ro/brainstorming-reguli-si-tehnici",
@@ -71,12 +77,6 @@
       "link": "https://afaceri24.ro/anunt-imobiliar-verifici-vizionare",
       "date": "Sat, 14 Nov 2026 13:59:20 GMT",
       "summary": "Anunț imobiliar: verifică localizarea, suprafața utilă, etajul, starea locuinței, costurile și documentele înainte să programezi vizionarea."
-    },
-    {
-      "title": "Otto Broker și SelfPay aduc asigurările în SelfPay Now: polițele RCA și PAD sunt deja disponibile în aplicație",
-      "link": "https://afaceri24.ro/otto-broker-selfpay-asigurari-app",
-      "date": "Thu, 12 Nov 2026 11:18:25 GMT",
-      "summary": "Otto Broker si SelfPay integreaza asigurari RCA si PAD in SelfPay Now. Poti compara si cumpara online, cu plata rapida prin Apple Pay sau Google Pay."
     }
   ],
   "mastodon_posts": [
