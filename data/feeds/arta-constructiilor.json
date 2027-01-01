@@ -4,8 +4,14 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2027-01-01T08:13:33Z",
+  "updated_at": "2027-01-01T16:40:16Z",
   "site_posts": [
+    {
+      "title": "Piese compuse din metal pentru beton armat, produse la comandă în Chișinău",
+      "link": "https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat",
+      "date": "Fri, 01 Jan 2027 12:03:42 GMT",
+      "summary": "Află cum piesele compuse din metal pentru beton armat se montează în cofraj și cum se evită găurirea ulterioară a structurii."
+    },
     {
       "title": "Planul dormitorului: cât spațiu lași la pat, dulap și prize",
       "link": "https://arta-constructiilor.ro/planul-dormitorului-dimensiuni-pat-dulap-prize",
@@ -71,12 +77,6 @@
       "link": "https://arta-constructiilor.ro/brad-artificial-5-greseli",
       "date": "Wed, 16 Dec 2026 17:21:28 GMT",
       "summary": "Cum alegi un brad artificial potrivit: înălțimea după tavan, lățimea, numărul de vârfuri, PVC sau PE, suportul și câte lumini îi trebuie."
-    },
-    {
-      "title": "OPTIMUM HVAC - consultanță și echipamente HVAC/R",
-      "link": "https://arta-constructiilor.ro/optimum-hvac-consultanta-echipamente",
-      "date": "Wed, 16 Dec 2026 16:45:00 GMT",
-      "summary": "Optimum HVAC ofera consultanta si echipamente HVAC/R. Afla cum alegi aerul conditionat sau sculele de service pentru acasa sau firma."
     }
   ],
   "mastodon_posts": [
