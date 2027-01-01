@@ -4,8 +4,14 @@
   "site_feed": "https://noutati24.ro/feed/",
   "mastodon": "https://social.5th.ro/@noutati24",
   "mastodon_rss": "https://social.5th.ro/@noutati24.rss",
-  "updated_at": "2026-12-31T18:42:05Z",
+  "updated_at": "2027-01-01T00:29:28Z",
   "site_posts": [
+    {
+      "title": "Banii de la asigurător sau reparația în service? Ce merită să verifici înainte să accepți oferta",
+      "link": "https://noutati24.ro/verifici-oferta-despagubire",
+      "date": "Thu, 31 Dec 2026 20:21:23 GMT",
+      "summary": "Afla cum sa verifici oferta de despagubire si devizul atelierului. Compara sumele, cere detalierea manoperei si protejeaza-te de diferentele nejustificate."
+    },
     {
       "title": "ITP Craiova și Ghercești | INDOR AUTO DJ 044",
       "link": "https://noutati24.ro/itp-craiova-ghercesti-indor-auto-dj044",
@@ -71,12 +77,6 @@
       "link": "https://noutati24.ro/cumparaturi-inteligente-pentru-masina-ce-merita-sa-ai-la-indemana-inainte-sa-pleci-la-drum",
       "date": "Fri, 27 Nov 2026 14:08:56 GMT",
       "summary": ""
-    },
-    {
-      "title": "„Pecetea celor Fără de Frică”",
-      "link": "https://noutati24.ro/lansarea-pecetea-celor",
-      "date": "Tue, 24 Nov 2026 08:35:00 GMT",
-      "summary": "Află cum Arina Avram reinterpretează istoria lui Mihai Viteazul în noul volum, o carte care aduce eroii aproape de cititor prin povești secrete."
     }
   ],
   "mastodon_posts": [
