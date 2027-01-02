@@ -4,8 +4,20 @@
   "site_feed": "https://arta-constructiilor.ro/feed/",
   "mastodon": "https://social.5th.ro/@ArtaConstructiilor",
   "mastodon_rss": "https://social.5th.ro/@ArtaConstructiilor.rss",
-  "updated_at": "2027-01-02T03:27:52Z",
+  "updated_at": "2027-01-02T11:27:09Z",
   "site_posts": [
+    {
+      "title": "Instalare sisteme de securitate",
+      "link": "https://arta-constructiilor.ro/mtosecurity-ro",
+      "date": "Sat, 02 Jan 2027 07:19:38 GMT",
+      "summary": "MTO Security, firma autorizata IGPR, ofera servicii de montaj camere supraveghere, alarme antiefractie, control acces, automatizari porti si sonorizare."
+    },
+    {
+      "title": "SC VLC DIVISION SRL anunță lansarea cartierului ELITIAN și vânzarea duplexurilor P+1E din Șura Mică",
+      "link": "https://arta-constructiilor.ro/sc-vlc-division-cartier-elitian",
+      "date": "Sat, 02 Jan 2027 04:59:22 GMT",
+      "summary": "SC VLC Division lansează cartierul ELITIAN din Șura Mică. Duplexuri P+1E, 114,8 m² utili, la 149.700 € TVA inclus, cu predare estimată în 2027."
+    },
     {
       "title": "Piese compuse din metal pentru beton armat, produse la comandă în Chișinău",
       "link": "https://arta-constructiilor.ro/piese-compuse-din-metal-beton-armat",
@@ -65,18 +77,6 @@
       "link": "https://arta-constructiilor.ro/cand-este-obligatoriu-raportul-nzeb",
       "date": "Tue, 22 Dec 2026 18:15:57 GMT",
       "summary": "Raportul de conformare nZEB se cere înainte de autorizația de construire. Ce prevede legea și ce verifică auditorul energetic la o casă nouă."
-    },
-    {
-      "title": "USR Brașov și-a lansat candidații: primul pas spre alegerile locale din 2028",
-      "link": "https://arta-constructiilor.ro/usr-brasov-lansare-candidati-alegeri-locale",
-      "date": "Tue, 22 Dec 2026 07:45:00 GMT",
-      "summary": "USR Brasov si-a lansat primii noua candidati pentru alegerile locale din 2028, de la Primaria Brasov la primariile din judet."
-    },
-    {
-      "title": "Brad artificial: 5 greșeli frecvente când îl cumperi",
-      "link": "https://arta-constructiilor.ro/brad-artificial-5-greseli",
-      "date": "Wed, 16 Dec 2026 17:21:28 GMT",
-      "summary": "Cum alegi un brad artificial potrivit: înălțimea după tavan, lățimea, numărul de vârfuri, PVC sau PE, suportul și câte lumini îi trebuie."
     }
   ],
   "mastodon_posts": [

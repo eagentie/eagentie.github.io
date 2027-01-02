@@ -4,8 +4,14 @@
   "site_feed": "https://iFemeie.ro/feed/",
   "mastodon": "https://social.5th.ro/@iFemeie",
   "mastodon_rss": "https://social.5th.ro/@iFemeie.rss",
-  "updated_at": "2027-01-02T03:27:57Z",
+  "updated_at": "2027-01-02T11:27:15Z",
   "site_posts": [
+    {
+      "title": "Când este momentul să închei o relație?",
+      "link": "https://ifemeie.ro/cand-stii-ca-a-venit-momentul-sa-inchei-o-relatie",
+      "date": "Sat, 02 Jan 2027 11:14:34 GMT",
+      "summary": "Iar răspunsul este simplu. „Când simți că nu mai poți să construiești nimic alături de omul de lângă tine.” Dar cum îți dai seama că ai ajuns în acel punct?"
+    },
     {
       "title": "Pilates Reformer în București: cum să începi în 2027",
       "link": "https://ifemeie.ro/pilates-reformer-bucuresti-2027",
@@ -71,12 +77,6 @@
       "link": "https://ifemeie.ro/drumetie-usoara-de-iarna-ce-iei-cu-tine-pe-traseu",
       "date": "Mon, 14 Dec 2026 08:14:19 GMT",
       "summary": ""
-    },
-    {
-      "title": "TwinStore.ro – Parfumuri originale și cosmetice online",
-      "link": "https://ifemeie.ro/twinstore-parfumuri-originale-cosmetice-online",
-      "date": "Sun, 13 Dec 2026 11:40:00 GMT",
-      "summary": "Descoperă pe TwinStore.ro parfumuri originale, cosmetice, machiaj și produse de îngrijire personală de la branduri internaționale."
     }
   ],
   "mastodon_posts": [
